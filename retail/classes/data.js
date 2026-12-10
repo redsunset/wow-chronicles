@@ -35,9 +35,9 @@ window.WOW_CLASSES = [
     armor: '사슬',
     color: '#abd473',
     specs: [
-      { name: '야수', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '사격', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '생존', role: 'melee', roleLabel: '근접 딜러' }
+      { name: '야수', role: 'ranged', roleLabel: '원거리 딜러', url: './hunter/#beast-mastery' },
+      { name: '사격', role: 'ranged', roleLabel: '원거리 딜러', url: './hunter/#marksmanship' },
+      { name: '생존', role: 'melee', roleLabel: '근접 딜러', url: './hunter/#survival' }
     ]
   },
   {
