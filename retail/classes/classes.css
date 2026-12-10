@@ -1,0 +1,187 @@
+/* Retail 13개 직업별 공략 허브 스타일 */
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  background: rgba(11, 11, 19, 0.86);
+  border: 1px solid rgba(245, 158, 11, 0.24);
+}
+
+.role-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.role-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--text-muted);
+  padding: 8px 14px;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 38px;
+}
+
+.role-btn:hover {
+  border-color: var(--gold-main);
+  color: var(--gold-light);
+}
+
+.role-btn.active {
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.22), rgba(245, 158, 11, 0.06));
+  border-color: var(--gold-main);
+  color: #fffbeb;
+}
+
+.hub-stats {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.hub-stats strong {
+  color: var(--gold-light);
+}
+
+.class-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.class-card {
+  min-width: 0;
+  background: rgba(11, 11, 19, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 3px solid var(--class-color, #f59e0b);
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.class-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.22);
+  border-top-color: var(--class-color, #f59e0b);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.55);
+}
+
+.class-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.class-name-ko {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--class-color, var(--gold-light));
+  line-height: 1.25;
+}
+
+.class-name-en {
+  display: block;
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+.armor-badge {
+  font-size: 0.74rem;
+  padding: 3px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.spec-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.spec-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  text-decoration: none;
+  color: var(--text-main);
+  transition: all 0.2s ease;
+}
+
+a.spec-item:hover {
+  border-color: var(--class-color, var(--gold-main));
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.spec-item.dimmed {
+  opacity: 0.4;
+}
+
+.spec-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.spec-name {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.spec-role {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.spec-status {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.spec-status.live {
+  color: var(--class-color, var(--gold-light));
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .class-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .class-grid {
+    grid-template-columns: 1fr;
+  }
+  .filter-bar {
+    padding: 14px;
+  }
+}

@@ -406,6 +406,95 @@ a.archive-item:hover .archive-cta {
   color: var(--gold-light);
 }
 
+/* 와우 핵심 참고 사이트 섹션 */
+.resources-section {
+  margin-top: 32px;
+  background: rgba(11, 11, 19, 0.82);
+  border: 1px solid rgba(245, 158, 11, 0.22);
+  padding: 26px;
+}
+
+.resource-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.resource-group {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resource-group-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.resource-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resource-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 12px;
+  background: rgba(5, 5, 12, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.resource-link:hover {
+  border-color: var(--gold-main);
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.resource-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.resource-name span {
+  font-size: 0.76rem;
+  color: var(--accent-bright);
+  font-weight: 400;
+}
+
+.resource-desc {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  word-break: keep-all;
+}
+
+@media (max-width: 768px) {
+  .resources-section {
+    padding: 20px 16px;
+  }
+  .resource-groups {
+    grid-template-columns: 1fr;
+  }
+}
+
 .archive-item.current {
   border-color: var(--accent-border);
   background: linear-gradient(180deg, rgba(147, 51, 234, 0.14), rgba(5, 3, 10, 0.7));

@@ -11,7 +11,8 @@
 - **메인 허브**: https://redsunset.github.io/
 - **주요 파일**:
   - `index.html`: **아제로스 공략 서고** 메인 페이지 (Retail 메인 + Forever·Classic 서브 3단 진입 허브)
-  - `retail/index.html`: **Retail (메인)** 공략 서고 및 확장팩 아카이브 진입점
+  - `retail/index.html`: **Retail (메인)** 공략 서고, 확장팩 아카이브 진입점 및 와우 핵심 참고 사이트(`Essential Resources`)
+  - `retail/classes/`: **Retail 13개 직업 · 39개 전문화 공략 허브** (`index.html`, `classes.css`, `data.js` — 역할군 필터 및 공략 현황)
   - `retail/journal/`: **Retail 전 확장팩 던전 도감** (`index.html`, `journal.css`, `data/era1~era4*.js` — 오리지널 ~ 한밤 12개 확장팩 전체 지역·던전 및 60개 공격대·429명 보스 로스터 통합 검색)
   - `forever/index.html`: **Forever (2026.11 오픈 · 서브)** 공략 서고
   - `classic/index.html`: **Classic (서브)** 공략 서고
@@ -37,9 +38,12 @@
   - `retail/journal/`에 오리지널부터 한밤(Midnight)까지 12개 확장팩의 주요 지역·던전·공격대 정보를 탐색·검색할 수 있는 와우 던전 도감 페이지 구축.
   - 전 확장팩 포인트 컬러를 WCAG AAA(7:1 이상)로 보정하고, 제목(`Cinzel` + `Noto Serif KR`)과 본문·목록(`Noto Sans KR`) 폰트를 분리해 장시간 읽기 피로도 개선.
   - 버전명 뒤 불필요한 괄호 한글 병기(`(본섭)`, `(포에버)`, `(클래식)`) 제거.
-- **던전 도감 전체 데이터 확장 (축소 제거)**:
+- **던전 도감 전체 데이터 확장 (축소 제거)** (`533c55b`, `aab1d7f`):
   - 데이터를 4개 시대별 모듈(`retail/journal/data/era1~era4*.js`)로 분리하고, 전 확장팩의 모든 지역·던전을 개별 항목으로 확장.
-  - 총 **60개 공격대 · 429명 전체 네임드 보스 로스터** 표시 및 보스명 기준 전 확장팩 통합 검색 지원.
+  - 총 **60개 공격대 · 429명 전체 네임드 보스 로스터** 표시, 보스명 기준 전 확장팩 통합 검색 지원 및 공격대 그리드·캐시 버스팅 안정화.
+- **Retail 13개 직업 허브 및 와우 핵심 참고 사이트 추가**:
+  - `retail/classes/`에 13개 직업 · 39개 전문화 공략 허브(역할군 필터 + WCAG AA/AAA 직업 컬러 + 추후 공략 URL 추가 시 자동 활성화 구조) 구축.
+  - `retail/index.html`에 와우 플레이·공략 작성 시 필수 참고 사이트(Wowhead, Icy Veins, Archon, Murlok.io, Warcraft Logs, Raidbots, Harldan, 인벤, 직업 전문 사이트) 섹션 추가.
 
 ---
 
@@ -47,4 +51,5 @@
 
 - [x] 버전별 하위 공략 페이지 구조 설계 (`Retail` 메인 / `Forever` · `Classic` 서브 + 확장팩 아카이브)
 - [x] Retail 전 확장팩 던전 도감(`/retail/journal/`) 구축 및 가독성 개선
-- [ ] 첫 공략 문서 템플릿 생성 및 Retail(한밤) / Forever 첫 공략 글 작성
+- [x] Retail 13개 직업 허브(`/retail/classes/`) 및 핵심 참고 사이트 섹션 구축
+- [ ] 첫 주력 직업 공략 문서 표준 템플릿 생성 및 작성 시작
