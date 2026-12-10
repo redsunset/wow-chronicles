@@ -44,10 +44,12 @@
 - **Retail 13개 직업 허브 및 와우 핵심 참고 사이트 추가** (`ac341d9`):
   - `retail/classes/`에 13개 직업 · 39개 전문화 공략 허브(역할군 필터 + WCAG AA/AAA 직업 컬러 + 추후 공략 URL 추가 시 자동 활성화 구조) 구축.
   - `retail/index.html`에 와우 핵심 참고 사이트 섹션 추가.
-- **첫 주력 직업(마법사) 표준 공략 및 전체 사이트 접기/펼치기 UX 적용**:
+- **첫 주력 직업(마법사) 표준 공략 및 전체 사이트 접기/펼치기 UX 적용** (`6bf9903`, `e8b3d70`, `31ea37f`):
   - 전 직업 재사용 표준 스타일(`retail/classes/guide.css`) 및 **마법사 (`retail/classes/mage/`)** 비전·화염·냉기·레벨링/원클릭 복사 매크로 공략 작성, 13개 직업 허브에 링크 연결.
+  - 13개 직업 공식 클래스 아이콘 및 마법사 공략 내 69개 스킬에 **Wowhead 공식 아이콘 + 실시간 한국어 마우스오버 툴팁** 적용.
+  - 전문화별 **Wowhead 한국어 인게임 특성 트리 임베드** + **레이드/신화+ 쐐기 추천 빌드 전환 버튼**(Wowhead 이론 + Archon 메타 교차 검증) + **인게임 코드 복사 / 커스텀 코드 붙여넣기 미리보기** 구현.
   - 페이지 성격에 맞춘 접기/펼치기 UX 통일: 직업 공략 섹션(기본 펼침 + 모두 접기/펼치기), 던전 도감 공격대 로스터(기본 접힘 + 모두 펼치기), 참고 사이트(기본 접힘).
-  - 참고 사이트 27개 전수 리다이렉트·접속 검증 실시 — 외부 도박 스팸으로 리다이렉트된 `warcraftpriests.com` 제거 및 Method, Warcraft Wiki, Raider.IO, Bloodmallet, QE Live, Lorrgs, Keystone.guru, CurseForge, Wago.io, Simple Armory, DataForAzeroth, Storm Earth and Lava, WingsIsUp, Kalamazi, Ravenholdt 등 안전 검증 완료 사이트 확장.
+  - 참고 사이트 27개 전수 리다이렉트·접속 검증 실시 — 외부 도박 스팸으로 리다이렉트된 `warcraftpriests.com` 제거 및 안전 검증 완료 사이트 확장.
 
 ---
 
