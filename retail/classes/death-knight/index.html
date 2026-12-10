@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 죽음의 기사(혈기 · 냉기 · 부정) 탱킹, 딜사이클, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="죽음의 기사 (혈기 · 냉기 · 부정) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 죽음의 기사 전 전문화 영웅 특성, 혈기 탱킹, 냉기/부정 딜사이클, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/death-knight/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/death-knight/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23f46b82' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>죽음의 기사 (Death Knight) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #f46b82;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 죽음의 기사
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">DEATH KNIGHT · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">탱커 · 근접 딜러</span>
+          <span class="meta-pill">방어구: 판금</span>
+          <span class="meta-pill">공대 시너지: 대마법 지대 · 죽음의 손아귀 · 전투 부활</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_deathknight.jpg" alt="죽음의 기사 아이콘" />죽음의 기사 (Death Knight)</h1>
+      <p class="class-page-desc">
+        압도적 자힐 탱킹의 혈기, 묵직한 빙결 폭딜의 냉기, 역병·언데드 군단의 부정 전문화를 보유한 룬 마법의 판금 영웅 직업입니다.
+        <strong>죽음의 손아귀</strong>(강제 이동), <strong>대마법 보호막/지대</strong>, <strong>죽음의 진군</strong>(넉백 면역), 그리고 전투 부활(<strong>아군 되살리기</strong>)까지 독보적인 공대 유틸리티를 자랑합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="죽음의 기사 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="blood" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_deathknight_bloodpresence.jpg" alt="" />혈기 (Blood)</button>
+        <button type="button" class="spec-tab" data-spec="frost" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_deathknight_frostpresence.jpg" alt="" />냉기 (Frost)</button>
+        <button type="button" class="spec-tab" data-spec="unholy" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_deathknight_unholypresence.jpg" alt="" />부정 (Unholy)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 혈기 죽음의 기사 -->
+    <section class="spec-panel active" id="panel-blood">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">혈기 · 산레인 (San'layn) / 죽음인도자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CoPAAAAAAAAAAAAAAAAAAAAAAwYWmZGmxMzMMbzMz0MbGzMmxAAAAAmZmZmZmZYGjBAjZmZGAAADMwMW0YZDklBsBYGzAAAmZghB">
+            <div class="talent-presets" role="group" aria-label="혈기 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CoPAAAAAAAAAAAAAAAAAAAAAAwYWmZGmxMzMMbzMz0MbGzMmxAAAAAmZmZmZmZYGjBAjZmZGAAADMwMW0YZDklBsBYGzAAAmZghB">레이드 · 산레인 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CoPAAAAAAAAAAAAAAAAAAAAAAwMzyMzMmxMzMMLzMz0MLGjxMGAAAAwMmZmZmZYGDAYmZmZGAAADMwMW0YZBklBsBYGzAAAmZghB">신화+ 쐐기 · 산레인 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CoPAAAAAAAAAAAAAAAAAAAAAAwYWGzMmxMzMYbmZmmZZGjxMGAAAAwMzMzMzMDzYMAYMzMzAAAMmtBGwSwywEYYBwMmBAgZGAzYA">레이드 · 죽음인도자</button>
+              <button type="button" class="preset-btn" data-code="CoPAAAAAAAAAAAAAAAAAAAAAAwMzyMzwMmZmhZZmZmmZxYmxMGAAAAwMmZmZmZYGDAYmZmZGAAgxsNwAWC2GmADLAmxMAAMzAYYA">신화+ 쐐기 · 죽음인도자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="혈기 죽음의 기사 특성 문자열" value="CoPAAAAAAAAAAAAAAAAAAAAAAwYWmZGmxMzMMbzMz0MbGzMmxAAAAAmZmZmZmZYGjBAjZmZGAAADMwMW0YZDklBsBYGzAAAmZghB" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CoPAAAAAAAAAAAAAAAAAAAAAAwYWmZGmxMzMMbzMz0MbGzMmxAAAAAmZmZmZmZYGjBAjZmZGAAADMwMW0YZDklBsBYGzAAAmZghB" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CoPAAAAAAAAAAAAAAAAAAAAAAwYWmZGmxMzMMbzMz0MbGzMmxAAAAAmZmZmZmZYGjBAjZmZGAAADMwMW0YZDklBsBYGzAAAmZghB" title="혈기 죽음의 기사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">산레인 주력 · 죽음인도자 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">산레인 (San'layn)</span>
+                <span class="ht-badge">레이드 · 쐐기 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>흡혈의 일격</strong>과 피의 여왕의 정수 중첩을 통해 빠른 가속·강력한 자힐·폭발적 화력을 모두 챙기는 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">죽음인도자 (Deathbringer)</span>
+                <span class="ht-badge">물리 방어 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                <strong>사신의 징표</strong>의 직관적인 폭딜과 추가 뼈의 보호막 안정성이 장점입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">힘 · 아이템 레벨</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            <strong>가속</strong>은 룬 재생과 반응 속도, <strong>치명타</strong>는 무기 막기(Parry) 확률과 딜을 동시에 올려주며, 고단 생존에는 유연성·특화도 중요합니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 탱킹 오프닝 &amp; 생존 운영</span><span class="guide-box-title-right"><span class="guide-box-sub">뼈의 보호막 5중첩+ · 죽음의 일격 타이밍</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>진입 즉시 <a href="https://www.wowhead.com/ko/spell=49028" target="_blank" rel="noopener noreferrer" class="skill-link">춤추는 룬 무기</a> + <a href="https://www.wowhead.com/ko/spell=195182" target="_blank" rel="noopener noreferrer" class="skill-link">골수 분쇄</a>로 <strong>뼈의 보호막</strong> 중첩을 빠르게 확보합니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=43265" target="_blank" rel="noopener noreferrer" class="skill-link">죽음과 부패</a>를 발밑에 깔고 <a href="https://www.wowhead.com/ko/spell=50842" target="_blank" rel="noopener noreferrer" class="skill-link">피의 소용돌이</a>로 광역 어그로와 피의 역병을 묻힙니다.</span></li>
+            <li><span class="step-num">03</span><span>큰 피해를 입은 직후 <a href="https://www.wowhead.com/ko/spell=49998" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 일격</a>으로 잃은 체력을 즉시 회복하고 피의 보호막을 생성합니다.</span></li>
+            <li><span class="step-num">04</span><span>대형 피해에는 <a href="https://www.wowhead.com/ko/spell=55233" target="_blank" rel="noopener noreferrer" class="skill-link">흡혈</a>, <a href="https://www.wowhead.com/ko/spell=48792" target="_blank" rel="noopener noreferrer" class="skill-link">얼음같은 인내력</a>, 마법 피해에는 <a href="https://www.wowhead.com/ko/spell=48707" target="_blank" rel="noopener noreferrer" class="skill-link">대마법 보호막</a>을 배치합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>탱킹 · 룬 관리 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>생존 · 룬 마력 소모</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><strong>뼈의 보호막</strong>은 항상 5중첩 이상 유지(6중첩 이하일 때 <a href="https://www.wowhead.com/ko/spell=195182" target="_blank" rel="noopener noreferrer" class="skill-link">골수 분쇄</a>).</span></li>
+                <li><span class="step-num">02</span><span>룬 마력이 넘치기 전 또는 큰 피격 직후 <a href="https://www.wowhead.com/ko/spell=49998" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 일격</a>으로 체력을 복구합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>어그로 · 몹 모으기</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=49576" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 손아귀</a>와 <a href="https://www.wowhead.com/ko/spell=108199" target="_blank" rel="noopener noreferrer" class="skill-link">고어핀드의 손아귀</a>로 원거리 캐스터를 한곳에 모읍니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=43265" target="_blank" rel="noopener noreferrer" class="skill-link">죽음과 부패</a> 위에서 <a href="https://www.wowhead.com/ko/spell=206930" target="_blank" rel="noopener noreferrer" class="skill-link">심장 강타</a>(흡혈의 일격)로 다수 몹을 동시에 타격합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 냉기 죽음의 기사 -->
+    <section class="spec-panel" id="panel-frost">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">냉기 · 죽음인도자 (Deathbringer) 기준</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CsPAAAAAAAAAAAAAAAAAAAAAAMAmZMjZAz2MzMzMLzMjMjxYYmxgZmZmZmZmZAAAAAAAAAYMbDMgFwywEyYBzMmZGYAYYmBYmBD">
+            <div class="talent-presets" role="group" aria-label="냉기 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CsPAAAAAAAAAAAAAAAAAAAAAAMAmZMjZAz2MzMzMLzMjMjxYYmxgZmZmZmZmZAAAAAAAAAYMbDMgFwywEyYBzMmZGYAYYmBYmBD">레이드 / 클리브 · 신드라고사의 숨결</button>
+              <button type="button" class="preset-btn" data-code="CsPAAAAAAAAAAAAAAAAAAAAAAMAzMMjZAz2MzMzMLzMjMjxYYmxgZmZmZmZmZAAAAAAAAAYMbDMgFwywEyYBzMmZGYAYYmBYmBD">신화+ 쐐기 · 서리파멸</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="냉기 죽음의 기사 특성 문자열" value="CsPAAAAAAAAAAAAAAAAAAAAAAMAmZMjZAz2MzMzMLzMjMjxYYmxgZmZmZmZmZAAAAAAAAAYMbDMgFwywEyYBzMmZGYAYYmBYmBD" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CsPAAAAAAAAAAAAAAAAAAAAAAMAmZMjZAz2MzMzMLzMjMjxYYmxgZmZmZmZmZAAAAAAAAAYMbDMgFwywEyYBzMmZGYAYYmBYmBD" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CsPAAAAAAAAAAAAAAAAAAAAAAMAmZMjZAz2MzMzMLzMjMjxYYmxgZmZmZmZmZAAAAAAAAAYMbDMgFwywEyYBzMmZGYAYYmBYmBD" title="냉기 죽음의 기사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">죽음인도자 주력 · 종말의 기수 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">죽음인도자 (Deathbringer)</span>
+                <span class="ht-badge">레이드 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>사신의 징표</strong>와 <strong>말살</strong>(얼음 기둥) 정렬로 45초마다 폭발적인 단일·광역 순간 화력을 쏟아붓는 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">종말의 기수 (Rider of the Apocalypse)</span>
+                <span class="ht-badge">지속딜 · 기동성</span>
+              </div>
+              <p class="ht-desc">
+                4인의 기사를 소환해 꾸준한 추가 피해와 야외 탑승 기동성을 제공하는 대안 빌드입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">힘</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            냉기는 <strong>치명타</strong>(도살기 발동 빈도)와 냉기 피해 전체를 증폭시키는 <strong>특화</strong> 효율이 가장 뛰어납니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">얼음 기둥 · 신드라고사의 숨결 · 도살기 절멸</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>진입하며 <a href="https://www.wowhead.com/ko/spell=196770" target="_blank" rel="noopener noreferrer" class="skill-link">냉혹한 겨울</a>과 <a href="https://www.wowhead.com/ko/spell=49184" target="_blank" rel="noopener noreferrer" class="skill-link">울부짖는 한파</a>로 서리 열병을 묻힙니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=51271" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 기둥</a> + <strong>사신의 징표</strong> + 장신구/물약을 켜고 <a href="https://www.wowhead.com/ko/spell=152279" target="_blank" rel="noopener noreferrer" class="skill-link">신드라고사의 숨결</a>을 개시합니다.</span></li>
+            <li><span class="step-num">03</span><span>얼음 기둥 동안 도살기 <a href="https://www.wowhead.com/ko/spell=49020" target="_blank" rel="noopener noreferrer" class="skill-link">절멸</a>과 <a href="https://www.wowhead.com/ko/spell=49143" target="_blank" rel="noopener noreferrer" class="skill-link">냉기의 일격</a> / <a href="https://www.wowhead.com/ko/spell=49184" target="_blank" rel="noopener noreferrer" class="skill-link">단단한 얼음</a>을 번갈아 꽂아 넣습니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=51271" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 기둥</a>(45초)에 맞춰 사신의 징표와 <a href="https://www.wowhead.com/ko/spell=196770" target="_blank" rel="noopener noreferrer" class="skill-link">냉혹한 겨울</a>을 정렬합니다.</span></li>
+                <li><span class="step-num">02</span><span>도살기 발동 시 최우선으로 <a href="https://www.wowhead.com/ko/spell=49020" target="_blank" rel="noopener noreferrer" class="skill-link">절멸</a>을 소모합니다.</span></li>
+                <li><span class="step-num">03</span><span>단단한 얼음 발동 시 <a href="https://www.wowhead.com/ko/spell=49184" target="_blank" rel="noopener noreferrer" class="skill-link">울부짖는 한파</a>, 남는 룬 마력은 <a href="https://www.wowhead.com/ko/spell=49143" target="_blank" rel="noopener noreferrer" class="skill-link">냉기의 일격</a>으로 소모합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 2타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>2타겟 이상에서는 <a href="https://www.wowhead.com/ko/spell=43265" target="_blank" rel="noopener noreferrer" class="skill-link">죽음과 부패</a> 위에 서서 <a href="https://www.wowhead.com/ko/spell=49020" target="_blank" rel="noopener noreferrer" class="skill-link">절멸</a>이 3타겟에 동시 적중하게 합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=196770" target="_blank" rel="noopener noreferrer" class="skill-link">냉혹한 겨울</a>과 <a href="https://www.wowhead.com/ko/spell=279302" target="_blank" rel="noopener noreferrer" class="skill-link">서리고룡의 격노</a>를 몹 무리에 맞춰 광역 폭발을 터뜨립니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 부정 죽음의 기사 -->
+    <section class="spec-panel" id="panel-unholy">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">부정 · 산레인 (San'layn) / 종말의 기수</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CwPAAAAAAAAAAAAAAAAAAAAAAAwMjZMDDz2MzMTjZmxYGDAAAAAAAAzDMMGAsMDzsZmxMzYgBmxiGLbA2mYDAzAYmZmZMDmZwMzYA">
+            <div class="talent-presets" role="group" aria-label="부정 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CwPAAAAAAAAAAAAAAAAAAAAAAAwMjZMDDz2MzMTjZmxYGDAAAAAAAAzDMMGAsMDzsZmxMzYgBmxiGLbA2mYDAzAYmZmZMDmZwMzYA">레이드 단일 · 산레인</button>
+              <button type="button" class="preset-btn" data-code="CwPAAAAAAAAAAAAAAAAAAAAAAAYmhZMGDz2MzMTzyMzYMjBAAAAAAAg5BGDDAWmhZ2MzYMjBGYGbassAYbiNMgZAMzMzMmBzMYMjB">신화+ 쐐기 · 산레인</button>
+              <button type="button" class="preset-btn" data-code="CwPAAAAAAAAAAAAAAAAAAAAAAAwMjZMDDz2MzMTzmZmZMjBAAAAAAAgZGmZAwyMmZ2mZGjZAbmFDDZgZjhGLAYGAGzMjZAmZmxYA">레이드 단일 · 종말의 기수</button>
+              <button type="button" class="preset-btn" data-code="CwPAAAAAAAAAAAAAAAAAAAAAAAYmhZMDDz2MzMTzmxMzMjBAAAAAAAgZGzYAwyMmZ2MzYMDYzsZYIDMbM0YBDYGAGzMjZAmZmxYA">신화+ 쐐기 · 종말의 기수</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="부정 죽음의 기사 특성 문자열" value="CwPAAAAAAAAAAAAAAAAAAAAAAAwMjZMDDz2MzMTjZmxYGDAAAAAAAAzDMMGAsMDzsZmxMzYgBmxiGLbA2mYDAzAYmZmZMDmZwMzYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CwPAAAAAAAAAAAAAAAAAAAAAAAwMjZMDDz2MzMTjZmxYGDAAAAAAAAzDMMGAsMDzsZmxMzYgBmxiGLbA2mYDAzAYmZmZMDmZwMzYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CwPAAAAAAAAAAAAAAAAAAAAAAAwMjZMDDz2MzMTjZmxYGDAAAAAAAAzDMMGAsMDzsZmxMzYgBmxiGLbA2mYDAzAYmZmZMDmZwMzYA" title="부정 죽음의 기사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">산레인 vs 종말의 기수</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">산레인 (San'layn)</span>
+                <span class="ht-badge">폭딜 · 쐐기 강세</span>
+              </div>
+              <p class="ht-desc">
+                <strong>흡혈의 일격</strong>과 역병 폭주로 초대형 풀링과 쿨기 구간에서 압도적인 광역·단일 폭발력을 보여줍니다.
+              </p>
+            </div>
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">종말의 기수 (Rider of the Apocalypse)</span>
+                <span class="ht-badge">지속딜 · 레이드 추천</span>
+              </div>
+              <p class="ht-desc">
+                4인의 기사가 함께 싸우며 안정적인 단일·클리브 화력과 뛰어난 편의성을 제공합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">힘</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            부정은 암흑 피해와 소환수 공격력을 동시에 올려주는 <strong>특화</strong>와 룬·구울 공격 속도를 높이는 <strong>가속</strong>이 핵심입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">사자의 군대 · 어둠의 변신 · 대재앙</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>전투 시작 직전 <a href="https://www.wowhead.com/ko/spell=42650" target="_blank" rel="noopener noreferrer" class="skill-link">사자의 군대</a>를 미리 소환하고 <a href="https://www.wowhead.com/ko/spell=77575" target="_blank" rel="noopener noreferrer" class="skill-link">돌발 열병</a>으로 악성 역병을 겁니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=63560" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 변신</a> + <a href="https://www.wowhead.com/ko/spell=207289" target="_blank" rel="noopener noreferrer" class="skill-link">부정의 습격</a> + 장신구/물약을 동시에 켭니다.</span></li>
+            <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=85948" target="_blank" rel="noopener noreferrer" class="skill-link">고름 일격</a>으로 상처를 쌓은 뒤 <a href="https://www.wowhead.com/ko/spell=275699" target="_blank" rel="noopener noreferrer" class="skill-link">대재앙</a>으로 구울을 추가 소환하고 <a href="https://www.wowhead.com/ko/spell=55090" target="_blank" rel="noopener noreferrer" class="skill-link">스컬지의 일격</a>(흡혈의 일격)과 <a href="https://www.wowhead.com/ko/spell=47541" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 고리</a>를 몰아칩니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=77575" target="_blank" rel="noopener noreferrer" class="skill-link">돌발 열병</a>(악성 역병)을 상시 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=85948" target="_blank" rel="noopener noreferrer" class="skill-link">고름 일격</a>으로 고름 상처를 유지하고 <a href="https://www.wowhead.com/ko/spell=55090" target="_blank" rel="noopener noreferrer" class="skill-link">스컬지의 일격</a>으로 상처를 터뜨립니다.</span></li>
+                <li><span class="step-num">03</span><span>룬 마력이 넘치지 않게 <a href="https://www.wowhead.com/ko/spell=47541" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 고리</a>로 소모하며 <a href="https://www.wowhead.com/ko/spell=63560" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 변신</a> 쿨을 앞당깁니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=43265" target="_blank" rel="noopener noreferrer" class="skill-link">죽음과 부패</a>를 바닥에 깔아 <a href="https://www.wowhead.com/ko/spell=55090" target="_blank" rel="noopener noreferrer" class="skill-link">스컬지의 일격</a>이 광역으로 고름 상처를 연쇄 폭발시키게 합니다.</span></li>
+                <li><span class="step-num">02</span><span>룬 마력은 <a href="https://www.wowhead.com/ko/spell=207317" target="_blank" rel="noopener noreferrer" class="skill-link">전염병</a>으로 소모해 역병 걸린 모든 몹을 동시에 폭발시킵니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">빠른 퀘스트: 냉기 / 무적 몰이사냥: 혈기</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>냉기 (퀘스트 추천)</strong>: 예열 없이 즉발 폭딜로 일반 몹을 빠르게 처치할 수 있어 필드 동선이 매우 쾌적합니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>혈기 (정예 · 던전 몰이사냥)</strong>: 자힐만으로 어떤 정예 몹도 혼자 잡을 수 있으며 탱커 즉시 매칭이 가능합니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>생존 습관</strong>: 처치 직후 무료 <a href="https://www.wowhead.com/ko/spell=49998" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 일격</a>(어둠의 원조)으로 체력을 채우고, 마법 패턴은 <a href="https://www.wowhead.com/ko/spell=48707" target="_blank" rel="noopener noreferrer" class="skill-link">대마법 보호막</a>으로 무시하세요.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>죽음의 기사 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">발밑 자동 죽음과 부패</span>
+                <button type="button" class="copy-btn" data-copy="macro-dnd">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-dnd">#showtooltip 죽음과 부패
+/cast [@player] 죽음과 부패</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 정신 얼리기 (차단)</span>
+                <button type="button" class="copy-btn" data-copy="macro-mf">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-mf">#showtooltip 정신 얼리기
+/cast [@mouseover,harm,nodead][harm,nodead] 정신 얼리기</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 죽음의 손아귀 (당기기)</span>
+                <button type="button" class="copy-btn" data-copy="macro-grip">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-grip">#showtooltip 죽음의 손아귀
+/cast [@mouseover,harm,nodead][harm,nodead] 죽음의 손아귀</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 아군 되살리기 (전투 부활)</span>
+                <button type="button" class="copy-btn" data-copy="macro-cr">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-cr">#showtooltip 아군 되살리기
+/cast [@mouseover,help,dead][help,dead] 아군 되살리기</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>죽음의 기사 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.method.gg/guides/frost-death-knight" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Death Knight ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/death-knight" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Death Knight ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/death-knight" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io DK ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Death Knight Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -74,9 +74,9 @@ window.WOW_CLASSES = [
     armor: '판금',
     color: '#f46b82',
     specs: [
-      { name: '혈기', role: 'tank', roleLabel: '탱커' },
-      { name: '냉기', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '부정', role: 'melee', roleLabel: '근접 딜러' }
+      { name: '혈기', role: 'tank', roleLabel: '탱커', url: './death-knight/#blood' },
+      { name: '냉기', role: 'melee', roleLabel: '근접 딜러', url: './death-knight/#frost' },
+      { name: '부정', role: 'melee', roleLabel: '근접 딜러', url: './death-knight/#unholy' }
     ]
   },
   {
