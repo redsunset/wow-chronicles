@@ -85,8 +85,12 @@
     © 2026 redsunset. WoW Chronicles — Retail Dungeon Journal.
   </footer>
 
-  <script src="./data.js"></script>
+  <script src="./data/era1-classic-wotlk.js"></script>
+  <script src="./data/era2-cata-wod.js"></script>
+  <script src="./data/era3-legion-sl.js"></script>
+  <script src="./data/era4-df-midnight.js"></script>
   <script>
+    const EXPANSIONS = window.EXPANSIONS || [];
     const expListEl = document.getElementById('expList');
     const contentEl = document.getElementById('journalContent');
     const searchInput = document.getElementById('journalSearch');
@@ -94,7 +98,7 @@
     const sortToggleBtn = document.getElementById('sortToggle');
 
     let newestFirst = true;
-    let activeExpId = EXPANSIONS[0].id;
+    let activeExpId = 'midnight';
     let activeTab = 'zones'; // 'zones' | 'dungeons' | 'raids'
 
     // URL 해시로 특정 확장팩 직접 진입 지원 (예: #legion, #wotlk)
@@ -143,9 +147,9 @@
         ? '<span class="exp-pill current">CURRENT · 공략 진행 중</span>'
         : `<span class="exp-pill">${exp.year}년 출시</span>`;
 
-      let cardsHtml = '';
+      let bodyHtml = '';
       if (activeTab === 'zones') {
-        cardsHtml = exp.zones.map(z => `
+        bodyHtml = `<div class="entry-grid">${exp.zones.map(z => `
           <article class="entry-card" style="--exp-accent: ${exp.accent};">
             <div class="entry-head">
               <h3 class="entry-name">${z.name}</h3>
@@ -153,9 +157,9 @@
             </div>
             <p class="entry-note">${z.note}</p>
           </article>
-        `).join('');
+        `).join('')}</div>`;
       } else if (activeTab === 'dungeons') {
-        cardsHtml = exp.dungeons.map(d => `
+        bodyHtml = `<div class="entry-grid">${exp.dungeons.map(d => `
           <article class="entry-card" style="--exp-accent: ${exp.accent};">
             <div class="entry-head">
               <h3 class="entry-name">${d.name}</h3>
@@ -163,17 +167,24 @@
             </div>
             <p class="entry-note">${d.note}</p>
           </article>
-        `).join('');
+        `).join('')}</div>`;
       } else {
-        cardsHtml = exp.raids.map(r => `
-          <article class="entry-card" style="--exp-accent: ${exp.accent};">
-            <div class="entry-head">
-              <h3 class="entry-name">${r.name}</h3>
-              <span class="entry-sub">${r.zone}</span>
+        bodyHtml = `<div class="raid-list">${exp.raids.map(r => `
+          <article class="raid-card" style="--exp-accent: ${exp.accent};">
+            <div class="raid-head">
+              <h3 class="raid-title">${r.name}</h3>
+              <span class="raid-meta">${r.zone} · 우두머리 ${r.bosses.length}명</span>
             </div>
-            <p class="entry-note">핵심 우두머리: <strong>${r.boss}</strong></p>
+            <ol class="boss-list">
+              ${r.bosses.map((b, idx) => `
+                <li class="boss-chip">
+                  <span class="boss-num">${String(idx + 1).padStart(2, '0')}</span>
+                  <span>${b}</span>
+                </li>
+              `).join('')}
+            </ol>
           </article>
-        `).join('');
+        `).join('')}</div>`;
       }
 
       contentEl.innerHTML = `
@@ -199,7 +210,7 @@
           </button>
         </div>
 
-        <div class="entry-grid">${cardsHtml}</div>
+        ${bodyHtml}
       `;
 
       contentEl.querySelectorAll('.j-tab').forEach(tab => {
@@ -235,8 +246,9 @@
           }
         });
         exp.raids.forEach(r => {
-          if (`${r.name} ${r.zone} ${r.boss} ${exp.nameKo}`.toLowerCase().includes(q)) {
-            results.push({ type: '공격대', exp, name: r.name, sub: `${exp.nameKo} · ${r.zone}`, note: `핵심 우두머리: ${r.boss}` });
+          const bossStr = r.bosses.join(' · ');
+          if (`${r.name} ${r.zone} ${bossStr} ${exp.nameKo}`.toLowerCase().includes(q)) {
+            results.push({ type: '공격대', exp, name: r.name, sub: `${exp.nameKo} · ${r.zone}`, note: `우두머리 (${r.bosses.length}): ${bossStr}` });
           }
         });
       });

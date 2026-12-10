@@ -292,6 +292,67 @@
   word-break: keep-all;
 }
 
+/* 공격대 전체 네임드 로스터 카드 */
+.raid-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.raid-card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-left: 3px solid var(--exp-accent, #f59e0b);
+  padding: 18px 20px;
+}
+
+.raid-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.raid-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--gold-light);
+}
+
+.raid-meta {
+  font-size: 0.82rem;
+  color: var(--exp-accent, var(--accent-bright));
+}
+
+.boss-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 8px;
+}
+
+.boss-chip {
+  background: rgba(5, 5, 12, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 7px 10px;
+  font-size: 0.84rem;
+  color: var(--text-main);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.boss-num {
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  color: var(--exp-accent, var(--gold-main));
+  min-width: 18px;
+}
+
 .search-results-header {
   font-size: 0.92rem;
   color: var(--gold-light);
