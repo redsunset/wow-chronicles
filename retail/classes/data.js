@@ -87,9 +87,9 @@ window.WOW_CLASSES = [
     armor: '사슬',
     color: '#5ca4ff',
     specs: [
-      { name: '정기', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '고양', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '복원', role: 'healer', roleLabel: '힐러' }
+      { name: '정기', role: 'ranged', roleLabel: '원거리 딜러', url: './shaman/#elemental' },
+      { name: '고양', role: 'melee', roleLabel: '근접 딜러', url: './shaman/#enhancement' },
+      { name: '복원', role: 'healer', roleLabel: '힐러', url: './shaman/#restoration' }
     ]
   },
   {
