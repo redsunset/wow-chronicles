@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 도적(암살 · 무법 · 잠행) 딜사이클, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="도적 (암살 · 무법 · 잠행) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 도적 전 전문화 영웅 특성, 오프닝, 단일/광역 딜사이클, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/rogue/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/rogue/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23fff569' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>도적 (Rogue) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #fff569;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 도적
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">ROGUE · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">근접 딜러</span>
+          <span class="meta-pill">방어구: 가죽</span>
+          <span class="meta-pill">공대 시너지: 위축의 독 · 장막 · 속임수 거래</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_rogue.jpg" alt="도적 아이콘" />도적 (Rogue)</h1>
+      <p class="class-page-desc">
+        치명적인 독과 출혈의 암살, 끊임없는 고속 난전의 무법, 그림자 순간 폭딜의 잠행 세 가지 순수 근접 딜러 전문화를 갖춘 은신의 대가입니다.
+        <strong>교란</strong>·<strong>그림자 망토</strong>·<strong>구사일생</strong>으로 최상위 생존력을 보유하며, <strong>은폐의 장막</strong>과 <strong>속임수 거래</strong>, 다채로운 제어기로 신화+ 쐐기돌에서 빛을 발합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="도적 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="assassination" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_deadlybrew.jpg" alt="" />암살 (Assassination)</button>
+        <button type="button" class="spec-tab" data-spec="outlaw" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_waylay.jpg" alt="" />무법 (Outlaw)</button>
+        <button type="button" class="spec-tab" data-spec="subtlety" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_stealth.jpg" alt="" />잠행 (Subtlety)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 암살 도적 -->
+    <section class="spec-panel active" id="panel-assassination">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">암살 · 죽음추적자 (Deathstalker) 기준</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsZwAAAAAAzygtZAAAAAAttNzMzMzMGLzMzsNzyMz8AjxMjxYmZmxAYgFYGjGzGIbDYzAgZmBD">
+            <div class="talent-presets" role="group" aria-label="암살 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsZwAAAAAAzygtZAAAAAAttNzMzMzMGLzMzsNzyMz8AjxMjxYmZmxAYgFYGjGzGIbDYzAgZmBD">레이드 · 표준</button>
+              <button type="button" class="preset-btn" data-code="CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsNDGAAAAAYWGsNDAAAAAottZmZmZmxYZmZmtZWmZmZMjZMGzMGGADsAzY0Y2AZbAbGAMzMYA">레이드 · 순수 단일</button>
+              <button type="button" class="preset-btn" data-code="CMQAAAAAAAAAAAAAAAAAAAAAAYmlZmFDAAAAAAzygtZAAAAAAttNzMzMzMGLzMzsNzyMz8AmxMjxMmZMGADsAzY0YWAZbAbGAMzMDfA">신화+ 쐐기 · 필드</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="암살 도적 특성 문자열" value="CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsZwAAAAAAzygtZAAAAAAttNzMzMzMGLzMzsNzyMz8AjxMjxYmZmxAYgFYGjGzGIbDYzAgZmBD" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsZwAAAAAAzygtZAAAAAAttNzMzMzMGLzMzsNzyMz8AjxMjxYmZmxAYgFYGjGzGIbDYzAgZmBD" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CMQAAAAAAAAAAAAAAAAAAAAAAYmlxsZwAAAAAAzygtZAAAAAAttNzMzMzMGLzMzsNzyMz8AjxMjxYmZmxAYgFYGjGzGIbDYzAgZmBD" title="암살 도적 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">죽음추적자 주력 메타</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">죽음추적자 (Deathstalker)</span>
+                <span class="ht-badge">레이드 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                은신 매복으로 새긴 <strong>죽음추적자의 징표</strong>를 독살로 터뜨리며 폭발적인 단일·광역 독 피해를 누적하는 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">운명결속 (Fatebound)</span>
+                <span class="ht-badge">지속딜 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                동전 던지기 중첩을 통해 꾸준한 추가 피해를 입히는 직관적 구조이지만, 폭발력은 죽음추적자가 앞섭니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">민첩</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            암살은 독과 출혈 피해가 핵심이므로 <strong>특화</strong>(독·출혈 증폭)와 <strong>치명타</strong>(운명의 낙인 기력·연계 점수 시너지) 효율이 매우 높습니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">은신 진입 · 죽음표식 · 왕의 파멸</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>은신 상태에서 <a href="https://www.wowhead.com/ko/spell=8676" target="_blank" rel="noopener noreferrer" class="skill-link">매복</a>(죽음추적자의 징표) → <a href="https://www.wowhead.com/ko/spell=703" target="_blank" rel="noopener noreferrer" class="skill-link">목조르기</a> → <a href="https://www.wowhead.com/ko/spell=1943" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>로 출혈 기반을 깝니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=360194" target="_blank" rel="noopener noreferrer" class="skill-link">죽음표식</a> + 장신구/물약을 켜고 즉시 <a href="https://www.wowhead.com/ko/spell=385627" target="_blank" rel="noopener noreferrer" class="skill-link">왕의 파멸</a>을 시전합니다.</span></li>
+            <li><span class="step-num">03</span><span>왕의 파멸 지속 시간 동안 <a href="https://www.wowhead.com/ko/spell=32645" target="_blank" rel="noopener noreferrer" class="skill-link">독살</a> 버프를 유지하며 <a href="https://www.wowhead.com/ko/spell=1329" target="_blank" rel="noopener noreferrer" class="skill-link">절단</a>과 <a href="https://www.wowhead.com/ko/spell=32645" target="_blank" rel="noopener noreferrer" class="skill-link">독살</a>을 쉼 없이 몰아칩니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=703" target="_blank" rel="noopener noreferrer" class="skill-link">목조르기</a>와 <a href="https://www.wowhead.com/ko/spell=1943" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>이 절대 끊기지 않도록 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=360194" target="_blank" rel="noopener noreferrer" class="skill-link">죽음표식</a>(2분)과 <a href="https://www.wowhead.com/ko/spell=385627" target="_blank" rel="noopener noreferrer" class="skill-link">왕의 파멸</a>(1분)을 맞춰 폭딜 창을 엽니다.</span></li>
+                <li><span class="step-num">03</span><span>연계 점수 5점 이상에서 <a href="https://www.wowhead.com/ko/spell=32645" target="_blank" rel="noopener noreferrer" class="skill-link">독살</a>을 소모하며 독살 버프 가동률을 극대화합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>은신 상태(또는 <a href="https://www.wowhead.com/ko/spell=1856" target="_blank" rel="noopener noreferrer" class="skill-link">소멸</a>)에서 <a href="https://www.wowhead.com/ko/spell=703" target="_blank" rel="noopener noreferrer" class="skill-link">목조르기</a>와 <a href="https://www.wowhead.com/ko/spell=1943" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>을 다수 대상에 빠르게 뿌려 기력 재생을 극대화합니다.</span></li>
+                <li><span class="step-num">02</span><span>3타겟 이상에서는 <a href="https://www.wowhead.com/ko/spell=51723" target="_blank" rel="noopener noreferrer" class="skill-link">칼날 부채</a>로 연계 점수를 빠르게 채웁니다.</span></li>
+                <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=121411" target="_blank" rel="noopener noreferrer" class="skill-link">혈폭풍</a>과 <a href="https://www.wowhead.com/ko/spell=32645" target="_blank" rel="noopener noreferrer" class="skill-link">독살</a>로 광역 출혈·독 폭탄을 연쇄 발동시킵니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 무법 도적 -->
+    <section class="spec-panel" id="panel-outlaw">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">무법 · 기만자 (Trickster) 기준</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CQQAAAAAAAAAAAAAAAAAAAAAAAgx2MMzMmZmtZmZmZMmF4BmZbaZw2MAAAAAAbbzMzwMzMziZmZbAAAAYmBAjZxwQGYWYhWYjBYmBDMA">
+            <div class="talent-presets" role="group" aria-label="무법 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CQQAAAAAAAAAAAAAAAAAAAAAAAgx2MMzMmZmtZmZmZMmF4BmZbaZw2MAAAAAAbbzMzwMzMziZmZbAAAAYmBAjZxwQGYWYhWYjBYmBDMA">레이드 단일 · 기만자</button>
+              <button type="button" class="preset-btn" data-code="CQQAAAAAAAAAAAAAAAAAAAAAAAgx2MMzMjZmtZmZMzMzsAmZbaZw2MAAAAAAbbzMzwMzMziZmZbAAAAYmBAjZxwQGYWYhWYjBYmBDMA">신화+ 쐐기 / 클리브 · 기만자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="무법 도적 특성 문자열" value="CQQAAAAAAAAAAAAAAAAAAAAAAAgx2MMzMmZmtZmZmZMmF4BmZbaZw2MAAAAAAbbzMzwMzMziZmZbAAAAYmBAjZxwQGYWYhWYjBYmBDMA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CQQAAAAAAAAAAAAAAAAAAAAAAAgx2MMzMmZmtZmZmZMmF4BmZbaZw2MAAAAAAbbzMzwMzMziZmZbAAAAYmBAjZxwQGYWYhWYjBYmBDMA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CQQAAAAAAAAAAAAAAAAAAAAAAAgx2MMzMmZmtZmZmZMmF4BmZbaZw2MAAAAAAbbzMzwMzMziZmZbAAAAYmBAjZxwQGYWYhWYjBYmBDMA" title="무법 도적 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">기만자 주력 메타</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">기만자 (Trickster)</span>
+                <span class="ht-badge">레이드 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>보이지 않는 칼날</strong>과 <strong>최후의 일격(Coup de Grace)</strong>을 통해 무법의 고속 전투에 묵직한 한 방과 클리브 화력을 더합니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">운명결속 (Fatebound)</span>
+                <span class="ht-badge">단순 운용 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                별도 추가 버튼 없이 패시브로 화력을 올려주지만, 현재 메타 화력은 기만자가 우세합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">민첩</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+          </div>
+          <p class="stat-note">
+            무법은 물리·근접 스킬 비중이 매우 높아 <strong>유연성</strong>과 <strong>치명타</strong> 효율이 높으며, 아드레날린 촉진으로 가속을 자체 수급합니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">아드레날린 촉진 · 미간 적중 연타</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>전투 직전 <a href="https://www.wowhead.com/ko/spell=315508" target="_blank" rel="noopener noreferrer" class="skill-link">뼈주사위</a>를 굴리고 <a href="https://www.wowhead.com/ko/spell=13750" target="_blank" rel="noopener noreferrer" class="skill-link">아드레날린 촉진</a>을 켠 상태로 은신 진입합니다.</span></li>
+            <li><span class="step-num">02</span><span>은신 지속 창(지하 세계의 일격) 동안 <a href="https://www.wowhead.com/ko/spell=315341" target="_blank" rel="noopener noreferrer" class="skill-link">미간 적중</a>을 쿨다운 없이 연속으로 꽂아 넣습니다.</span></li>
+            <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=1856" target="_blank" rel="noopener noreferrer" class="skill-link">소멸</a>을 공격 쿨기로 활용해 다시 은신 창을 열고 미간 적중 연타를 이어갑니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=13750" target="_blank" rel="noopener noreferrer" class="skill-link">아드레날린 촉진</a>과 <a href="https://www.wowhead.com/ko/spell=315508" target="_blank" rel="noopener noreferrer" class="skill-link">뼈주사위</a> 버프를 상시 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span>연계 점수 5~6점 이상에서 <a href="https://www.wowhead.com/ko/spell=315341" target="_blank" rel="noopener noreferrer" class="skill-link">미간 적중</a>(최우선) → <a href="https://www.wowhead.com/ko/spell=2098" target="_blank" rel="noopener noreferrer" class="skill-link">속결</a>로 빠르게 소모해 쿨을 줄입니다.</span></li>
+                <li><span class="step-num">03</span><span>기회 발동 시 <a href="https://www.wowhead.com/ko/spell=185763" target="_blank" rel="noopener noreferrer" class="skill-link">권총 사격</a>, 기본 수급은 <a href="https://www.wowhead.com/ko/spell=193315" target="_blank" rel="noopener noreferrer" class="skill-link">사악한 일격</a>을 사용합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 2~8타겟)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>2타겟 이상이면 <a href="https://www.wowhead.com/ko/spell=13877" target="_blank" rel="noopener noreferrer" class="skill-link">폭풍의 칼날</a>을 상시 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span>폭풍의 칼날이 켜진 상태에서 단일 사이클을 그대로 고속 회전시키면 모든 피해가 주변 8타겟까지 전이됩니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 잠행 도적 -->
+    <section class="spec-panel" id="panel-subtlety">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">잠행 · 기만자 (Trickster) 기준</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbbjxMjZgZmZGzMbzYGbbzMzMzMjBjZ2GAAAAGMGwY2MMwAziWoFbYGwMDmxA">
+            <div class="talent-presets" role="group" aria-label="잠행 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbbjxMjZgZmZGzMbzYGbbzMzMzMjBjZ2GAAAAGMGwY2MMwAziWoFbYGwMDmxA">레이드 단일 · 기만자</button>
+              <button type="button" class="preset-btn" data-code="CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbLjxMjZgZmZGzMbzYGbbzMzMzMjBjZ2GAAAAGMGwYWMMwAziWoFbYGwMDmxA">레이드 폭딜 · 기만자</button>
+              <button type="button" class="preset-btn" data-code="CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbLjxMjZMMzMzwMbzYGbbzMzMzMjBjZ2GAAAAGMGwYWMMwAziWoFbYGwMDmxA">신화+ 쐐기 · 기만자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="잠행 도적 특성 문자열" value="CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbbjxMjZgZmZGzMbzYGbbzMzMzMjBjZ2GAAAAGMGwY2MMwAziWoFbYGwMDmxA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbbjxMjZgZmZGzMbzYGbbzMzMzMjBjZ2GAAAAGMGwY2MMwAziWoFbYGwMDmxA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CUQAAAAAAAAAAAAAAAAAAAAAAAgx2MAAAAAwsMGLTMbbjxMjZgZmZGzMbzYGbbzMzMzMjBjZ2GAAAAGMGwY2MMwAziWoFbYGwMDmxA" title="잠행 도적 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">기만자 주력 메타</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">기만자 (Trickster)</span>
+                <span class="ht-badge">레이드 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>최후의 일격</strong>과 <strong>기민한 속임수</strong>로 어둠의 춤 구간 순간 폭발력과 우선 대상 점사 능력을 극대화합니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">죽음추적자 (Deathstalker)</span>
+                <span class="ht-badge">단일 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                징표 기반의 단일 누적 딜이 우수하나, 전반적인 레이드·쐐기 유연성은 기만자가 주류입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">민첩</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+          </div>
+          <p class="stat-note">
+            잠행은 마무리 일격(<a href="https://www.wowhead.com/ko/spell=196819" target="_blank" rel="noopener noreferrer" class="skill-link">절개</a>·<a href="https://www.wowhead.com/ko/spell=280719" target="_blank" rel="noopener noreferrer" class="skill-link">은밀한 기술</a>) 피해를 직접 증폭시키는 <strong>특화</strong>가 가장 핵심입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">어둠의 칼날 · 어둠의 춤 · 은밀한 기술</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>은신 상태에서 <a href="https://www.wowhead.com/ko/spell=185438" target="_blank" rel="noopener noreferrer" class="skill-link">그림자 일격</a>으로 진입하고 <a href="https://www.wowhead.com/ko/spell=1943" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>을 겁니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=121471" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 칼날</a> + <a href="https://www.wowhead.com/ko/spell=212283" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 상징</a> + <a href="https://www.wowhead.com/ko/spell=185313" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 춤</a> + 장신구를 동시에 켭니다.</span></li>
+            <li><span class="step-num">03</span><span>풀 연계 점수로 <a href="https://www.wowhead.com/ko/spell=280719" target="_blank" rel="noopener noreferrer" class="skill-link">은밀한 기술</a> → <a href="https://www.wowhead.com/ko/spell=185438" target="_blank" rel="noopener noreferrer" class="skill-link">그림자 일격</a> → <a href="https://www.wowhead.com/ko/spell=196819" target="_blank" rel="noopener noreferrer" class="skill-link">절개</a>를 몰아칩니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=212283" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 상징</a>과 <a href="https://www.wowhead.com/ko/spell=185313" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 춤</a>을 묶어 폭딜 창을 엽니다.</span></li>
+                <li><span class="step-num">02</span><span>어둠의 춤 중에는 <a href="https://www.wowhead.com/ko/spell=185438" target="_blank" rel="noopener noreferrer" class="skill-link">그림자 일격</a>으로 수급하고 <a href="https://www.wowhead.com/ko/spell=280719" target="_blank" rel="noopener noreferrer" class="skill-link">은밀한 기술</a>과 <a href="https://www.wowhead.com/ko/spell=196819" target="_blank" rel="noopener noreferrer" class="skill-link">절개</a>로 소모합니다.</span></li>
+                <li><span class="step-num">03</span><span>비춤 구간에는 <a href="https://www.wowhead.com/ko/spell=53" target="_blank" rel="noopener noreferrer" class="skill-link">기습</a>(어스름 칼날)으로 기력을 관리하며 다음 춤을 준비합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=197835" target="_blank" rel="noopener noreferrer" class="skill-link">표창 폭풍</a>으로 연계 점수를 한 번에 채웁니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=280719" target="_blank" rel="noopener noreferrer" class="skill-link">은밀한 기술</a>과 <a href="https://www.wowhead.com/ko/spell=319175" target="_blank" rel="noopener noreferrer" class="skill-link">검은 화약</a>으로 폭발적인 광역 피해를 입힙니다.</span></li>
+                <li><span class="step-num">03</span><span>보스·정예 몹 점사가 필요할 때는 광역 수급 후 단일 <a href="https://www.wowhead.com/ko/spell=196819" target="_blank" rel="noopener noreferrer" class="skill-link">절개</a>(퍼널 딜)로 녹입니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">빠른 단기 처치: 잠행 / 꾸준한 난전: 무법</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>잠행 (필드 퀘스트 추천)</strong>: 은신 <a href="https://www.wowhead.com/ko/spell=185438" target="_blank" rel="noopener noreferrer" class="skill-link">그림자 일격</a> 순간이동과 짧은 어둠의 춤으로 일반 몹을 순식간에 처치하고 다음 몹으로 넘어갈 수 있습니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>무법 (다수 몹 전투)</strong>: <a href="https://www.wowhead.com/ko/spell=13877" target="_blank" rel="noopener noreferrer" class="skill-link">폭풍의 칼날</a>과 갈고리 던지기로 쾌적한 근접 난전이 가능합니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>생존 습관</strong>: <a href="https://www.wowhead.com/ko/spell=185311" target="_blank" rel="noopener noreferrer" class="skill-link">진홍빛 약병</a>을 쿨마다 마시고, 광역 패턴에는 <a href="https://www.wowhead.com/ko/spell=1966" target="_blank" rel="noopener noreferrer" class="skill-link">교란</a>과 <a href="https://www.wowhead.com/ko/spell=31224" target="_blank" rel="noopener noreferrer" class="skill-link">그림자 망토</a>를 적극 활용하세요.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>도적 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">주시/탱커 자동 속임수 거래</span>
+                <button type="button" class="copy-btn" data-copy="macro-tricks">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-tricks">#showtooltip 속임수 거래
+/cast [@focus,help][@targettarget,help] 속임수 거래</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 발차기 (차단)</span>
+                <button type="button" class="copy-btn" data-copy="macro-kick">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-kick">#showtooltip 발차기
+/cast [@mouseover,harm,nodead][harm,nodead] 발차기</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 실명 (긴급 메즈)</span>
+                <button type="button" class="copy-btn" data-copy="macro-blind">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-blind">#showtooltip 실명
+/cast [@mouseover,harm,nodead][harm,nodead] 실명</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">은신 안전 토글 (연타해도 풀리지 않음)</span>
+                <button type="button" class="copy-btn" data-copy="macro-stealth">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-stealth">#showtooltip 은신
+/cast !은신</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>도적 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.method.gg/guides/assassination-rogue" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Rogue ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/rogue" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Rogue ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/rogue" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io Rogue ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Rogue Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

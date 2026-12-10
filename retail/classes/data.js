@@ -48,9 +48,9 @@ window.WOW_CLASSES = [
     armor: '가죽',
     color: '#fff569',
     specs: [
-      { name: '암살', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '무법', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '잠행', role: 'melee', roleLabel: '근접 딜러' }
+      { name: '암살', role: 'melee', roleLabel: '근접 딜러', url: './rogue/#assassination' },
+      { name: '무법', role: 'melee', roleLabel: '근접 딜러', url: './rogue/#outlaw' },
+      { name: '잠행', role: 'melee', roleLabel: '근접 딜러', url: './rogue/#subtlety' }
     ]
   },
   {
