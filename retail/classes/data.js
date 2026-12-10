@@ -153,8 +153,9 @@ window.WOW_CLASSES = [
     armor: '가죽',
     color: '#d084ff',
     specs: [
-      { name: '파멸', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '복수', role: 'tank', roleLabel: '탱커' }
+      { name: '파멸', role: 'melee', roleLabel: '근접 딜러', url: './demon-hunter/#havoc' },
+      { name: '복수', role: 'tank', roleLabel: '탱커', url: './demon-hunter/#vengeance' },
+      { name: '포식', role: 'ranged', roleLabel: '중거리 딜러', url: './demon-hunter/#devourer' }
     ]
   },
   {

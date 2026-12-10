@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 악마사냥꾼(파멸 · 복수 · 포식) 딜사이클, 탱킹, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="악마사냥꾼 (파멸 · 복수 · 포식) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 악마사냥꾼 전 3전문화(신규 포식 포함) 영웅 특성, 오프닝, 딜/탱 사이클, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/demon-hunter/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/demon-hunter/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23d084ff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>악마사냥꾼 (Demon Hunter) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #d084ff;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 악마사냥꾼
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">DEMON HUNTER · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">근접 · 중거리 공허 딜러 · 탱커</span>
+          <span class="meta-pill">방어구: 가죽</span>
+          <span class="meta-pill">공대 시너지: 혼돈의 낙인(마법 +5%) · 어둠</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_demonhunter.jpg" alt="악마사냥꾼 아이콘" />악마사냥꾼 (Demon Hunter)</h1>
+      <p class="class-page-desc">
+        압도적 기동성의 근접 딜러 파멸, 인장 제어의 최강 쐐기 탱커 복수, 그리고 한밤(Midnight)에서 새롭게 합류한 공허 전문화 <strong>포식(Devourer)</strong>을 갖춘 영웅 직업입니다.
+        공대 마법 피해 +5% 시너지(<strong>혼돈의 낙인</strong>)와 공대 생존기 <strong>어둠</strong>, 이단 점프·활공의 탁월한 기동성을 자랑합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="악마사냥꾼 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="havoc" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_demonhunter_specdps.jpg" alt="" />파멸 (Havoc)</button>
+        <button type="button" class="spec-tab" data-spec="vengeance" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_demonhunter_spectank.jpg" alt="" />복수 (Vengeance)</button>
+        <button type="button" class="spec-tab" data-spec="devourer" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_soulleech_3.jpg" alt="" />포식 (Devourer ★)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 파멸 악마사냥꾼 -->
+    <section class="spec-panel active" id="panel-havoc">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">파멸 · 지옥상흔 (Fel-Scarred) / 알드라치 파괴자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CEkAAAAAAAAAAAAAAAAAAAAAAYmZGzMz2MmZmxMzkxMDAAAAAAY2MmtZYmBPwMWmZegZYmxYWGYbWMjhZTTjZmxwGAAAAAAAAzMYAAAAYA">
+            <div class="talent-presets" role="group" aria-label="파멸 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CEkAAAAAAAAAAAAAAAAAAAAAAYmZGzMz2MmZmxMzkxMDAAAAAAY2MmtZYmBPwMWmZegZYmxYWGYbWMjhZTTjZmxwGAAAAAAAAzMYAAAAYA">레이드 클리브 · 지옥상흔 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CEkAAAAAAAAAAAAAAAAAAAAAAYAzMz2MmZmxMzkxMDAAAAAAY2MmtZYmxyMzYZm5BmZWmZWGjB2mFzYY200wMjhNAAAAAAAAmZwAAAAwA">레이드 단일 · 지옥상흔</button>
+              <button type="button" class="preset-btn" data-code="CEkAAAAAAAAAAAAAAAAAAAAAAYmZGzMz2MmZmxMzkxMDAAAAAAY2MmtZYmBmxyMzDMDzMGzyAbziZMMbaaMzMG2AAAAGAAAAzMYAAAAYA">신화+ 쐐기 · 지옥상흔 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CEkAAAAAAAAAAAAAAAAAAAAAAYgZmZ2mxMzMmZmMmZAAAAAAAzmxsNDzMz2MzYZmxMWmZYmlZ2mBDjlNmkxMjhFAAAAAAAwMDwAAAAwA">레이드 · 알드라치 파괴자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="파멸 악마사냥꾼 특성 문자열" value="CEkAAAAAAAAAAAAAAAAAAAAAAYmZGzMz2MmZmxMzkxMDAAAAAAY2MmtZYmBPwMWmZegZYmxYWGYbWMjhZTTjZmxwGAAAAAAAAzMYAAAAYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CEkAAAAAAAAAAAAAAAAAAAAAAYmZGzMz2MmZmxMzkxMDAAAAAAY2MmtZYmBPwMWmZegZYmxYWGYbWMjhZTTjZmxwGAAAAAAAAzMYAAAAYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CEkAAAAAAAAAAAAAAAAAAAAAAYmZGzMz2MmZmxMzkxMDAAAAAAY2MmtZYmBPwMWmZegZYmxYWGYbWMjhZTTjZmxwGAAAAAAAAzMYAAAAYA" title="파멸 악마사냥꾼 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">지옥상흔 주력 · 알드라치 파괴자 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">지옥상흔 (Fel-Scarred)</span>
+                <span class="ht-badge">레이드 · 쐐기 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>악마의 쇄도</strong>와 탈태 강화로 직관적이고 폭발적인 광역·단일 화력을 뽑아내는 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">알드라치 파괴자 (Aldrachi Reaver)</span>
+                <span class="ht-badge">단일 · 우선 점사</span>
+              </div>
+              <p class="ht-desc">
+                <strong>파괴자의 글레이브</strong> 연계로 높은 단일 대상 화력과 추가 생존력을 제공합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">민첩</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            파멸은 혼돈 피해와 이동 속도를 올려주는 <strong>특화</strong>와 격노 환급·폭딜을 돕는 <strong>치명타</strong> 효율이 높습니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 &amp; 딜사이클</span><span class="guide-box-title-right"><span class="guide-box-sub">안광 → 정수 파쇄 → 죽음의 휩쓸기 · 탈태 초기화</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 / 폭딜 창</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=258920" target="_blank" rel="noopener noreferrer" class="skill-link">제물의 오라</a>와 <a href="https://www.wowhead.com/ko/spell=370965" target="_blank" rel="noopener noreferrer" class="skill-link">사냥</a>으로 진입한 뒤 <a href="https://www.wowhead.com/ko/spell=198013" target="_blank" rel="noopener noreferrer" class="skill-link">안광</a>으로 악마성(탈태)을 켭니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=258860" target="_blank" rel="noopener noreferrer" class="skill-link">정수 파쇄</a> 직후 강화된 <a href="https://www.wowhead.com/ko/spell=188499" target="_blank" rel="noopener noreferrer" class="skill-link">죽음의 휩쓸기</a>(칼춤)와 <a href="https://www.wowhead.com/ko/spell=162794" target="_blank" rel="noopener noreferrer" class="skill-link">파멸</a>(혼돈의 일격)을 몰아칩니다.</span></li>
+                <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=191427" target="_blank" rel="noopener noreferrer" class="skill-link">탈태</a>로 안광·칼춤 쿨을 초기화해 2연속 폭딜을 이어갑니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=198013" target="_blank" rel="noopener noreferrer" class="skill-link">안광</a>, <a href="https://www.wowhead.com/ko/spell=188499" target="_blank" rel="noopener noreferrer" class="skill-link">칼춤</a>(죽음의 휩쓸기), <a href="https://www.wowhead.com/ko/spell=258920" target="_blank" rel="noopener noreferrer" class="skill-link">제물의 오라</a>, <a href="https://www.wowhead.com/ko/spell=204596" target="_blank" rel="noopener noreferrer" class="skill-link">불꽃의 인장</a>이 모두 자연스럽게 광역 화력으로 이어집니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=195072" target="_blank" rel="noopener noreferrer" class="skill-link">지옥 돌진</a> / <a href="https://www.wowhead.com/ko/spell=198793" target="_blank" rel="noopener noreferrer" class="skill-link">복수의 퇴각</a>으로 관성 버프를 유지하며 폭딜합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 복수 악마사냥꾼 -->
+    <section class="spec-panel" id="panel-vengeance">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">복수 · 말살자 (Annihilator) / 알드라치 파괴자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMzMjMzMYWMzMjBjZGzYGzMDzMzM2MzsNGAAAAAAAIgZmxGAAAAGMmZmZ2abmZGAYAAAAMA">
+            <div class="talent-presets" role="group" aria-label="복수 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMzMjMzMYWMzMjBjZGzYGzMDzMzM2MzsNGAAAAAAAIgZmxGAAAAGMmZmZ2abmZGAYAAAAMA">레이드 · 말살자</button>
+              <button type="button" class="preset-btn" data-code="CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMMzkZmB2MjZwMjZGzMzMzYwMzM2YmtxwAAAAAAAIgZmZ2AAAAwAzMzMzWbzMzAADAAAgB">신화+ 쐐기 · 말살자</button>
+              <button type="button" class="preset-btn" data-code="CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMzMjMzMYWMzMjBjZGzYGzMDzMzM2MzsNGAAAAwsNDGGLLMhhZmxCAAAAGMAEgZGgBAAAwA">레이드 · 알드라치 파괴자</button>
+              <button type="button" class="preset-btn" data-code="CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMMzkZmB2MjZwMjZGzMzMzYwMzM2YmtxwAAAAwsNDGGLLMhhZmZWAAAAwADgAMzAMAAAAG">신화+ 쐐기 · 알드라치 파괴자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="복수 악마사냥꾼 특성 문자열" value="CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMzMjMzMYWMzMjBjZGzYGzMDzMzM2MzsNGAAAAAAAIgZmxGAAAAGMmZmZ2abmZGAYAAAAMA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMzMjMzMYWMzMjBjZGzYGzMDzMzM2MzsNGAAAAAAAIgZmxGAAAAGMmZmZ2abmZGAYAAAAMA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CUkAAAAAAAAAAAAAAAAAAAAAAAAMjZmZMzMjMzMYWMzMjBjZGzYGzMDzMzM2MzsNGAAAAAAAIgZmxGAAAAGMmZmZ2abmZGAYAAAAMA" title="복수 악마사냥꾼 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">말살자 vs 알드라치 파괴자</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">말살자 (Annihilator)</span>
+                <span class="ht-badge">한밤 신규 · 주력</span>
+              </div>
+              <p class="ht-desc">
+                공허 유성 소환과 영혼 파편 시너지로 강력한 광역 어그로·지속 화력·안정적 자힐을 동시에 제공합니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">알드라치 파괴자 (Aldrachi Reaver)</span>
+                <span class="ht-badge">고단 생존 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                <strong>파괴자의 글레이브</strong>를 통한 추가 피해 감소와 강력한 단일 방어력이 돋보입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">민첩 · 아이템 레벨</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+          </div>
+          <p class="stat-note">
+            <strong>가속</strong>은 <a href="https://www.wowhead.com/ko/spell=203720" target="_blank" rel="noopener noreferrer" class="skill-link">악마 쐐기</a> 가동률과 영혼 파편 수급의 핵심이며, <strong>치명타</strong>는 무기 막기와 딜을 동시에 올려줍니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 탱킹 운영</span><span class="guide-box-title-right"><span class="guide-box-sub">악마 쐐기 상시 유지 · 인장 연계 제어</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>진입 직전 <a href="https://www.wowhead.com/ko/spell=203720" target="_blank" rel="noopener noreferrer" class="skill-link">악마 쐐기</a>를 켜고 <a href="https://www.wowhead.com/ko/spell=204596" target="_blank" rel="noopener noreferrer" class="skill-link">불꽃의 인장</a> + <a href="https://www.wowhead.com/ko/spell=204021" target="_blank" rel="noopener noreferrer" class="skill-link">불타는 낙인</a>으로 피해 감소를 걸며 어그로를 잡습니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=263642" target="_blank" rel="noopener noreferrer" class="skill-link">균열</a>로 영혼 파편을 생성하고 4~5개 모이면 <a href="https://www.wowhead.com/ko/spell=247454" target="_blank" rel="noopener noreferrer" class="skill-link">영혼 폭탄</a> / <a href="https://www.wowhead.com/ko/spell=228477" target="_blank" rel="noopener noreferrer" class="skill-link">영혼 베어내기</a>로 즉시 자힐합니다.</span></li>
+            <li><span class="step-num">03</span><span>쐐기 풀링 시 <a href="https://www.wowhead.com/ko/spell=202138" target="_blank" rel="noopener noreferrer" class="skill-link">사슬의 인장</a>(모으기) → <a href="https://www.wowhead.com/ko/spell=202137" target="_blank" rel="noopener noreferrer" class="skill-link">침묵의 인장</a> → <a href="https://www.wowhead.com/ko/spell=207684" target="_blank" rel="noopener noreferrer" class="skill-link">고통의 인장</a>으로 몹 무리를 완벽히 제압합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 포식 악마사냥꾼 (한밤 신규 전문화) -->
+    <section class="spec-panel" id="panel-devourer">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">포식 · 말살자 (Annihilator) / 공허상흔</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMzMzMjZmZGzsYGjFtswMzMzWbzMzAYGDABegxghB">
+            <div class="talent-presets" role="group" aria-label="포식 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMzMzMjZmZGzsYGjFtswMzMzWbzMzAYGDABegxghB">레이드 단일 · 말살자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMzMzMzMzMDzsYGjFZhZmZmt2mZmBwwAQgHYMDjZA">신화+ 쐐기 · 말살자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMmZmZMzMDzsMzYsptFAEwAYMzMbzMTz2MbzMMmxA">레이드 단일 · 공허상흔</button>
+              <button type="button" class="preset-btn" data-code="CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMmZmZmZmZYmlZYsplFAEwAYMzMbzMTz2MbzMDmxA">신화+ 쐐기 · 공허상흔</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="포식 악마사냥꾼 특성 문자열" value="CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMzMzMjZmZGzsYGjFtswMzMzWbzMzAYGDABegxghB" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMzMzMjZmZGzsYGjFtswMzMzWbzMzAYGDABegxghB" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CgcBAAAAAAAAAAAAAAAAAAAAAAAWmxMzMzMzMGmBAAAAAAgxsNYGAAAAAAAAmxMMzMzMjZmZGzsYGjFtswMzMzWbzMzAYGDABegxghB" title="포식 악마사냥꾼 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">말살자 주력 · 공허상흔 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">말살자 (Annihilator)</span>
+                <span class="ht-badge">레이드 · 쐐기 추천</span>
+              </div>
+              <p class="ht-desc">
+                공허 유성과 <strong>붕괴하는 별(Collapsing Star)</strong>의 폭발적인 중거리 공허 화력으로 단일·광역 모두에서 주력으로 채택됩니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">공허상흔 (Void-Scarred)</span>
+                <span class="ht-badge">공허 탈태 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                <strong>공허 탈태(Void Metamorphosis)</strong> 구간을 극대화해 짧은 집중 폭딜에 특화된 대안 빌드입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 컨셉 &amp; 운용 요약</span><span class="guide-box-title-right"><span class="guide-box-sub">한밤(Midnight) 신규 중거리 공허 딜러</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>공허 영혼 수급</strong>: 중거리 공허 주문으로 영혼 파편을 생성·흡수해 <strong>공허 탈태</strong> 게이지를 빠르게 채웁니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>공허 탈태 폭딜</strong>: 공허 탈태를 유지하는 동안 핵심 소모기(공허 광선·붕괴하는 별)를 연속으로 쏟아붓는 것이 딜의 핵심입니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>기동성 활용</strong>: 악마사냥꾼 특유의 이동기와 공허 도약으로 바닥 패턴을 피하면서도 끊김 없이 딜을 유지합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">빠른 사냥: 파멸 / 몰이사냥·인던: 복수</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>파멸 (필드 퀘스트 추천)</strong>: 영혼 파편 자동 자힐과 지옥 돌진·활공의 압도적인 이동 속도로 퀘스트 동선이 매우 빠릅니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>복수 (몰이사냥 · 던전 매칭)</strong>: 탱커 즉시 매칭과 인장 광역 제어로 대규모 몹을 한 번에 정리할 수 있습니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>생존 습관</strong>: 위험 시 <a href="https://www.wowhead.com/ko/spell=198589" target="_blank" rel="noopener noreferrer" class="skill-link">흐릿해지기</a>(파멸)와 <a href="https://www.wowhead.com/ko/spell=196718" target="_blank" rel="noopener noreferrer" class="skill-link">어둠</a>으로 회피·피해 감소를 챙기세요.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>악마사냥꾼 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 분열 (차단)</span>
+                <button type="button" class="copy-btn" data-copy="macro-disrupt">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-disrupt">#showtooltip 분열
+/cast [@mouseover,harm,nodead][harm,nodead] 분열</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">발밑 자동 불꽃의 인장</span>
+                <button type="button" class="copy-btn" data-copy="macro-sigil">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-sigil">#showtooltip 불꽃의 인장
+/cast [@player] 불꽃의 인장</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">커서 위치 침묵의 인장 / 탈태</span>
+                <button type="button" class="copy-btn" data-copy="macro-silence">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-silence">#showtooltip 침묵의 인장
+/cast [@cursor] 침묵의 인장</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 마법 삼키기 (적 이로운 효과 해제)</span>
+                <button type="button" class="copy-btn" data-copy="macro-consume">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-consume">#showtooltip 마법 삼키기
+/cast [@mouseover,harm,nodead][harm,nodead] 마법 삼키기</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>악마사냥꾼 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.method.gg/guides/havoc-demon-hunter" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Demon Hunter ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/demon-hunter" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead DH ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/demon-hunter" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io DH ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Demon Hunter Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
