@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 전사(무기 · 분노 · 방어) 딜사이클, 탱킹 운영, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="전사 (무기 · 분노 · 방어) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 전사 전 전문화 영웅 특성, 오프닝, 단일/광역 딜사이클, 방어 탱킹, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/warrior/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/warrior/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23d6b28d' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>전사 (Warrior) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #d6b28d;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 전사
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">WARRIOR · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">근접 딜러 · 탱커</span>
+          <span class="meta-pill">방어구: 판금</span>
+          <span class="meta-pill">공대 시너지: 전투의 외침 · 재집결의 함성</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_warrior.jpg" alt="전사 아이콘" />전사 (Warrior)</h1>
+      <p class="class-page-desc">
+        무기·분노 두 근접 딜러 전문화와 압도적인 물리 방어력을 자랑하는 방어 탱커 전문화를 갖춘 판금 전투의 대가입니다.
+        탁월한 돌진·도약 기동성, 강력한 마무리 일격 화력, 그리고 공대 필수 버프인 <strong>전투의 외침</strong>과 생존기 <strong>재집결의 함성</strong>을 제공합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="전사 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="arms" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_savageblow.jpg" alt="" />무기 (Arms)</button>
+        <button type="button" class="spec-tab" data-spec="fury" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_innerrage.jpg" alt="" />분노 (Fury)</button>
+        <button type="button" class="spec-tab" data-spec="protection" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_defensivestance.jpg" alt="" />방어 (Protection)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 무기 전사 -->
+    <section class="spec-panel active" id="panel-arms">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">무기 · 학살자 (Slayer) / 거신 (Colossus)</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CcEAAAAAAAAAAAAAAAAAAAAAAAzMzsMzMmZGAAAghphZGzMWmZmZGMmZAAAAAMzyMDIMWWGYBMgZYCZGsBmZYsNwyMLDwMDAmhBA">
+            <div class="talent-presets" role="group" aria-label="무기 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CcEAAAAAAAAAAAAAAAAAAAAAAAzMzsMzMmZGAAAghphZGzMWmZmZGMmZAAAAAMzyMDIMWWGYBMgZYCZGsBmZYsNwyMLDwMDAmhBA">레이드 단일 · 학살자</button>
+              <button type="button" class="preset-btn" data-code="CcEASWsDSHNyPDXnbxuIhH3ZdjZmZmFzYmZGAAAghphZGzMWmZmZGMmZAAAAAMWmZgJMW2GYBMgZYCZGsBmZYsNYWmZbAmZAwMMA">신화+ 쐐기 · 학살자</button>
+              <button type="button" class="preset-btn" data-code="CcEAAAAAAAAAAAAAAAAAAAAAAAzMzsMzMmZAAAAMMNMGzwyMzMzwMmZAAAAAM2mZAZBYzMG2gBmRb0YwCYmBz2MYZmlBzMAgZGGA">레이드 단일 · 거신</button>
+              <button type="button" class="preset-btn" data-code="CcEAAAAAAAAAAAAAAAAAAAAAAgZmxsMzMzYGAAAghphxYmxyMzMzwMmZAAAAAM2MDMZDYzMGWgBmRb0YwCYmhx2MMbmtBzMAAzwA">신화+ 쐐기 · 거신</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="무기 전사 특성 문자열" value="CcEAAAAAAAAAAAAAAAAAAAAAAAzMzsMzMmZGAAAghphZGzMWmZmZGMmZAAAAAMzyMDIMWWGYBMgZYCZGsBmZYsNwyMLDwMDAmhBA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CcEAAAAAAAAAAAAAAAAAAAAAAAzMzsMzMmZGAAAghphZGzMWmZmZGMmZAAAAAMzyMDIMWWGYBMgZYCZGsBmZYsNwyMLDwMDAmhBA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CcEAAAAAAAAAAAAAAAAAAAAAAAzMzsMzMmZGAAAghphZGzMWmZmZGMmZAAAAAMzyMDIMWWGYBMgZYCZGsBmZYsNwyMLDwMDAmhBA" title="무기 전사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">학살자 vs 거신</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">학살자 (Slayer)</span>
+                <span class="ht-badge">단일 · 마무리 특화</span>
+              </div>
+              <p class="ht-desc">
+                <strong>마무리 일격</strong> 발동 빈도와 <strong>칼날폭풍</strong> 폭발력을 극대화하는 빌드입니다.
+                레이드 단일 네임드 및 체력 35% 이하 마무리 구간에서 압도적인 화력을 발휘합니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">거신 (Colossus)</span>
+                <span class="ht-badge">광역 · 쐐기 강세</span>
+              </div>
+              <p class="ht-desc">
+                <strong>철거(Demolish)</strong>의 묵직한 전방 광역 타격과 추가 생존력을 제공하는 빌드입니다.
+                다수의 몹을 묶어 잡는 신화+ 쐐기돌과 2~5타겟 클리브 전투에서 빛을 발합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">힘</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            무기는 <strong>치명타</strong>(치명상 및 마무리 일격 시너지)와 <strong>가속</strong>(분노 수급·글로벌 쿨다운 단축) 효율이 높습니다.
+            거신 빌드나 광역 비중이 높은 세팅에서는 특화 가치가 올라가므로 Raidbots 심크로 확인하세요.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">투신 · 거인의 강타 정렬</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=100" target="_blank" rel="noopener noreferrer" class="skill-link">돌진</a>으로 진입하며 <a href="https://www.wowhead.com/ko/spell=772" target="_blank" rel="noopener noreferrer" class="skill-link">분쇄</a>(또는 천둥벼락)를 걸어 출혈을 유지합니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=107574" target="_blank" rel="noopener noreferrer" class="skill-link">투신</a> + 장신구/물약을 켜고 즉시 <a href="https://www.wowhead.com/ko/spell=167105" target="_blank" rel="noopener noreferrer" class="skill-link">거인의 강타</a>(전쟁파괴자)를 넣어 방어력 약화 창을 엽니다.</span></li>
+            <li><span class="step-num">03</span><span>거인의 강타 지속 시간 동안 <a href="https://www.wowhead.com/ko/spell=12294" target="_blank" rel="noopener noreferrer" class="skill-link">필사의 일격</a>과 강화된 <a href="https://www.wowhead.com/ko/spell=163201" target="_blank" rel="noopener noreferrer" class="skill-link">마무리 일격</a>(급살 발동)을 최우선으로 꽂아 넣습니다.</span></li>
+            <li><span class="step-num">04</span><span>필사의 일격 쿨다운 사이에 <a href="https://www.wowhead.com/ko/spell=227847" target="_blank" rel="noopener noreferrer" class="skill-link">칼날폭풍</a>(학살자) 또는 거신 철거로 폭딜을 마무리합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=772" target="_blank" rel="noopener noreferrer" class="skill-link">분쇄</a> 출혈이 끊기지 않도록 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=167105" target="_blank" rel="noopener noreferrer" class="skill-link">거인의 강타</a>와 <a href="https://www.wowhead.com/ko/spell=107574" target="_blank" rel="noopener noreferrer" class="skill-link">투신</a>을 쿨다운마다 맞춰 사용합니다.</span></li>
+                <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=12294" target="_blank" rel="noopener noreferrer" class="skill-link">필사의 일격</a>을 쿨마다 최우선 사용하고, 2중첩 <a href="https://www.wowhead.com/ko/spell=7384" target="_blank" rel="noopener noreferrer" class="skill-link">제압</a>으로 필사의 일격을 강화합니다.</span></li>
+                <li><span class="step-num">04</span><span>급살 발동 또는 대상 체력 35% 미만 구간에서는 <a href="https://www.wowhead.com/ko/spell=163201" target="_blank" rel="noopener noreferrer" class="skill-link">마무리 일격</a>을 중심으로 분노를 소모합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 2타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>2타겟 클리브에서는 <a href="https://www.wowhead.com/ko/spell=260708" target="_blank" rel="noopener noreferrer" class="skill-link">휩쓸기 일격</a>을 유지하며 단일 사이클을 그대로 복제합니다.</span></li>
+                <li><span class="step-num">02</span><span>3타겟 이상에서는 <a href="https://www.wowhead.com/ko/spell=6343" target="_blank" rel="noopener noreferrer" class="skill-link">천둥벼락</a>으로 광역 분쇄를 바르고 <a href="https://www.wowhead.com/ko/spell=845" target="_blank" rel="noopener noreferrer" class="skill-link">회전베기</a>를 쿨마다 사용합니다.</span></li>
+                <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=167105" target="_blank" rel="noopener noreferrer" class="skill-link">거인의 강타</a>(전쟁파괴자) 직후 <a href="https://www.wowhead.com/ko/spell=227847" target="_blank" rel="noopener noreferrer" class="skill-link">칼날폭풍</a>으로 광역 폭딜을 터뜨립니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 분노 전사 -->
+    <section class="spec-panel" id="panel-fury">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">분노 · 학살자 (Slayer) / 산왕 (Mountain Thane)</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDzMmZ2MzMzMDjZmZGzYmlZmxMzMbmZmBAAixy2ALgJYGmAzwGwMDjNAAYmhxYYMYM">
+            <div class="talent-presets" role="group" aria-label="분노 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDzMmZ2MzMzMDjZmZGzYmlZmxMzMbmZmBAAixy2ALgJYGmAzwGwMDjNAAYmhxYYMYM">레이드 · 학살자</button>
+              <button type="button" class="preset-btn" data-code="CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDjxMzmZmZmZMjZmZmZGzsMjxMjZzMzMAAQMW2GYBMBzwEYG2AmZYsBAAzMMmlhxgxA">신화+ 쐐기 · 학살자</button>
+              <button type="button" class="preset-btn" data-code="CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDjZMz2yMzMzMmxMzMjZmZWmZGzMzsMmZGAAIMwGssY0YGQmFMjFAzgBAMzAYYYGgxA">레이드 · 산왕</button>
+              <button type="button" class="preset-btn" data-code="CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDjZMz2yMzMzMmxMzMzMzMzyMzYmxsMmZGAAIMwGssY0YGQmFMjFAzgBAMzAYwiZAGD">신화+ 쐐기 · 산왕</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="분노 전사 특성 문자열" value="CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDzMmZ2MzMzMDjZmZGzYmlZmxMzMbmZmBAAixy2ALgJYGmAzwGwMDjNAAYmhxYYMYM" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDzMmZ2MzMzMDjZmZGzYmlZmxMzMbmZmBAAixy2ALgJYGmAzwGwMDjNAAYmhxYYMYM" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgGDzMmZ2MzMzMDjZmZGzYmlZmxMzMbmZmBAAixy2ALgJYGmAzwGwMDjNAAYmhxYYMYM" title="분노 전사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">학살자 vs 산왕</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">학살자 (Slayer)</span>
+                <span class="ht-badge">단일 · 폭딜 추천</span>
+              </div>
+              <p class="ht-desc">
+                급살 <strong>마무리 일격</strong>과 <strong>칼날폭풍</strong> 연계를 통해 단일 네임드와 우선 대상 점사에서 최상위권 성능을 발휘합니다.
+              </p>
+            </div>
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">산왕 (Mountain Thane)</span>
+                <span class="ht-badge">쐐기 · 광역 추천</span>
+              </div>
+              <p class="ht-desc">
+                강화된 <strong>천둥 작렬(Thunder Blast)</strong>과 번개 강타로 광역 5타겟 이상의 한계를 돌파하며, 신화+ 쐐기돌에서 쾌적한 지속 광역 딜을 제공합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">힘</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            분노는 격노(Enrage) 유지와 빠른 분노 수급을 위해 <strong>가속</strong>이 최우선이며, 격노 중 공격력을 직접 증폭시키는 <strong>특화</strong>가 핵심 2차 스탯입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">무모한 희생 · 투신 동시 가동</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=100" target="_blank" rel="noopener noreferrer" class="skill-link">돌진</a>과 함께 <a href="https://www.wowhead.com/ko/spell=1719" target="_blank" rel="noopener noreferrer" class="skill-link">무모한 희생</a> + <a href="https://www.wowhead.com/ko/spell=107574" target="_blank" rel="noopener noreferrer" class="skill-link">투신</a> + 장신구를 동시에 활성화합니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=184367" target="_blank" rel="noopener noreferrer" class="skill-link">광란</a>으로 즉시 격노 상태를 점화합니다.</span></li>
+            <li><span class="step-num">03</span><span>격노 유지 상태에서 <a href="https://www.wowhead.com/ko/spell=385059" target="_blank" rel="noopener noreferrer" class="skill-link">오딘의 격노</a> 또는 <a href="https://www.wowhead.com/ko/spell=227847" target="_blank" rel="noopener noreferrer" class="skill-link">칼날폭풍</a>(학살자)을 쏟아붓습니다.</span></li>
+            <li><span class="step-num">04</span><span>분노가 80 이상 쌓일 때마다 <a href="https://www.wowhead.com/ko/spell=184367" target="_blank" rel="noopener noreferrer" class="skill-link">광란</a>을 즉시 눌러 격노 가동률을 90% 이상 유지합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>격노가 꺼졌거나 분노가 넘치기 직전이면 최우선으로 <a href="https://www.wowhead.com/ko/spell=184367" target="_blank" rel="noopener noreferrer" class="skill-link">광란</a>을 시전합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=5308" target="_blank" rel="noopener noreferrer" class="skill-link">마무리 일격</a>(급살 발동 또는 35% 미만)과 <a href="https://www.wowhead.com/ko/spell=315720" target="_blank" rel="noopener noreferrer" class="skill-link">맹공</a>을 쿨마다 소모합니다.</span></li>
+                <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=23881" target="_blank" rel="noopener noreferrer" class="skill-link">피의 갈증</a>과 <a href="https://www.wowhead.com/ko/spell=85288" target="_blank" rel="noopener noreferrer" class="skill-link">분노의 강타</a>를 번갈아 눌러 분노를 빠르게 채웁니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 2타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=190411" target="_blank" rel="noopener noreferrer" class="skill-link">소용돌이</a>(산왕은 천둥벼락/천둥 작렬)를 4회 공격마다 1번씩 섞어 <strong>고기 분쇄기</strong> 버프를 상시 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span>고기 분쇄기가 켜진 상태에서 <a href="https://www.wowhead.com/ko/spell=184367" target="_blank" rel="noopener noreferrer" class="skill-link">광란</a>·<a href="https://www.wowhead.com/ko/spell=85288" target="_blank" rel="noopener noreferrer" class="skill-link">분노의 강타</a>·<a href="https://www.wowhead.com/ko/spell=23881" target="_blank" rel="noopener noreferrer" class="skill-link">피의 갈증</a>이 최대 5타겟에 동시 적중합니다.</span></li>
+                <li><span class="step-num">03</span><span>쿨기 타이밍에 <a href="https://www.wowhead.com/ko/spell=385059" target="_blank" rel="noopener noreferrer" class="skill-link">오딘의 격노</a> / <a href="https://www.wowhead.com/ko/spell=227847" target="_blank" rel="noopener noreferrer" class="skill-link">칼날폭풍</a>을 몰아 씁니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 방어 전사 -->
+    <section class="spec-panel" id="panel-protection">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">방어 · 산왕 (Mountain Thane) 기준</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CkEAAAAAAAAAAAAAAAAAAAAAA0yAAAzMzwMzYGzmxsMjxY0wMDLzMzMDGzMAAAAYZMAzYAGYDWWMaMDgZLmZDzMmZwsBAzMAAMDMG">
+            <div class="talent-presets" role="group" aria-label="방어 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CkEAAAAAAAAAAAAAAAAAAAAAA0yAAAzMzwMzYGzmxsMjxY0wMDLzMzMDGzMAAAAYZMAzYAGYDWWMaMDgZLmZDzMmZwsBAzMAAMDMG">레이드 · 표준 생존</button>
+              <button type="button" class="preset-btn" data-code="CkEAAAAAAAAAAAAAAAAAAAAAA0yAAAzMjZmZmZGzmxsMjxY0wMDLzMzMDGzMAAAAYZAYGDwAbwyiRjZAMbxMbwMMDzsBAzMAAMDMG">레이드 · 공격 특화</button>
+              <button type="button" class="preset-btn" data-code="CkEAAAAAAAAAAAAAAAAAAAAAA0yAAAjZMmZmZGzmZmlZMGjGzYGLzMzMDDzMAAAAYZmBwYAGYDWWMaMDgZLmZDGzMDjNAYmBAADMG">신화+ 쐐기 · 표준</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="방어 전사 특성 문자열" value="CkEAAAAAAAAAAAAAAAAAAAAAA0yAAAzMzwMzYGzmxsMjxY0wMDLzMzMDGzMAAAAYZMAzYAGYDWWMaMDgZLmZDzMmZwsBAzMAAMDMG" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CkEAAAAAAAAAAAAAAAAAAAAAA0yAAAzMzwMzYGzmxsMjxY0wMDLzMzMDGzMAAAAYZMAzYAGYDWWMaMDgZLmZDzMmZwsBAzMAAMDMG" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CkEAAAAAAAAAAAAAAAAAAAAAA0yAAAzMzwMzYGzmxsMjxY0wMDLzMzMDGzMAAAAYZMAzYAGYDWWMaMDgZLmZDzMmZwsBAzMAAMDMG" title="방어 전사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">산왕 주력 메타</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">산왕 (Mountain Thane)</span>
+                <span class="ht-badge">레이드 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>천둥 작렬</strong>과 번개 효과로 분노 수급·광역 어그로·생존력을 동시에 끌어올리는 압도적 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">거신 (Colossus)</span>
+                <span class="ht-badge">대안 · 물리 방어</span>
+              </div>
+              <p class="ht-desc">
+                추가 최대 생명력과 <strong>철거</strong>의 강력한 단일·전방 화력을 제공하지만, 범용성과 분노 순환은 산왕이 앞섭니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">힘 · 아이템 레벨</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+          </div>
+          <p class="stat-note">
+            <strong>가속</strong>은 <a href="https://www.wowhead.com/ko/spell=2565" target="_blank" rel="noopener noreferrer" class="skill-link">방패 올리기</a> 100% 가동률과 분노 수급의 핵심이며, 마법 피해와 고단 생존을 위해 <strong>유연성</strong> 가치가 높습니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 탱킹 오프닝 &amp; 생존 운영</span><span class="guide-box-title-right"><span class="guide-box-sub">방패 올리기 100% 유지 최우선</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>진입 직후 <a href="https://www.wowhead.com/ko/spell=2565" target="_blank" rel="noopener noreferrer" class="skill-link">방패 올리기</a>를 최우선으로 켜 물리 피해를 완벽히 막아냅니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=107574" target="_blank" rel="noopener noreferrer" class="skill-link">투신</a> + <a href="https://www.wowhead.com/ko/spell=6343" target="_blank" rel="noopener noreferrer" class="skill-link">천둥벼락</a>(천둥 작렬)으로 광역 어그로를 단단히 고정합니다.</span></li>
+            <li><span class="step-num">03</span><span>남는 분노는 <a href="https://www.wowhead.com/ko/spell=190456" target="_blank" rel="noopener noreferrer" class="skill-link">고통 감내</a>로 전환해 마법·출혈 피해를 흡수하는 보호막을 상시 유지합니다.</span></li>
+            <li><span class="step-num">04</span><span>대형 탱크버스터에는 <a href="https://www.wowhead.com/ko/spell=1160" target="_blank" rel="noopener noreferrer" class="skill-link">사기의 외침</a>, <a href="https://www.wowhead.com/ko/spell=23920" target="_blank" rel="noopener noreferrer" class="skill-link">주문 반사</a>, <a href="https://www.wowhead.com/ko/spell=871" target="_blank" rel="noopener noreferrer" class="skill-link">방패의 벽</a>, <a href="https://www.wowhead.com/ko/spell=12975" target="_blank" rel="noopener noreferrer" class="skill-link">최후의 저항</a>을 순환 배치합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>탱킹 · 딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>생존 · 분노 소모</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=2565" target="_blank" rel="noopener noreferrer" class="skill-link">방패 올리기</a>가 절대 끊기지 않도록 최우선 분노(30)를 배정합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=190456" target="_blank" rel="noopener noreferrer" class="skill-link">고통 감내</a>로 마법 피해 및 돌발 피해를 상시 완충합니다.</span></li>
+                <li><span class="step-num">03</span><span>위험한 시전 주문은 <a href="https://www.wowhead.com/ko/spell=23920" target="_blank" rel="noopener noreferrer" class="skill-link">주문 반사</a>로 되돌려주거나 <a href="https://www.wowhead.com/ko/spell=46968" target="_blank" rel="noopener noreferrer" class="skill-link">충격파</a>로 끊습니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>어그로 · 분노 수급</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=23922" target="_blank" rel="noopener noreferrer" class="skill-link">방패 밀쳐내기</a>를 쿨마다 최우선 사용해 분노와 방패 올리기 지속시간을 확보합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=6343" target="_blank" rel="noopener noreferrer" class="skill-link">천둥벼락</a>(천둥 작렬)을 쿨마다 눌러 광역 어그로와 분노를 챙깁니다.</span></li>
+                <li><span class="step-num">03</span><span>무료 발동 시 <a href="https://www.wowhead.com/ko/spell=6572" target="_blank" rel="noopener noreferrer" class="skill-link">복수</a>를 즉시 소모하고, 생존 여유 시 분노 소모기로 활용합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">빠른 사냥: 분노 / 몰이사냥·인던: 방어</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>분노 (퀘스트 가장 추천)</strong>: <a href="https://www.wowhead.com/ko/spell=23881" target="_blank" rel="noopener noreferrer" class="skill-link">피의 갈증</a> 자힐과 빠른 이동 속도, 끊김 없는 사이클로 필드 퀘스트 속도가 가장 쾌적합니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>방어 (던전 빠른 매칭 · 몰이사냥)</strong>: 탱커 즉시 매칭과 10마리 이상 몰아잡아도 끄떡없는 생존력으로 인던·정예 퀘스트 솔로잉에 최적입니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>생존 습관</strong>: 처치 후 <a href="https://www.wowhead.com/ko/spell=34428" target="_blank" rel="noopener noreferrer" class="skill-link">연전연승</a>으로 체력을 계속 채우고, 위험 시 <a href="https://www.wowhead.com/ko/spell=184364" target="_blank" rel="noopener noreferrer" class="skill-link">격노의 재생력</a>(분노) 또는 <a href="https://www.wowhead.com/ko/spell=118038" target="_blank" rel="noopener noreferrer" class="skill-link">투사의 혼</a>(무기)을 켜세요.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>전사 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 들이치기 (차단)</span>
+                <button type="button" class="copy-btn" data-copy="macro-pummel">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-pummel">#showtooltip 들이치기
+/cast [@mouseover,harm,nodead][harm,nodead] 들이치기</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">커서 위치 영웅의 도약 즉시 시전</span>
+                <button type="button" class="copy-btn" data-copy="macro-leap">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-leap">#showtooltip 영웅의 도약
+/cast [@cursor] 영웅의 도약</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 도발 (방어 · 긴급 어그로)</span>
+                <button type="button" class="copy-btn" data-copy="macro-taunt">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-taunt">#showtooltip 도발
+/cast [@mouseover,harm,nodead][harm,nodead] 도발</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 가로막기 (아군 보호 · 이동)</span>
+                <button type="button" class="copy-btn" data-copy="macro-intervene">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-intervene">#showtooltip 가로막기
+/cast [@mouseover,help,nodead][help,nodead] 가로막기</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>전사 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.method.gg/guides/arms-warrior" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Warrior ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/warrior" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Warrior ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/warrior" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io Warrior ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Warrior Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

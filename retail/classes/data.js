@@ -9,9 +9,9 @@ window.WOW_CLASSES = [
     armor: '판금',
     color: '#d6b28d',
     specs: [
-      { name: '무기', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '분노', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '방어', role: 'tank', roleLabel: '탱커' }
+      { name: '무기', role: 'melee', roleLabel: '근접 딜러', url: './warrior/#arms' },
+      { name: '분노', role: 'melee', roleLabel: '근접 딜러', url: './warrior/#fury' },
+      { name: '방어', role: 'tank', roleLabel: '탱커', url: './warrior/#protection' }
     ]
   },
   {
