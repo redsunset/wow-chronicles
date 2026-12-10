@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/edition.css" />
-  <link rel="stylesheet" href="./journal.css" />
+  <link rel="stylesheet" href="../../assets/edition.css?v=20261210" />
+  <link rel="stylesheet" href="./journal.css?v=20261210" />
 </head>
 <body class="theme-retail">
   <header class="top-nav">
@@ -85,10 +85,10 @@
     © 2026 redsunset. WoW Chronicles — Retail Dungeon Journal.
   </footer>
 
-  <script src="./data/era1-classic-wotlk.js"></script>
-  <script src="./data/era2-cata-wod.js"></script>
-  <script src="./data/era3-legion-sl.js"></script>
-  <script src="./data/era4-df-midnight.js"></script>
+  <script src="./data/era1-classic-wotlk.js?v=20261210"></script>
+  <script src="./data/era2-cata-wod.js?v=20261210"></script>
+  <script src="./data/era3-legion-sl.js?v=20261210"></script>
+  <script src="./data/era4-df-midnight.js?v=20261210"></script>
   <script>
     const EXPANSIONS = window.EXPANSIONS || [];
     const expListEl = document.getElementById('expList');
@@ -169,22 +169,29 @@
           </article>
         `).join('')}</div>`;
       } else {
-        bodyHtml = `<div class="raid-list">${exp.raids.map(r => `
-          <article class="raid-card" style="--exp-accent: ${exp.accent};">
-            <div class="raid-head">
-              <h3 class="raid-title">${r.name}</h3>
-              <span class="raid-meta">${r.zone} · 우두머리 ${r.bosses.length}명</span>
-            </div>
-            <ol class="boss-list">
-              ${r.bosses.map((b, idx) => `
-                <li class="boss-chip">
-                  <span class="boss-num">${String(idx + 1).padStart(2, '0')}</span>
-                  <span>${b}</span>
-                </li>
-              `).join('')}
-            </ol>
-          </article>
-        `).join('')}</div>`;
+        bodyHtml = `<div class="raid-list">${exp.raids.map(r => {
+          const isPending = !r.bosses || r.bosses.length === 0;
+          const metaText = isPending ? `${r.zone} · 업데이트 예정` : `${r.zone} · 우두머리 ${r.bosses.length}명`;
+          const rosterHtml = isPending
+            ? `<p class="raid-pending">${r.note || '상세 네임드 공략 및 보스 로스터 업데이트 예정입니다.'}</p>`
+            : `<ol class="boss-list ${r.bosses.length === 1 ? 'single' : ''}">
+                ${r.bosses.map((b, idx) => `
+                  <li class="boss-chip">
+                    <span class="boss-num">${String(idx + 1).padStart(2, '0')}</span>
+                    <span>${b}</span>
+                  </li>
+                `).join('')}
+              </ol>`;
+          return `
+            <article class="raid-card" style="--exp-accent: ${exp.accent};">
+              <div class="raid-head">
+                <h3 class="raid-title">${r.name}</h3>
+                <span class="raid-meta">${metaText}</span>
+              </div>
+              ${rosterHtml}
+            </article>
+          `;
+        }).join('')}</div>`;
       }
 
       contentEl.innerHTML = `
@@ -246,9 +253,12 @@
           }
         });
         exp.raids.forEach(r => {
-          const bossStr = r.bosses.join(' · ');
-          if (`${r.name} ${r.zone} ${bossStr} ${exp.nameKo}`.toLowerCase().includes(q)) {
-            results.push({ type: '공격대', exp, name: r.name, sub: `${exp.nameKo} · ${r.zone}`, note: `우두머리 (${r.bosses.length}): ${bossStr}` });
+          const bossStr = (r.bosses || []).join(' · ');
+          const searchNote = r.bosses && r.bosses.length > 0
+            ? `우두머리 (${r.bosses.length}): ${bossStr}`
+            : (r.note || '상세 네임드 업데이트 예정');
+          if (`${r.name} ${r.zone} ${bossStr} ${r.note || ''} ${exp.nameKo}`.toLowerCase().includes(q)) {
+            results.push({ type: '공격대', exp, name: r.name, sub: `${exp.nameKo} · ${r.zone}`, note: searchNote });
           }
         });
       });
