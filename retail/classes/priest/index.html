@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 사제(수양 · 신성 · 암흑) 힐링, 딜사이클, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="사제 (수양 · 신성 · 암흑) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 사제 전 전문화 영웅 특성, 힐링/딜사이클, 스탯, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/priest/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/priest/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23f1f5f9' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>사제 (Priest) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #f1f5f9;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 사제
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">PRIEST · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">힐러 · 원거리 딜러</span>
+          <span class="meta-pill">방어구: 천</span>
+          <span class="meta-pill">공대 시너지: 신의 권능: 인내 · 마력 주입 · 대규모 무효화</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_priest.jpg" alt="사제 아이콘" />사제 (Priest)</h1>
+      <p class="class-page-desc">
+        사전 피해 흡수·속죄 치유의 수양, 직관적 반응 치유의 신성, 공허 도트·폭딜의 암흑 전문화를 보유한 빛과 어둠의 캐스터입니다.
+        공대 필수 체력 버프 <strong>신의 권능: 인내</strong>와 핵심 딜러 지원기 <strong>마력 주입</strong>, 독보적인 <strong>대규모 무효화</strong>를 제공합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="사제 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="discipline" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_holy_powerwordshield.jpg" alt="" />수양 (Discipline)</button>
+        <button type="button" class="spec-tab" data-spec="holy" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_holy_guardianspirit.jpg" alt="" />신성 (Holy)</button>
+        <button type="button" class="spec-tab" data-spec="shadow" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_shadowwordpain.jpg" alt="" />암흑 (Shadow)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 수양 사제 -->
+    <section class="spec-panel active" id="panel-discipline">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">수양 · 공허술사 (Voidweaver) / 예언자 (Oracle)</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CAQAAAAAAAAAAAAAAAAAAAAAAADsMmxywMYmhZzsNzMzMzMAAAAAAAAAAMDLzgZmZYGmBMNTzMYmBABwsNbbgxmBAgxYmxgZwMDmJYA">
+            <div class="talent-presets" role="group" aria-label="수양 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CAQAAAAAAAAAAAAAAAAAAAAAAADsMmxywMYmhZzsNzMzMzMAAAAAAAAAAMDLzgZmZYGmBMNTzMYmBABwsNbbgxmBAgxYmxgZwMDmJYA">레이드 · 공허술사 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CAQAAAAAAAAAAAAAAAAAAAAAAADsMGWmZmBDmZbmtZmZmxMDAAAAAAAAAgZYZGMzMDzwMgpZamBYmFMEGzyAMGsAAAjxMjBzAMzMTwA">레이드 · 예언자</button>
+              <button type="button" class="preset-btn" data-code="CAQAAAAAAAAAAAAAAAAAAAAAAADsMDWmZMPwMwMbzYmZmZMzAAAAAAAAAAYGWmBzMzgxMD2MNTMAzsghwYWGgxgFAAYMzMjBzAMzMTwM">신화+ 쐐기 · 예언자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CAQAAAAAAAAAAAAAAAAAAAAAAADsYegZ2YMmZmhZDzMzMzMAAAAAAAAAAYGWmBzMzgxMD2MNTMYmBABwsNbbgxmBAgxMzMGMDmZwMNDzA">신화+ 쐐기 · 공허술사</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="수양 사제 특성 문자열" value="CAQAAAAAAAAAAAAAAAAAAAAAAADsMmxywMYmhZzsNzMzMzMAAAAAAAAAAMDLzgZmZYGmBMNTzMYmBABwsNbbgxmBAgxYmxgZwMDmJYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CAQAAAAAAAAAAAAAAAAAAAAAAADsMmxywMYmhZzsNzMzMzMAAAAAAAAAAMDLzgZmZYGmBMNTzMYmBABwsNbbgxmBAgxYmxgZwMDmJYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CAQAAAAAAAAAAAAAAAAAAAAAAADsMmxywMYmhZzsNzMzMzMAAAAAAAAAAMDLzgZmZYGmBMNTzMYmBABwsNbbgxmBAgxYmxgZwMDmJYA" title="수양 사제 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">레이드: 공허술사 / 쐐기: 예언자</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">공허술사 (Voidweaver)</span>
+                <span class="ht-badge">레이드 폭힐 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>혼돈의 균열</strong>과 공허 작렬을 통해 속죄 치유 폭발력과 힐러 딜 기여도를 동시에 극대화하는 레이드 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">예언자 (Oracle)</span>
+                <span class="ht-badge">쐐기 보호막 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>예지(Premonition)</strong>와 강화된 <strong>신의 권능: 보호막</strong>으로 고단 쐐기의 치명적인 광역 피해를 미리 막아내는 데 특화되어 있습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            수양은 속죄 사전 작업(램프)을 빠르게 끝내고 더 많은 딜 스킬을 우겨 넣기 위해 <strong>가속</strong>이 최우선입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 속죄 램프 &amp; 쿨기 운용</span><span class="guide-box-title-right"><span class="guide-box-sub">광역 피해 10초 전 속죄 사전 작업</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>공대 광역 피해 약 8~10초 전부터 <a href="https://www.wowhead.com/ko/spell=17" target="_blank" rel="noopener noreferrer" class="skill-link">신의 권능: 보호막</a>과 <a href="https://www.wowhead.com/ko/spell=139" target="_blank" rel="noopener noreferrer" class="skill-link">소생</a> / <a href="https://www.wowhead.com/ko/spell=2061" target="_blank" rel="noopener noreferrer" class="skill-link">순간 치유</a>로 속죄를 뿌립니다.</span></li>
+            <li><span class="step-num">02</span><span>피해 직전 <a href="https://www.wowhead.com/ko/spell=194509" target="_blank" rel="noopener noreferrer" class="skill-link">신의 권능: 광휘</a> 2연타로 공대 전체에 속죄를 덮습니다.</span></li>
+            <li><span class="step-num">03</span><span>피해가 들어오는 순간 <a href="https://www.wowhead.com/ko/spell=8092" target="_blank" rel="noopener noreferrer" class="skill-link">정신 분열</a>(혼돈의 균열) → <a href="https://www.wowhead.com/ko/spell=47540" target="_blank" rel="noopener noreferrer" class="skill-link">회개</a> → <a href="https://www.wowhead.com/ko/spell=585" target="_blank" rel="noopener noreferrer" class="skill-link">성스러운 일격</a>으로 폭발적인 속죄 광역 치유를 터뜨립니다.</span></li>
+            <li><span class="step-num">04</span><span>치명적인 단일/공대 패턴에는 <a href="https://www.wowhead.com/ko/spell=33206" target="_blank" rel="noopener noreferrer" class="skill-link">고통 억제</a>와 <a href="https://www.wowhead.com/ko/spell=62618" target="_blank" rel="noopener noreferrer" class="skill-link">신의 권능: 방벽</a>을 사전 배치합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>상황별 힐링 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>레이드 (Raid)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>보스 타임라인에 맞춰 <a href="https://www.wowhead.com/ko/spell=194509" target="_blank" rel="noopener noreferrer" class="skill-link">신의 권능: 광휘</a>와 쿨기(혼돈의 균열·환희)를 정확히 맞춥니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=204197" target="_blank" rel="noopener noreferrer" class="skill-link">사악의 정화</a>(암흑의 권능: 고통) 도트를 상시 유지해 꾸준한 속죄 힐을 확보합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>신화+ 쐐기 (Mythic+)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>파티원 5인에게 <a href="https://www.wowhead.com/ko/spell=194509" target="_blank" rel="noopener noreferrer" class="skill-link">신의 권능: 광휘</a> 한 방으로 전원 속죄를 건 뒤 <a href="https://www.wowhead.com/ko/spell=47540" target="_blank" rel="noopener noreferrer" class="skill-link">회개</a>와 공격 주문으로 복구합니다.</span></li>
+                <li><span class="step-num">02</span><span>단일 위기 대상에게는 <a href="https://www.wowhead.com/ko/spell=17" target="_blank" rel="noopener noreferrer" class="skill-link">신의 권능: 보호막</a> + 방어적 <a href="https://www.wowhead.com/ko/spell=47540" target="_blank" rel="noopener noreferrer" class="skill-link">회개</a> + <a href="https://www.wowhead.com/ko/spell=33206" target="_blank" rel="noopener noreferrer" class="skill-link">고통 억제</a>를 즉시 투입합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 신성 사제 -->
+    <section class="spec-panel" id="panel-holy">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">신성 · 예언자 (Oracle) / 집정관 (Archon)</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CEQAAAAAAAAAAAAAAAAAAAAAAADAAAAAAYBmZWGzMmZMMDzsMzYGAAAAzYWmBzMzwMMDgZqBwMLYIMmlBYMwiZmZBQzYMGDzMAzMzAD">
+            <div class="talent-presets" role="group" aria-label="신성 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CEQAAAAAAAAAAAAAAAAAAAAAAADAAAAAAYBmZWGzMmZMMDzsMzYGAAAAzYWmBzMzwMMDgZqBwMLYIMmlBYMwiZmZBQzYMGDzMAzMzAD">레이드 · 예언자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CEQAAAAAAAAAAAAAAAAAAAAAAwYAAAAAAAgZmlxMjZmZYmZYZGmBAAAwMmlZwMzMMDzAYmaAgZWMTmFDAMGsZmZWA0MGjxwMz2yAMDMA">레이드 · 집정관</button>
+              <button type="button" class="preset-btn" data-code="CEQAAAAAAAAAAAAAAAAAAAAAAwYAAAAAAAMzMmlxMjZGDzALzMzMAAAAGzsMzYmZmhhZGAzUAMzCGCjZbAGDsYMzCgmxMjxgZAmZmBGA">신화+ 쐐기 · 예언자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CEQAAAAAAAAAAAAAAAAAAAAAAwYAAAAAAgZzwYWGwMzMjZmZsMzMzAAAAYYWmhZmZGmxMD2wMFAYmNzkZzAAjBbGjFANjZGjBzstMADYA">신화+ 쐐기 · 집정관</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="신성 사제 특성 문자열" value="CEQAAAAAAAAAAAAAAAAAAAAAAADAAAAAAYBmZWGzMmZMMDzsMzYGAAAAzYWmBzMzwMMDgZqBwMLYIMmlBYMwiZmZBQzYMGDzMAzMzAD" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CEQAAAAAAAAAAAAAAAAAAAAAAADAAAAAAYBmZWGzMmZMMDzsMzYGAAAAzYWmBzMzwMMDgZqBwMLYIMmlBYMwiZmZBQzYMGDzMAzMzAD" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CEQAAAAAAAAAAAAAAAAAAAAAAADAAAAAAYBmZWGzMmZMMDzsMzYGAAAAzYWmBzMzwMMDgZqBwMLYIMmlBYMwiZmZBQzYMGDzMAzMzAD" title="신성 사제 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">예언자 주력 · 집정관 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">예언자 (Oracle)</span>
+                <span class="ht-badge">레이드 · 쐐기 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>예지</strong> 버프와 강화된 <strong>회복의 기원</strong>으로 레이드·쐐기 모두에서 압도적인 치유량과 보호막을 제공합니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">집정관 (Archon)</span>
+                <span class="ht-badge">광역 폭힐 · 입문 편함</span>
+              </div>
+              <p class="ht-desc">
+                강화된 <strong>후광(Halo)</strong>이 여러 번 퍼지며 공대 전체를 직관적으로 채워주어 운용 난도가 매우 편안합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화 (레이드) / 가속 (쐐기)</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            레이드에서는 빛의 반향(<strong>특화</strong>)과 <strong>치명타</strong> 효율이 높으며, 신화+ 쐐기에서는 빠른 시전과 생존을 위해 <strong>가속·유연성</strong> 비중을 높입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 힐링 사이클 &amp; 쿨기 운용</span><span class="guide-box-title-right"><span class="guide-box-sub">회복의 기원 · 빛의 권능 회전</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=33076" target="_blank" rel="noopener noreferrer" class="skill-link">회복의 기원</a>을 쿨다운마다 최우선으로 탱커/피해 대상에게 날려 공대 전체에 튕깁니다.</span></li>
+            <li><span class="step-num">02</span><span>단일 위기는 <a href="https://www.wowhead.com/ko/spell=2050" target="_blank" rel="noopener noreferrer" class="skill-link">빛의 권능: 평온</a>, 광역 위기는 <a href="https://www.wowhead.com/ko/spell=34861" target="_blank" rel="noopener noreferrer" class="skill-link">빛의 권능: 신성화</a>로 즉시 복구합니다.</span></li>
+            <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=2061" target="_blank" rel="noopener noreferrer" class="skill-link">순간 치유</a>와 <a href="https://www.wowhead.com/ko/spell=596" target="_blank" rel="noopener noreferrer" class="skill-link">치유의 기원</a>으로 빛의 권능 재사용 대기시간을 끊임없이 줄입니다.</span></li>
+            <li><span class="step-num">04</span><span>대형 공대 패턴에는 <a href="https://www.wowhead.com/ko/spell=64843" target="_blank" rel="noopener noreferrer" class="skill-link">천상의 찬가</a>, <a href="https://www.wowhead.com/ko/spell=200183" target="_blank" rel="noopener noreferrer" class="skill-link">절정</a>, 탱커 위기 시 <a href="https://www.wowhead.com/ko/spell=47788" target="_blank" rel="noopener noreferrer" class="skill-link">수호 영혼</a>을 투입합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>상황별 힐링 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>레이드 (Raid)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=33076" target="_blank" rel="noopener noreferrer" class="skill-link">회복의 기원</a>과 <a href="https://www.wowhead.com/ko/spell=120517" target="_blank" rel="noopener noreferrer" class="skill-link">후광</a>을 쿨마다 유지해 공대 전체에 빛의 반향을 깔아둡니다.</span></li>
+                <li><span class="step-num">02</span><span>광역 피해 시 <a href="https://www.wowhead.com/ko/spell=34861" target="_blank" rel="noopener noreferrer" class="skill-link">빛의 권능: 신성화</a> + <a href="https://www.wowhead.com/ko/spell=64843" target="_blank" rel="noopener noreferrer" class="skill-link">천상의 찬가</a>로 공대 체력을 끌어올립니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>신화+ 쐐기 (Mythic+)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=200183" target="_blank" rel="noopener noreferrer" class="skill-link">절정</a>을 자주 켜서 <a href="https://www.wowhead.com/ko/spell=2050" target="_blank" rel="noopener noreferrer" class="skill-link">평온</a>·<a href="https://www.wowhead.com/ko/spell=34861" target="_blank" rel="noopener noreferrer" class="skill-link">신성화</a>를 쉴 새 없이 돌립니다.</span></li>
+                <li><span class="step-num">02</span><span>급사 위험 시 <a href="https://www.wowhead.com/ko/spell=47788" target="_blank" rel="noopener noreferrer" class="skill-link">수호 영혼</a>으로 아군을 살리고, 여유 시 <a href="https://www.wowhead.com/ko/spell=14914" target="_blank" rel="noopener noreferrer" class="skill-link">신성한 불꽃</a>·<a href="https://www.wowhead.com/ko/spell=88625" target="_blank" rel="noopener noreferrer" class="skill-link">빛의 권능: 응징</a>으로 딜과 메즈를 지원합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 암흑 사제 -->
+    <section class="spec-panel" id="panel-shadow">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">암흑 · 집정관 (Archon) / 공허술사 (Voidweaver)</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CIQAAAAAAAAAAAAAAAAAAAAAAMMDDAAAAAAAAAAAAmZxMmZbmxMz2MGzw2MzYmZGbIzYxMNAzAMzmZY2MAkxYBAzMgxMzMmNmZbZAmBDA">
+            <div class="talent-presets" role="group" aria-label="암흑 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CIQAAAAAAAAAAAAAAAAAAAAAAMMDDAAAAAAAAAAAAmZxMmZbmxMz2MGzw2MzYmZGbIzYxMNAzAMzmZY2MAkxYBAzMgxMzMmNmZbZAmBDA">레이드 · 집정관</button>
+              <button type="button" class="preset-btn" data-code="CIQAAAAAAAAAAAAAAAAAAAAAAMMDzAAAAAAAAAAAAwMLmxMbjxMzyMGzw2MzYmZGbIzYxMNAzAMzmZY2MAkxYBAzMgxMzMmNmZbZAmBDA">신화+ 쐐기 · 집정관</button>
+              <button type="button" class="preset-btn" data-code="CIQAAAAAAAAAAAAAAAAAAAAAAMMjZGAAAAAAAAAAAAMLmxMbzMMz2MzYG2mZGzMzYDZGLmpBYmZGAIAz2stAmNGAYwYmZGz2YGMzgZwA">레이드 · 공허술사</button>
+              <button type="button" class="preset-btn" data-code="CIQAAAAAAAAAAAAAAAAAAAAAAMMDDAAAAAAAAAAAAmZxMmZbmxMzyMzYG2mZGzMzYDZGLmpBYmZGAIAz2stAmNGAYwYmZGzGzgZGMDGA">신화+ 쐐기 · 공허술사</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="암흑 사제 특성 문자열" value="CIQAAAAAAAAAAAAAAAAAAAAAAMMDDAAAAAAAAAAAAmZxMmZbmxMz2MGzw2MzYmZGbIzYxMNAzAMzmZY2MAkxYBAzMgxMzMmNmZbZAmBDA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CIQAAAAAAAAAAAAAAAAAAAAAAMMDDAAAAAAAAAAAAmZxMmZbmxMz2MGzw2MzYmZGbIzYxMNAzAMzmZY2MAkxYBAzMgxMzMmNmZbZAmBDA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CIQAAAAAAAAAAAAAAAAAAAAAAMMDDAAAAAAAAAAAAmZxMmZbmxMz2MGzw2MzYmZGbIzYxMNAzAMzmZY2MAkxYBAzMgxMzMmNmZbZAmBDA" title="암흑 사제 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">집정관 vs 공허술사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">집정관 (Archon)</span>
+                <span class="ht-badge">광역 · 범용 주력</span>
+              </div>
+              <p class="ht-desc">
+                강화된 <strong>후광</strong> 연쇄 폭발과 어둠 승천 시너지로 레이드와 쐐기돌 모두에서 안정적인 최상위 딜을 뽑아냅니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">공허술사 (Voidweaver)</span>
+                <span class="ht-badge">단일 · 폭딜 대안</span>
+              </div>
+              <p class="ht-desc">
+                <strong>혼돈의 균열</strong>을 통한 30초 주기의 강력한 순간 폭발력과 이동 유연성이 돋보이는 빌드입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            암흑은 도트 틱 가속과 광기 수급을 위해 <strong>가속</strong>이 압도적 1순위이며, 대상의 도트 개수당 피해를 증폭시키는 <strong>특화</strong>가 핵심입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">흡혈의 손길 · 공허 방출 · 파멸의 역병</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>전투 직전 <a href="https://www.wowhead.com/ko/spell=34914" target="_blank" rel="noopener noreferrer" class="skill-link">흡혈의 손길</a>(불행 특성으로 고통 동시 적용)을 선시전합니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=10060" target="_blank" rel="noopener noreferrer" class="skill-link">마력 주입</a> + <a href="https://www.wowhead.com/ko/spell=228260" target="_blank" rel="noopener noreferrer" class="skill-link">공허 방출</a>(또는 어둠 승천) + <a href="https://www.wowhead.com/ko/spell=120644" target="_blank" rel="noopener noreferrer" class="skill-link">후광</a> + 장신구를 동시에 켭니다.</span></li>
+            <li><span class="step-num">03</span><span>광기가 쌓이는 즉시 <a href="https://www.wowhead.com/ko/spell=335467" target="_blank" rel="noopener noreferrer" class="skill-link">파멸의 역병</a>을 유지하며 <a href="https://www.wowhead.com/ko/spell=8092" target="_blank" rel="noopener noreferrer" class="skill-link">정신 분열</a>·<a href="https://www.wowhead.com/ko/spell=205448" target="_blank" rel="noopener noreferrer" class="skill-link">공허의 화살</a>·<a href="https://www.wowhead.com/ko/spell=73510" target="_blank" rel="noopener noreferrer" class="skill-link">정신의 쐐기</a>를 몰아칩니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=34914" target="_blank" rel="noopener noreferrer" class="skill-link">흡혈의 손길</a>과 <a href="https://www.wowhead.com/ko/spell=589" target="_blank" rel="noopener noreferrer" class="skill-link">암흑의 권능: 고통</a>을 상시 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span>광기가 넘치지 않게 <a href="https://www.wowhead.com/ko/spell=335467" target="_blank" rel="noopener noreferrer" class="skill-link">파멸의 역병</a>을 최우선 소모해 3도트 특화 보너스를 유지합니다.</span></li>
+                <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=8092" target="_blank" rel="noopener noreferrer" class="skill-link">정신 분열</a>, <a href="https://www.wowhead.com/ko/spell=32379" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 권능: 죽음</a>, <a href="https://www.wowhead.com/ko/spell=15407" target="_blank" rel="noopener noreferrer" class="skill-link">정신의 채찍: 광기</a>를 우선 소모합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=205385" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 붕괴</a>로 몹 무리 전체에 흡혈의 손길·고통을 한 번에 묻힙니다.</span></li>
+                <li><span class="step-num">02</span><span><strong>정신 연결</strong> 패시브 덕분에 단일 스킬(<a href="https://www.wowhead.com/ko/spell=8092" target="_blank" rel="noopener noreferrer" class="skill-link">정신 분열</a>·<a href="https://www.wowhead.com/ko/spell=335467" target="_blank" rel="noopener noreferrer" class="skill-link">파멸의 역병</a>)이 흡혈의 손길이 걸린 모든 몹에게 자동 전이됩니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">퀘스트: 암흑 / 안전 솔로잉·인던: 수양</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>암흑 (필드 퀘스트 추천)</strong>: <a href="https://www.wowhead.com/ko/spell=205385" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 붕괴</a>로 여러 몹에 도트를 한 번에 묻히고 정신 연결로 깔끔하게 정리합니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>수양 (정예 솔로잉 · 던전 매칭)</strong>: 딜을 하면서 동시에 자힐이 되어 정예 몹을 혼자 잡거나 던전 힐러 즉시 매칭에 유리합니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>기동성 &amp; 생존</strong>: <a href="https://www.wowhead.com/ko/spell=121536" target="_blank" rel="noopener noreferrer" class="skill-link">천사의 깃털</a>로 이동 속도를 챙기고, 위험 시 <a href="https://www.wowhead.com/ko/spell=586" target="_blank" rel="noopener noreferrer" class="skill-link">소실</a>과 <a href="https://www.wowhead.com/ko/spell=47585" target="_blank" rel="noopener noreferrer" class="skill-link">분산</a>(암흑)을 활용하세요.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>사제 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">주시 대상 자동 마력 주입</span>
+                <button type="button" class="copy-btn" data-copy="macro-pi">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-pi">#showtooltip 마력 주입
+/cast [@focus,help,nodead][@mouseover,help,nodead][@player] 마력 주입</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">커서 위치 대규모 무효화 / 어둠의 붕괴</span>
+                <button type="button" class="copy-btn" data-copy="macro-md">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-md">#showtooltip 대규모 무효화
+/cast [@cursor] 대규모 무효화</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">발밑 자동 천사의 깃털 (이동 가속)</span>
+                <button type="button" class="copy-btn" data-copy="macro-feather">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-feather">#showtooltip 천사의 깃털
+/cast [@player] 천사의 깃털</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 정화 (아군 마법·질병 해제)</span>
+                <button type="button" class="copy-btn" data-copy="macro-purify">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-purify">#showtooltip 정화
+/cast [@mouseover,help,nodead][help,nodead][@player] 정화</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>사제 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.method.gg/guides/shadow-priest" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Priest ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/priest" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Priest ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/priest" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io Priest ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Priest Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

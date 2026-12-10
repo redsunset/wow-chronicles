@@ -61,9 +61,9 @@ window.WOW_CLASSES = [
     armor: '천',
     color: '#f1f5f9',
     specs: [
-      { name: '수양', role: 'healer', roleLabel: '힐러' },
-      { name: '신성', role: 'healer', roleLabel: '힐러' },
-      { name: '암흑', role: 'ranged', roleLabel: '원거리 딜러' }
+      { name: '수양', role: 'healer', roleLabel: '힐러', url: './priest/#discipline' },
+      { name: '신성', role: 'healer', roleLabel: '힐러', url: './priest/#holy' },
+      { name: '암흑', role: 'ranged', roleLabel: '원거리 딜러', url: './priest/#shadow' }
     ]
   },
   {
