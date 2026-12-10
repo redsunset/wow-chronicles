@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 흑마법사(고통 · 악마 · 파괴) 딜사이클, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="흑마법사 (고통 · 악마 · 파괴) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 흑마법사 전 전문화 영웅 특성, 오프닝, 단일/광역 딜사이클, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/warlock/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/warlock/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23b794f4' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>흑마법사 (Warlock) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #b794f4;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 흑마법사
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">WARLOCK · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">원거리 딜러</span>
+          <span class="meta-pill">방어구: 천</span>
+          <span class="meta-pill">공대 시너지: 생명석 · 악마의 관문 · 영혼석(전투 부활)</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_warlock.jpg" alt="흑마법사 아이콘" />흑마법사 (Warlock)</h1>
+      <p class="class-page-desc">
+        저주·도트 폭발의 고통, 악마 군단 소환의 악마, 혼돈의 화살 폭딜의 파괴 3가지 순수 원거리 딜러 전문화를 보유한 암흑·지옥 마법의 대가입니다.
+        천 방어구 중 최강의 개인 생존력과 함께 <strong>생명석</strong>, <strong>악마의 관문</strong>, <strong>소환의 의식</strong>, <strong>영혼석</strong>(전투 부활)까지 모든 레이드에 필수적인 공대 유틸리티를 제공합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="흑마법사 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="affliction" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_deathcoil.jpg" alt="" />고통 (Affliction)</button>
+        <button type="button" class="spec-tab" data-spec="demonology" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_metamorphosis.jpg" alt="" />악마 (Demonology)</button>
+        <button type="button" class="spec-tab" data-spec="destruction" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_rainoffire.jpg" alt="" />파괴 (Destruction)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 고통 흑마법사 -->
+    <section class="spec-panel active" id="panel-affliction">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">고통 · 영혼 수확자 / 지옥소환사</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CkQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjhZmZmlBAAYmZZ2mZmFzAAjttBGwAmhlADbDAAAzAAAYmZMjZGDDzYmZGDmZmBAYGYA">
+            <div class="talent-presets" role="group" aria-label="고통 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CkQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjhZmZmlBAAYmZZ2mZmFzAAjttBGwAmhlADbDAAAzAAAYmZMjZGDDzYmZGDmZmBAYGYA">레이드 단일 · 영혼 수확자</button>
+              <button type="button" class="preset-btn" data-code="CkQAAAAAAAAAAAAAAAAAAAAAAwMMzoZzM2mZmZWGAAwMzsMbzMzyYAgx2yADYCmhtADbDAAAGAAAzMjZMzsNGzgZmZGDzMzAAMDMA">신화+ 쐐기 · 영혼 수확자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CkQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjBzMmlBAAYmZZWmZmlxAAWgBmFjGzAysAWGAAAMAAwMDmZGzMMGmZmZmZGMzMzAAmBG">산개 다중 타겟 · 지옥소환사</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="고통 흑마법사 특성 문자열" value="CkQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjhZmZmlBAAYmZZ2mZmFzAAjttBGwAmhlADbDAAAzAAAYmZMjZGDDzYmZGDmZmBAYGYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CkQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjhZmZmlBAAYmZZ2mZmFzAAjttBGwAmhlADbDAAAzAAAYmZMjZGDDzYmZGDmZmBAYGYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CkQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjhZmZmlBAAYmZZ2mZmFzAAjttBGwAmhlADbDAAAzAAAYmZMjZGDDzYmZGDmZmBAYGYA" title="고통 흑마법사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">영혼 수확자 주력 · 지옥소환사 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">영혼 수확자 (Soul Harvester)</span>
+                <span class="ht-badge">단일 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>악마의 영혼</strong> 발동과 일몰 시너지로 단일·광역 모두에서 폭발적인 사악한 환희 화력을 뿜어냅니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">지옥소환사 (Hellcaller)</span>
+                <span class="ht-badge">산개 멀티도트 특화</span>
+              </div>
+              <p class="ht-desc">
+                <strong>시들음(Wither)</strong>과 악의(Malevolence)를 통해 멀리 흩어진 다수 보스(의회형 네임드)에서 강력한 지속 도트 화력을 냅니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            고통은 도트와 <a href="https://www.wowhead.com/ko/spell=324536" target="_blank" rel="noopener noreferrer" class="skill-link">사악한 환희</a> 피해를 직접 올리는 <strong>특화</strong>와 <strong>치명타</strong> 효율이 높습니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">도트 전개 → 암흑시선 → 사악한 환희 연타</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>전투 직전 <a href="https://www.wowhead.com/ko/spell=48181" target="_blank" rel="noopener noreferrer" class="skill-link">유령 출몰</a>을 선시전하고 <a href="https://www.wowhead.com/ko/spell=980" target="_blank" rel="noopener noreferrer" class="skill-link">고통</a> · <a href="https://www.wowhead.com/ko/spell=172" target="_blank" rel="noopener noreferrer" class="skill-link">부패</a> · <a href="https://www.wowhead.com/ko/spell=316099" target="_blank" rel="noopener noreferrer" class="skill-link">불안정한 고통</a>을 겁니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=278350" target="_blank" rel="noopener noreferrer" class="skill-link">사악한 타락</a> + <a href="https://www.wowhead.com/ko/spell=386997" target="_blank" rel="noopener noreferrer" class="skill-link">영혼 부식</a>을 건 직후 <a href="https://www.wowhead.com/ko/spell=205180" target="_blank" rel="noopener noreferrer" class="skill-link">암흑시선 소환</a> + 장신구를 켜 모든 도트 지속시간을 연장합니다.</span></li>
+            <li><span class="step-num">03</span><span>모아둔 영혼의 조각을 전부 <a href="https://www.wowhead.com/ko/spell=324536" target="_blank" rel="noopener noreferrer" class="skill-link">사악한 환희</a>로 쏟아부어 폭발적인 딜을 냅니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=980" target="_blank" rel="noopener noreferrer" class="skill-link">고통</a>, <a href="https://www.wowhead.com/ko/spell=172" target="_blank" rel="noopener noreferrer" class="skill-link">부패</a>, <a href="https://www.wowhead.com/ko/spell=316099" target="_blank" rel="noopener noreferrer" class="skill-link">불안정한 고통</a>, <a href="https://www.wowhead.com/ko/spell=48181" target="_blank" rel="noopener noreferrer" class="skill-link">유령 출몰</a>을 절대 끊기지 않게 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span>조각이 넘치기 전이나 쿨기 창에 <a href="https://www.wowhead.com/ko/spell=324536" target="_blank" rel="noopener noreferrer" class="skill-link">사악한 환희</a>로 소모합니다.</span></li>
+                <li><span class="step-num">03</span><span>필러는 <a href="https://www.wowhead.com/ko/spell=198590" target="_blank" rel="noopener noreferrer" class="skill-link">영혼 흡수</a>(또는 어둠의 화살)를 사용합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=278350" target="_blank" rel="noopener noreferrer" class="skill-link">사악한 타락</a>으로 광역 고통을 한 번에 묻히고 <a href="https://www.wowhead.com/ko/spell=27243" target="_blank" rel="noopener noreferrer" class="skill-link">부패의 씨앗</a>으로 광역 부패를 퍼뜨립니다.</span></li>
+                <li><span class="step-num">02</span><span>모든 몹에 도트가 깔린 상태에서 <a href="https://www.wowhead.com/ko/spell=324536" target="_blank" rel="noopener noreferrer" class="skill-link">사악한 환희</a>를 연타해 광역 폭발을 일으킵니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 악마 흑마법사 -->
+    <section class="spec-panel" id="panel-demonology">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">악마 · 악마학자 (Diabolist) / 영혼 수확자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAAGzYYBGYb0GNsYwMLzyMzMmBAmhZmZmZAGzYMbAAgZmZmZGzwyMGwA">
+            <div class="talent-presets" role="group" aria-label="악마 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAAGzYYBGYb0GNsYwMLzyMzMmBAmhZmZmZAGzYMbAAgZmZmZGzwyMGwA">레이드 단일 · 악마학자</button>
+              <button type="button" class="preset-btn" data-code="CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAAGzYYBGYb0GNsYYmZZ2mZmxMAwMMmZmZAGzYMbAAgZmZmZGzwyMGwA">신화+ 쐐기 · 악마학자</button>
+              <button type="button" class="preset-btn" data-code="CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAMWWGYADYGWCZsZwMLzyMzMmBAmhZmZAmZGzYMbAAgZmZmZGzwyMGwA">레이드 단일 · 영혼 수확자</button>
+              <button type="button" class="preset-btn" data-code="CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAMWWGYADYGWCZsZYmZZ2mZmxMAwMMmZAmZGzYMbAAgZmZmZGzwyMGwA">신화+ 쐐기 · 영혼 수확자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="악마 흑마법사 특성 문자열" value="CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAAGzYYBGYb0GNsYwMLzyMzMmBAmhZmZmZAGzYMbAAgZmZmZGzwyMGwA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAAGzYYBGYb0GNsYwMLzyMzMmBAmhZmZmZAGzYMbAAgZmZmZGzwyMGwA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CoQAAAAAAAAAAAAAAAAAAAAAAwMzMzoZjxmZGzyAAAAAAAAGzYYBGYb0GNsYwMLzyMzMmBAmhZmZmZAGzYMbAAgZmZmZGzwyMGwA" title="악마 흑마법사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">악마학자 vs 영혼 수확자</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">악마학자 (Diabolist)</span>
+                <span class="ht-badge">레이드 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                지옥 군주·어미 악마·파멸의 수호병 등 <strong>상위 악마</strong>를 주기적으로 소환해 묵직한 단일·광역 화력을 뽑아냅니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">영혼 수확자 (Soul Harvester)</span>
+                <span class="ht-badge">빠른 템포 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                악마의 영혼 발동으로 기동성과 짧은 구간 폭발력을 챙길 수 있는 대안 빌드입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            악마는 폭군 소환 전 더 많은 임프·공포사냥개를 쌓기 위해 <strong>가속</strong>이 압도적 1순위입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">악마 전개 → 악마 폭군 소환</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>전투 직전 <a href="https://www.wowhead.com/ko/spell=104316" target="_blank" rel="noopener noreferrer" class="skill-link">공포사냥개 부르기</a>와 <a href="https://www.wowhead.com/ko/spell=264119" target="_blank" rel="noopener noreferrer" class="skill-link">썩은마귀 소환</a>을 깔고 <a href="https://www.wowhead.com/ko/spell=105174" target="_blank" rel="noopener noreferrer" class="skill-link">굴단의 손</a>으로 임프를 쌓습니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=111898" target="_blank" rel="noopener noreferrer" class="skill-link">흑마법서: 지옥수호병</a>을 소환한 직후 <a href="https://www.wowhead.com/ko/spell=265187" target="_blank" rel="noopener noreferrer" class="skill-link">악마 폭군 소환</a> + 장신구를 켜 모든 악마의 지속시간을 연장·강화합니다.</span></li>
+            <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=264178" target="_blank" rel="noopener noreferrer" class="skill-link">악마 화살</a>(악마의 핵 즉발)과 <a href="https://www.wowhead.com/ko/spell=105174" target="_blank" rel="noopener noreferrer" class="skill-link">굴단의 손</a>을 순환하며 악마 군단을 유지합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=104316" target="_blank" rel="noopener noreferrer" class="skill-link">공포사냥개 부르기</a>와 <a href="https://www.wowhead.com/ko/spell=264119" target="_blank" rel="noopener noreferrer" class="skill-link">썩은마귀 소환</a>을 쿨마다 사용합니다.</span></li>
+                <li><span class="step-num">02</span><span>영혼의 조각 3개 이상일 때 <a href="https://www.wowhead.com/ko/spell=105174" target="_blank" rel="noopener noreferrer" class="skill-link">굴단의 손</a>으로 임프를 계속 소환합니다.</span></li>
+                <li><span class="step-num">03</span><span>악마의 핵 중첩 시 즉발 <a href="https://www.wowhead.com/ko/spell=264178" target="_blank" rel="noopener noreferrer" class="skill-link">악마 화살</a>, 평시에는 <a href="https://www.wowhead.com/ko/spell=686" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 화살</a>로 조각을 채웁니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span>임프가 6~9마리 이상 쌓였을 때 <a href="https://www.wowhead.com/ko/spell=196277" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>로 임프 무리를 한꺼번에 자폭시켜 폭발적인 광역 피해를 입힙니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=89751" target="_blank" rel="noopener noreferrer" class="skill-link">지옥폭풍</a>을 쿨마다 돌리고, <a href="https://www.wowhead.com/ko/spell=104316" target="_blank" rel="noopener noreferrer" class="skill-link">공포사냥개</a>의 광역 물어뜯기를 유지합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 파괴 흑마법사 -->
+    <section class="spec-panel" id="panel-destruction">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">파괴 · 지옥소환사 (Hellcaller) / 악마학자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZxMzMLGjFzAAgZmxMzsZBGYWMaMDgZL2YAAgxAjNAgZGYmxMDAAAzMzAAwYYA">
+            <div class="talent-presets" role="group" aria-label="파괴 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZxMzMLGjFzAAgZmxMzsZBGYWMaMDgZL2YAAgxAjNAgZGYmxMDAAAzMzAAwYYA">레이드 단일 · 지옥소환사</button>
+              <button type="button" class="preset-btn" data-code="CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZbmZmZxMzyyYAAwMGzMzmFYgZxoxMAmtYjBAAGzwAAgZGwMmZ2AAAMzMDAAMM">신화+ 쐐기 · 지옥소환사</button>
+              <button type="button" class="preset-btn" data-code="CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZxMzMLGjFzAAgZmxMzsBGzYYhMw2wGNWYAAgxAjNAMzAYmxMDAAAzMzAAwYYA">레이드 단일 · 악마학자</button>
+              <button type="button" class="preset-btn" data-code="CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZbmZmZxMzyyYAAwMGzMzGYMjhFyAbDb0YhBAAGzwAAMzAwMmZ2AAAMzMDAAMM">신화+ 쐐기 · 악마학자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="파괴 흑마법사 특성 문자열" value="CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZxMzMLGjFzAAgZmxMzsZBGYWMaMDgZL2YAAgxAjNAgZGYmxMDAAAzMzAAwYYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZxMzMLGjFzAAgZmxMzsZBGYWMaMDgZL2YAAgxAjNAgZGYmxMDAAAzMzAAwYYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CsQAAAAAAAAAAAAAAAAAAAAAAwMmZmpZbMMzMmtZxMzMLGjFzAAgZmxMzsZBGYWMaMDgZL2YAAgxAjNAgZGYmxMDAAAzMzAAwYYA" title="파괴 흑마법사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">지옥소환사 vs 악마학자</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">지옥소환사 (Hellcaller)</span>
+                <span class="ht-badge">기동성 · 범용 추천</span>
+              </div>
+              <p class="ht-desc">
+                제물을 대체하는 즉발 <strong>시들음</strong>과 <strong>악의</strong> 버프로 잦은 이동 전투와 쐐기돌에서 매우 쾌적한 화력을 냅니다.
+              </p>
+            </div>
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">악마학자 (Diabolist)</span>
+                <span class="ht-badge">폭딜 · 레이드 강세</span>
+              </div>
+              <p class="ht-desc">
+                <strong>파멸(Ruination)</strong> 운석 낙하와 강화된 혼돈의 화살로 묵직한 단일·클리브 폭딜을 자랑합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            파괴는 빠른 조각 수급과 <a href="https://www.wowhead.com/ko/spell=116858" target="_blank" rel="noopener noreferrer" class="skill-link">혼돈의 화살</a> 시전을 위한 <strong>가속</strong>이 최우선이며, 치명타는 혼돈의 화살 피해 자체를 직접 증폭합니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">지옥불정령 · 혼돈의 화살 폭격</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>전투 직전 <a href="https://www.wowhead.com/ko/spell=29722" target="_blank" rel="noopener noreferrer" class="skill-link">소각</a>을 선시전하고 <a href="https://www.wowhead.com/ko/spell=348" target="_blank" rel="noopener noreferrer" class="skill-link">제물</a>(시들음)을 겁니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=1122" target="_blank" rel="noopener noreferrer" class="skill-link">지옥불정령 소환</a> + 장신구/물약을 켜 조각 수급을 극대화합니다.</span></li>
+            <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=17962" target="_blank" rel="noopener noreferrer" class="skill-link">점화</a>로 역류 버프를 확보한 뒤 <a href="https://www.wowhead.com/ko/spell=116858" target="_blank" rel="noopener noreferrer" class="skill-link">혼돈의 화살</a>을 연사합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 / 2타겟 (Single &amp; Havoc)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=348" target="_blank" rel="noopener noreferrer" class="skill-link">제물</a>(시들음)을 상시 유지합니다.</span></li>
+                <li><span class="step-num">02</span><span>2타겟 전투에서는 보조 대상에 <a href="https://www.wowhead.com/ko/spell=80240" target="_blank" rel="noopener noreferrer" class="skill-link">대혼란</a>을 걸어 혼돈의 화살을 2배로 복제합니다.</span></li>
+                <li><span class="step-num">03</span><span>조각이 넘치기 전에 <a href="https://www.wowhead.com/ko/spell=116858" target="_blank" rel="noopener noreferrer" class="skill-link">혼돈의 화살</a>로 소모하고, <a href="https://www.wowhead.com/ko/spell=17962" target="_blank" rel="noopener noreferrer" class="skill-link">점화</a>·<a href="https://www.wowhead.com/ko/spell=29722" target="_blank" rel="noopener noreferrer" class="skill-link">소각</a>으로 채웁니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=152108" target="_blank" rel="noopener noreferrer" class="skill-link">대재앙</a>으로 몹 무리 전체에 제물/시들음을 한 번에 바릅니다.</span></li>
+                <li><span class="step-num">02</span><span>조각은 혼돈의 화살 대신 <a href="https://www.wowhead.com/ko/spell=5740" target="_blank" rel="noopener noreferrer" class="skill-link">불의 비</a>로 중첩해 깔아 초대형 광역 화력을 뽑아냅니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">만능 솔로잉: 악마 / 빠른 단타: 파괴</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>악마 (가장 추천)</strong>: 지옥수호병이 탱킹·광역 딜·기절을 모두 해내므로 정예 몹 솔로잉과 몰이사냥 안정성이 압도적입니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>파괴 (빠른 일반 몹)</strong>: 공허방랑자를 세워두고 혼돈의 화살로 일반 몹을 빠르게 녹이는 직관적인 재미가 있습니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>생존 습관</strong>: <a href="https://www.wowhead.com/ko/spell=104773" target="_blank" rel="noopener noreferrer" class="skill-link">결의의 벽</a>, <a href="https://www.wowhead.com/ko/spell=108416" target="_blank" rel="noopener noreferrer" class="skill-link">어둠의 서약</a>, 생명석으로 천 클래스답지 않은 단단함을 유지하세요.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>흑마법사 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 악마 지배 (차단 · 유틸)</span>
+                <button type="button" class="copy-btn" data-copy="macro-cmd">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-cmd">#showtooltip 악마 지배
+/cast [@mouseover,harm,nodead][harm,nodead] 악마 지배</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">커서 위치 불의 비 / 대재앙 즉시 시전</span>
+                <button type="button" class="copy-btn" data-copy="macro-rof">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-rof">#showtooltip 불의 비
+/cast [@cursor] 불의 비</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 대혼란 (파괴 2타겟 복제)</span>
+                <button type="button" class="copy-btn" data-copy="macro-havoc">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-havoc">#showtooltip 대혼란
+/cast [@mouseover,harm,nodead][harm,nodead] 대혼란</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 영혼석 (전투 부활)</span>
+                <button type="button" class="copy-btn" data-copy="macro-ss">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-ss">#showtooltip 영혼석
+/cast [@mouseover,help,dead][help,dead][@player] 영혼석</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>흑마법사 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.method.gg/guides/destruction-warlock" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Warlock ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/warlock" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Warlock ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/warlock" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io Warlock ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Warlock Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

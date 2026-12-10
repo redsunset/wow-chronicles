@@ -113,9 +113,9 @@ window.WOW_CLASSES = [
     armor: '천',
     color: '#b794f4',
     specs: [
-      { name: '고통', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '악마', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '파괴', role: 'ranged', roleLabel: '원거리 딜러' }
+      { name: '고통', role: 'ranged', roleLabel: '원거리 딜러', url: './warlock/#affliction' },
+      { name: '악마', role: 'ranged', roleLabel: '원거리 딜러', url: './warlock/#demonology' },
+      { name: '파괴', role: 'ranged', roleLabel: '원거리 딜러', url: './warlock/#destruction' }
     ]
   },
   {
