@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 기원사(황폐 · 보존 · 증강) 딜사이클, 힐링, 서포트, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="기원사 (황폐 · 보존 · 증강) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 기원사 전 전문화 영웅 특성, 황폐 딜, 보존 힐, 증강 버프 운영, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/evoker/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/evoker/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%234fd1a5' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>기원사 (Evoker) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #4fd1a5;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 기원사
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">EVOKER · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">중거리 딜러 · 힐러 · 서포트</span>
+          <span class="meta-pill">방어구: 사슬</span>
+          <span class="meta-pill">공대 시너지: 청동의 축복 · 위상의 분노(블러드) · 미풍</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_evoker.jpg" alt="기원사 아이콘" />기원사 (Evoker)</h1>
+      <p class="class-page-desc">
+        강력한 강화 마법의 황폐, 시간·에메랄드 치유의 보존, 독보적 파티 화력 증폭의 증강 전문화를 보유한 드랙티르 용군단 마법사입니다.
+        <strong>청동의 축복</strong>(이동기 쿨감 15%), 블러드(<strong>위상의 분노</strong>), <strong>미풍</strong>(공대 광역 피해 감소), <strong>구출</strong>까지 최고의 유틸리티를 제공합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="기원사 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="devastation" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_evoker_devastation.jpg" alt="" />황폐 (Devastation)</button>
+        <button type="button" class="spec-tab" data-spec="preservation" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_evoker_preservation.jpg" alt="" />보존 (Preservation)</button>
+        <button type="button" class="spec-tab" data-spec="augmentation" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_evoker_augmentation.jpg" alt="" />증강 (Augmentation)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 황폐 기원사 -->
+    <section class="spec-panel active" id="panel-devastation">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">황폐 · 비늘사령관 (Scalecommander) / 불꽃형성자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAzMDMDzwMgBjZaMzMNjx2wMzMzMzMzAmZmxYmZZmZgBGD2glxox2AYGA2wMYmBDD">
+            <div class="talent-presets" role="group" aria-label="황폐 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAzMDMDzwMgBjZaMzMNjx2wMzMzMzMzAmZmxYmZZmZgBGD2glxox2AYGA2wMYmBDD">레이드 단일 · 비늘사령관</button>
+              <button type="button" class="preset-btn" data-code="CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjZAMzwMwMYMTjZmpZmZ2mhZmZmZmZGwMzMGzMLzMDMwYwGsMGN2GAzAwGGYmBDD">신화+ 쐐기 · 비늘사령관</button>
+              <button type="button" class="preset-btn" data-code="CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAzMDmZYGzMgBjZamZmJzM2GmZGmZmZGwMmxYmZZmZwMwMmBWALgZYCsBWGGAzMDD">레이드 단일 · 불꽃형성자</button>
+              <button type="button" class="preset-btn" data-code="CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjZwMjZGzMgBjZamZmJzM2mxMzwYmZGwMmxYmZZmZwMwMmBWALgZYCsBWGGAzMDD">신화+ 쐐기 · 불꽃형성자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="황폐 기원사 특성 문자열" value="CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAzMDMDzwMgBjZaMzMNjx2wMzMzMzMzAmZmxYmZZmZgBGD2glxox2AYGA2wMYmBDD" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAzMDMDzwMgBjZaMzMNjx2wMzMzMzMzAmZmxYmZZmZgBGD2glxox2AYGA2wMYmBDD" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CsbBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAzMDMDzwMgBjZaMzMNjx2wMzMzMzMzAmZmxYmZZmZgBGD2glxox2AYGA2wMYmBDD" title="황폐 기원사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">비늘사령관 vs 불꽃형성자</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">비늘사령관 (Scalecommander)</span>
+                <span class="ht-badge">범용 · 기동성 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>대규모 파열</strong>과 조종 가능한 <strong>깊은 숨결</strong> 폭격으로 단일·클리브·쐐기 모두에서 쾌적한 최상위 화력을 발휘합니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">불꽃형성자 (Flameshaper)</span>
+                <span class="ht-badge">도트 폭발 · 폭딜</span>
+              </div>
+              <p class="ht-desc">
+                <strong>집어삼키기(Engulf)</strong>로 불의 숨결 도트를 폭발시키는 강력한 단일·광역 순간 화력이 특징입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            황폐는 체력이 높은 대상에게 피해가 증폭되는 <strong>특화</strong>(용의 분노 중 최대 적용)와 <strong>치명타</strong> 효율이 매우 높습니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 &amp; 딜사이클</span><span class="guide-box-title-right"><span class="guide-box-sub">용의 분노 → 영원의 쇄도 · 불의 숨결 → 파열</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=375087" target="_blank" rel="noopener noreferrer" class="skill-link">용의 분노</a> + 장신구를 켜고 <a href="https://www.wowhead.com/ko/spell=357208" target="_blank" rel="noopener noreferrer" class="skill-link">불의 숨결</a>(1단계)과 <a href="https://www.wowhead.com/ko/spell=359073" target="_blank" rel="noopener noreferrer" class="skill-link">영원의 쇄도</a>(1단계)를 즉시 시전해 용의 분노를 연장합니다.</span></li>
+                <li><span class="step-num">02</span><span>정수와 정수 폭발은 최우선으로 <a href="https://www.wowhead.com/ko/spell=356995" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>(끊어치기 테크닉 활용)에 소모합니다.</span></li>
+                <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=362969" target="_blank" rel="noopener noreferrer" class="skill-link">하늘빛 일격</a>과 <a href="https://www.wowhead.com/ko/spell=361469" target="_blank" rel="noopener noreferrer" class="skill-link">살아있는 불꽃</a>으로 정수 폭발을 수급합니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=357210" target="_blank" rel="noopener noreferrer" class="skill-link">깊은 숨결</a>로 몹 무리를 가로지르며 폭격하고, 강화 단계를 높인 <a href="https://www.wowhead.com/ko/spell=359073" target="_blank" rel="noopener noreferrer" class="skill-link">영원의 쇄도</a>와 <a href="https://www.wowhead.com/ko/spell=357208" target="_blank" rel="noopener noreferrer" class="skill-link">불의 숨결</a>을 꽂습니다.</span></li>
+                <li><span class="step-num">02</span><span>정수는 <a href="https://www.wowhead.com/ko/spell=357211" target="_blank" rel="noopener noreferrer" class="skill-link">기염</a>(3타겟+) 또는 대규모 <a href="https://www.wowhead.com/ko/spell=356995" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>(비늘사령관)로 소모합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 보존 기원사 -->
+    <section class="spec-panel" id="panel-preservation">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">보존 · 불꽃형성자 (Flameshaper) / 시간감시자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMDmZMYGzmhZmZbYAAgZMjZwYGZmZAAAAmZmJzYmxYmZAwMmBWALgZYCZzwmhBwMzYA">
+            <div class="talent-presets" role="group" aria-label="보존 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMDmZMYGzmhZmZbYAAgZMjZwYGZmZAAAAmZmJzYmxYmZAwMmBWALgZYCZzwmhBwMzYA">레이드 · 불꽃형성자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAmZmZwMjBzY2MMzMbYAAgZMjBzYGZmZAAAAmZmJzYmxsNzMAYgxM2YBGYGN0gxCMmZAGD">레이드 · 시간감시자</button>
+              <button type="button" class="preset-btn" data-code="CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAmZmZ2WGzYYMPwsZGw2wAAAzYGzYmhZiZmBAAAMzMTGzMjZZMDAMmBWAbgZYCZzM2MMDwMDD">신화+ 쐐기 · 불꽃형성자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMz2yMYYmxsZGjx2wAAAzYGzYMMTMmBAAAMzMTzYmZmZZMDAAjZsxCMwMaohhFYmZGAGA">신화+ 쐐기 · 시간감시자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="보존 기원사 특성 문자열" value="CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMDmZMYGzmhZmZbYAAgZMjZwYGZmZAAAAmZmJzYmxYmZAwMmBWALgZYCZzwmhBwMzYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMDmZMYGzmhZmZbYAAgZMjZwYGZmZAAAAmZmJzYmxYmZAwMmBWALgZYCZzwmhBwMzYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMDmZMYGzmhZmZbYAAgZMjZwYGZmZAAAAmZmJzYmxYmZAwMmBWALgZYCZzwmhBwMzYA" title="보존 기원사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">불꽃형성자 주력 · 시간감시자 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">불꽃형성자 (Flameshaper)</span>
+                <span class="ht-badge">레이드 · 쐐기 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>집어삼키기(Engulf)</strong>를 통해 꿈의 숨결·메아리 치유를 공대 전체로 폭발시키는 압도적 폭힐 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">시간감시자 (Chronowarden)</span>
+                <span class="ht-badge">보호막 · 기동성 대안</span>
+              </div>
+              <p class="ht-desc">
+                <strong>시간의 불꽃</strong>과 영혼의 꽃 보호막으로 안정적인 예방 치유와 쾌적한 이동을 제공합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화 (레이드) / 가속 (쐐기)</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            보존은 본인 체력 비율이 대상보다 높을 때 치유량이 크게 증가하는 <strong>특화</strong>가 레이드 최우선이며, 쐐기에서는 빠른 반응을 위해 <strong>가속·유연성</strong>을 챙깁니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 힐링 콤보 &amp; 쿨기 운용</span><span class="guide-box-title-right"><span class="guide-box-sub">메아리 복제 · 꿈의 숨결 · 되감기</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=364343" target="_blank" rel="noopener noreferrer" class="skill-link">메아리</a>를 아군에게 미리 뿌려둔 뒤 <a href="https://www.wowhead.com/ko/spell=355936" target="_blank" rel="noopener noreferrer" class="skill-link">꿈의 숨결</a>이나 <a href="https://www.wowhead.com/ko/spell=366155" target="_blank" rel="noopener noreferrer" class="skill-link">되돌리기</a>를 시전해 모든 메아리 대상에게 동시 복제합니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=367226" target="_blank" rel="noopener noreferrer" class="skill-link">영혼의 꽃</a>과 <a href="https://www.wowhead.com/ko/spell=360995" target="_blank" rel="noopener noreferrer" class="skill-link">신록의 품</a>으로 중거리 광역·단일 체력을 빠르게 복구합니다.</span></li>
+            <li><span class="step-num">03</span><span>대형 공대 패턴에는 <a href="https://www.wowhead.com/ko/spell=363534" target="_blank" rel="noopener noreferrer" class="skill-link">되감기</a>, <a href="https://www.wowhead.com/ko/spell=359816" target="_blank" rel="noopener noreferrer" class="skill-link">꿈의 비행</a>, <a href="https://www.wowhead.com/ko/spell=370537" target="_blank" rel="noopener noreferrer" class="skill-link">정지장</a> 콤보로 공대를 순식간에 만피로 되돌립니다.</span></li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 증강 기원사 -->
+    <section class="spec-panel" id="panel-augmentation">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">증강 · 시간감시자 (Chronowarden) / 비늘사령관</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbzMzgZYmZZGzMjZ2AAAAAAAAYmhxMYM1YmZGAAAAMjZMmZWGzMwMMwYGLsADMDDNwCGjZGAYA">
+            <div class="talent-presets" role="group" aria-label="증강 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbzMzgZYmZZGzMjZ2AAAAAAAAYmhxMYM1YmZGAAAAMjZMmZWGzMwMMwYGLsADMDDNwCGjZGAYA">레이드 단일 · 시간감시자</button>
+              <button type="button" class="preset-btn" data-code="CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbzMzgZYmZZGzMjZ2AAAAAAAAYmhZGYM1YmZGAAAAMjZMmZWGzMwMMwYGLsADMDDNwCGzMzAAD">신화+ 쐐기 · 시간감시자</button>
+              <button type="button" class="preset-btn" data-code="CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbjZmxyMYmlZMzMmBAAAAAAAAzMMmBjpGzMzAAAAgZMjxMzyYmBmZzYwCsMGGbDgZQshxAzMAG">레이드 단일 · 비늘사령관</button>
+              <button type="button" class="preset-btn" data-code="CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbjZmxyMYmtZMzMmBAAAAAAAAmhHYGYM1YmZGAAAAMzMjxMz2YmBmZzYwCsMGGbDgZQshxMYmBDG">신화+ 쐐기 · 비늘사령관</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="증강 기원사 특성 문자열" value="CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbzMzgZYmZZGzMjZ2AAAAAAAAYmhxMYM1YmZGAAAAMjZMmZWGzMwMMwYGLsADMDDNwCGjZGAYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbzMzgZYmZZGzMjZ2AAAAAAAAYmhxMYM1YmZGAAAAMjZMmZWGzMwMMwYGLsADMDDNwCGjZGAYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CEcBAAAAAAAAAAAAAAAAAAAAAMMzMbzMzgZYmZZGzMjZ2AAAAAAAAYmhxMYM1YmZGAAAAMjZMmZWGzMwMMwYGLsADMDDNwCGjZGAYA" title="증강 기원사 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">시간감시자 vs 비늘사령관</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">시간감시자 (Chronowarden)</span>
+                <span class="ht-badge">서포트 · 생존 추천</span>
+              </div>
+              <p class="ht-desc">
+                파티원 보호막과 <strong>시간의 숨결</strong> 강화로 고단 쐐기와 레이드 서포트 효율을 극대화합니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">비늘사령관 (Scalecommander)</span>
+                <span class="ht-badge">자체 화력 · 기동성</span>
+              </div>
+              <p class="ht-desc">
+                <strong>폭격</strong> 지원과 조종 가능한 영겁의 숨결로 증강 본인의 직접 화력을 크게 끌어올립니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            증강은 아군에게 주는 주 능력치 버프량과 지속시간을 키우는 <strong>특화</strong>와 <a href="https://www.wowhead.com/ko/spell=395152" target="_blank" rel="noopener noreferrer" class="skill-link">칠흑의 힘</a> 가동률을 높이는 <strong>가속</strong>이 최우선입니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 서포트 운영</span><span class="guide-box-title-right"><span class="guide-box-sub">예지 · 칠흑의 힘 가동률 극대화</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span>전투 직전 핵심 딜러 2명에게 <a href="https://www.wowhead.com/ko/spell=409311" target="_blank" rel="noopener noreferrer" class="skill-link">예지</a>를 걸고 탱커에게 <a href="https://www.wowhead.com/ko/spell=360827" target="_blank" rel="noopener noreferrer" class="skill-link">타오르는 비늘</a>을 유지합니다.</span></li>
+            <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=395152" target="_blank" rel="noopener noreferrer" class="skill-link">칠흑의 힘</a>을 켜고 즉시 <a href="https://www.wowhead.com/ko/spell=403631" target="_blank" rel="noopener noreferrer" class="skill-link">영겁의 숨결</a>로 아군 폭딜을 증폭·복제합니다.</span></li>
+            <li><span class="step-num">03</span><span>칠흑의 힘 지속 중 <a href="https://www.wowhead.com/ko/spell=395160" target="_blank" rel="noopener noreferrer" class="skill-link">분출</a>, <a href="https://www.wowhead.com/ko/spell=396286" target="_blank" rel="noopener noreferrer" class="skill-link">지각 변동</a>, <a href="https://www.wowhead.com/ko/spell=357208" target="_blank" rel="noopener noreferrer" class="skill-link">불의 숨결</a>을 넣어 칠흑의 힘 지속시간을 최대로 연장합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">압도적 추천: 황폐 / 인던 매칭: 보존</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>황폐 (가장 추천)</strong>: <a href="https://www.wowhead.com/ko/spell=357208" target="_blank" rel="noopener noreferrer" class="skill-link">불의 숨결</a> + <a href="https://www.wowhead.com/ko/spell=359073" target="_blank" rel="noopener noreferrer" class="skill-link">영원의 쇄도</a> + <a href="https://www.wowhead.com/ko/spell=356995" target="_blank" rel="noopener noreferrer" class="skill-link">파열</a>로 초반 체력이 가득한 필드 몹을 특화 보너스로 순식간에 녹입니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>기동성 &amp; 생존</strong>: <a href="https://www.wowhead.com/ko/spell=358267" target="_blank" rel="noopener noreferrer" class="skill-link">부양</a>으로 이동하며 시전하고, <a href="https://www.wowhead.com/ko/spell=363916" target="_blank" rel="noopener noreferrer" class="skill-link">흑요석 비늘</a>과 <a href="https://www.wowhead.com/ko/spell=374348" target="_blank" rel="noopener noreferrer" class="skill-link">소생의 불길</a>로 안전하게 체력을 복구하세요.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>기원사 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 진압 (차단)</span>
+                <button type="button" class="copy-btn" data-copy="macro-quell">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-quell">#showtooltip 진압
+/stopcasting
+/cast [@mouseover,harm,nodead][harm,nodead] 진압</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 예지 (증강 딜러 지정)</span>
+                <button type="button" class="copy-btn" data-copy="macro-prescience">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-prescience">#showtooltip 예지
+/cast [@mouseover,help,nodead][help,nodead] 예지</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">커서 위치 산사태 / 영겁의 숨결 즉시 시전</span>
+                <button type="button" class="copy-btn" data-copy="macro-breath">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-breath">#showtooltip 깊은 숨결
+/cast [@cursor] 깊은 숨결</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 소작의 불길 (출혈·독·저주·질병 해제)</span>
+                <button type="button" class="copy-btn" data-copy="macro-cauterize">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-cauterize">#showtooltip 소작의 불길
+/cast [@mouseover,help,nodead][help,nodead][@player] 소작의 불길</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>기원사 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.method.gg/guides/devastation-evoker" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Evoker ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/evoker" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Evoker ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/evoker" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io Evoker ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Evoker Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

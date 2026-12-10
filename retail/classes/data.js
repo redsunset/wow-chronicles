@@ -166,9 +166,9 @@ window.WOW_CLASSES = [
     armor: '사슬',
     color: '#4fd1a5',
     specs: [
-      { name: '황폐', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '보존', role: 'healer', roleLabel: '힐러' },
-      { name: '증강', role: 'ranged', roleLabel: '원거리 딜러' }
+      { name: '황폐', role: 'ranged', roleLabel: '원거리 딜러', url: './evoker/#devastation' },
+      { name: '보존', role: 'healer', roleLabel: '힐러', url: './evoker/#preservation' },
+      { name: '증강', role: 'ranged', roleLabel: '원거리 딜러', url: './evoker/#augmentation' }
     ]
   }
 ];

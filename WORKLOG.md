@@ -12,7 +12,7 @@
 - **주요 파일**:
   - `index.html`: **아제로스 공략 서고** 메인 페이지 (Retail 메인 + Forever·Classic 서브 3단 진입 허브)
   - `retail/index.html`: **Retail (메인)** 공략 서고, 확장팩 아카이브 진입점 및 와우 핵심 참고 사이트(`Essential Resources`)
-  - `retail/classes/`: **Retail 13개 직업 · 39개 전문화 공략 허브** (`index.html`, `classes.css`, `guide.css`, `data.js`, `mage/index.html`)
+  - `retail/classes/`: **Retail 13개 직업 · 40개 전문화 전체 공략 허브 및 직업별 상세 공략** (`index.html`, `classes.css`, `guide.css`, `data.js`, 전 13개 직업 `warrior/ ~ evoker/index.html` — Midnight 신규 악마사냥꾼 `포식` 포함)
   - `retail/journal/`: **Retail 전 확장팩 던전 도감** (`index.html`, `journal.css`, `data/era1~era4*.js` — 오리지널 ~ 한밤 12개 확장팩 전체 지역·던전 및 60개 공격대·429명 보스 로스터 통합 검색)
   - `forever/index.html`: **Forever (2026.11 오픈 · 서브)** 공략 서고
   - `classic/index.html`: **Classic (서브)** 공략 서고
@@ -53,6 +53,9 @@
 - **마법사 전 전문화 특성 코드 Midnight 12.1.7 검증 및 마크업 보완**:
   - `retail/classes/mage/index.html`의 비전(성난태양·주문술사 4종), 화염(성난태양·서리불꽃 3종), 냉기(주문술사 레이드/쐐기 뒤바뀜 수정 포함 4종) 추천 특성 코드를 최신 Midnight 12.1.7 검증 문자열로 통일.
   - 레벨링·매크로 섹션 `<details>` 닫힘 태그 오류 수정 및 브라우저 동작 검증 완료.
+- **Retail 나머지 12개 직업 공략 전수 구축 (13개 직업 · 40개 전문화 100% 완성)**:
+  - 전사·성기사·사냥꾼·도적·사제·죽음의 기사·주술사·흑마법사·수도사·드루이드·악마사냥꾼(한밤 신규 전문화 `포식(Devourer)` 포함)·기원사까지 전 직업 표준 공략 페이지 작성 및 허브(`data.js`) 전체 연결 완료.
+  - 전 직업·전 전문화 추천 특성 코드를 `chrome_devtools`로 Method Midnight 12.1.7 최신 가이드에서 직접 추출·검증하고, 로컬 브라우저 자동 테스트(탭 전환·프리셋·iframe·매크로) 전수 통과 후 직업별 순차 커밋·푸시 완료.
 
 ---
 
@@ -62,4 +65,5 @@
 - [x] Retail 전 확장팩 던전 도감(`/retail/journal/`) 구축 및 가독성 개선
 - [x] Retail 13개 직업 허브(`/retail/classes/`) 및 핵심 참고 사이트 섹션 구축
 - [x] 첫 주력 직업(마법사) 공략 표준 템플릿 작성 및 사이트 전반 접기/펼치기 UX 적용
-- [ ] 다음 직업 공략 순차 확장 및 Retail(한밤) / Forever 첫 실전 공략 추가
+- [x] Retail 13개 직업 · 40개 전문화 전체 공략 구축 완료 (Midnight 12.1.7 검증 특성 코드 포함)
+- [ ] Retail(한밤) 레이드·쐐기 실전 공략 및 Forever / Classic 첫 실전 공략 추가
