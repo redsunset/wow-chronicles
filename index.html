@@ -2,7 +2,25 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 직업별 공략, 레이드·쐐기(PvE) 컨텐츠 및 실전 팁 아카이브." />
+  <meta name="theme-color" content="#05030a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="한밤의 공략 서고 | WoW Chronicles" />
+  <meta property="og:description" content="월드 오브 워크래프트 직업별 공략, PvE 컨텐츠, 애드온 및 실전 팁 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <meta property="og:image:width" content="1344" />
+  <meta property="og:image:height" content="756" />
+  <meta property="og:image:alt" content="WoW Chronicles Midnight Archives" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="한밤의 공략 서고 | WoW Chronicles" />
+  <meta name="twitter:description" content="월드 오브 워크래프트 직업별 공략, PvE 컨텐츠, 애드온 및 실전 팁 정리." />
+  <meta name="twitter:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23c084fc' stroke-width='2'/%3E%3C/svg%3E" />
   <title>한밤의 공략 서고 | WoW Chronicles</title>
   <!-- 판타지 감성 웹폰트 로드 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,6 +51,7 @@
       color: var(--text-main);
       font-family: 'Noto Serif KR', serif;
       overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -69,6 +88,8 @@
       font-family: 'Noto Serif KR', serif;
       font-size: 0.85rem;
       cursor: pointer;
+      min-height: 40px;
+      touch-action: manipulation;
       backdrop-filter: blur(6px);
       transition: all 0.3s ease;
       clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
@@ -229,6 +250,11 @@
       font-weight: 700;
       letter-spacing: 0.08em;
       text-decoration: none;
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      touch-action: manipulation;
       color: #fffbeb;
       background: linear-gradient(180deg, #581c87 0%, #2e1065 100%);
       border: 2px solid var(--gold-main);
@@ -351,16 +377,71 @@
     }
 
     @media (max-width: 768px) {
+      .container {
+        padding: 76px 18px 48px;
+      }
+      .void-toggle {
+        top: calc(14px + env(safe-area-inset-top));
+        right: 14px;
+        padding: 8px 12px;
+        font-size: 0.78rem;
+      }
       .portal-grid {
         grid-template-columns: 1fr;
+        gap: 16px;
       }
       .eclipse-wrapper {
-        width: 170px;
-        height: 170px;
+        width: 168px;
+        height: 168px;
+        margin-bottom: 18px;
+      }
+      .sunwell-corona {
+        width: 112px;
+        height: 112px;
+      }
+      .void-orb {
+        width: 94px;
+        height: 94px;
       }
       .rune-ring {
-        width: 165px;
-        height: 165px;
+        width: 164px;
+        height: 164px;
+      }
+      .subtitle-en {
+        font-size: 0.78rem;
+        letter-spacing: 0.22em;
+      }
+      .description {
+        font-size: 0.96rem;
+        margin-bottom: 28px;
+      }
+      .cta-group {
+        margin-bottom: 40px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .cta-group {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .wow-btn {
+        width: 100%;
+        padding: 14px 20px;
+      }
+      .portal-card {
+        padding: 22px 18px;
+      }
+      footer {
+        padding-bottom: calc(24px + env(safe-area-inset-bottom));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rune-ring,
+      .sunwell-corona {
+        animation: none;
       }
     }
   </style>
@@ -485,7 +566,10 @@
       }
     }
 
-    for (let i = 0; i < 75; i++) {
+    const particleCount = window.innerWidth < 768 ? 35 : 75;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    for (let i = 0; i < particleCount; i++) {
       particles.push(new Particle());
       particles[i].y = Math.random() * canvas.height;
     }
@@ -496,7 +580,9 @@
         p.update();
         p.draw();
       });
-      requestAnimationFrame(animate);
+      if (!prefersReducedMotion) {
+        requestAnimationFrame(animate);
+      }
     }
     animate();
   </script>
