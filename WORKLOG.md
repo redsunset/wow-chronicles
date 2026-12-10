@@ -11,9 +11,10 @@
 - **메인 허브**: https://redsunset.github.io/
 - **주요 파일**:
   - `index.html`: **아제로스 공략 서고** 메인 페이지 (Retail 메인 + Forever·Classic 서브 3단 진입 허브)
-  - `retail/index.html`: **Retail (본섭 · 메인)** 공략 서고 및 확장팩별 아카이브(`Expansion Archives`)
+  - `retail/index.html`: **Retail (메인)** 공략 서고 및 확장팩 아카이브 진입점
+  - `retail/journal/`: **Retail 전 확장팩 던전 도감** (`index.html`, `journal.css`, `data.js` — 오리지널 ~ 한밤 12개 확장팩 지역·던전·공격대 및 통합 검색)
   - `forever/index.html`: **Forever (2026.11 오픈 · 서브)** 공략 서고
-  - `classic/index.html`: **Classic (클래식 · 서브)** 공략 서고
+  - `classic/index.html`: **Classic (서브)** 공략 서고
   - `assets/edition.css`: 버전별 하위 페이지 공통 스타일시트 (CSS 변수 기반 테마 스왑 지원)
   - `og-image.jpg`: SNS 공유용 Open Graph 배너 이미지 (`1344×756`)
   - `WORKLOG.md` / `docs/archive/README.md` / `AGENTS.md`: 작업 이력 및 에이전트 관리 규칙
@@ -32,10 +33,15 @@
   - 메인 타이틀을 확장팩 중립 명칭(`아제로스 공략 서고`)으로 변경하고, 상단 와이드 메인 카드(Retail) + 하단 2단 서브 카드(Forever · Classic) 계층 구조 적용.
   - `/retail/`, `/forever/`, `/classic/` 하위 페이지와 공통 스타일시트(`assets/edition.css`) 생성 및 상단 버전 전환 탭(`Retail ★ · Forever · Classic`) 추가.
   - Retail 하단에 **확장팩별 아카이브(`Expansion Archives`)** 섹션을 마련해 확장팩 종료 시 지난 공략을 하부 칸(예: `/retail/midnight/`)으로 이관하고, 새 확장팩은 CSS 테마 변수만 교체하는 운영 구조 확립.
+- **Retail 전 확장팩 던전 도감 구축 및 가독성(WCAG AAA) 개선**:
+  - `retail/journal/`에 오리지널부터 한밤(Midnight)까지 12개 확장팩의 주요 지역·던전·공격대 정보를 탐색·검색할 수 있는 와우 던전 도감 페이지 구축.
+  - 전 확장팩 포인트 컬러를 WCAG AAA(7:1 이상)로 보정하고, 제목(`Cinzel` + `Noto Serif KR`)과 본문·목록(`Noto Sans KR`) 폰트를 분리해 장시간 읽기 피로도 개선.
+  - 버전명 뒤 불필요한 괄호 한글 병기(`(본섭)`, `(포에버)`, `(클래식)`) 제거.
 
 ---
 
 ## 3. 향후 작업 예정 (To-Do)
 
 - [x] 버전별 하위 공략 페이지 구조 설계 (`Retail` 메인 / `Forever` · `Classic` 서브 + 확장팩 아카이브)
+- [x] Retail 전 확장팩 던전 도감(`/retail/journal/`) 구축 및 가독성 개선
 - [ ] 첫 공략 문서 템플릿 생성 및 Retail(한밤) / Forever 첫 공략 글 작성

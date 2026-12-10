@@ -1,0 +1,336 @@
+/* 와우 던전 도감 (Adventure Guide / Dungeon Journal) 전용 스타일 */
+
+.journal-shell {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* 좌측 확장팩 연대기 사이드바 */
+.journal-sidebar {
+  background: rgba(11, 11, 19, 0.86);
+  border: 1px solid rgba(245, 158, 11, 0.24);
+  padding: 16px;
+  position: sticky;
+  top: 76px;
+}
+
+.sidebar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-title {
+  font-family: 'Cinzel', serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--gold-light);
+}
+
+.sort-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.74rem;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sort-btn:hover {
+  border-color: var(--gold-main);
+  color: var(--gold-light);
+}
+
+.exp-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exp-btn {
+  width: 100%;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 3px solid var(--exp-accent, #f59e0b);
+  padding: 10px 12px;
+  color: var(--text-main);
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.exp-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(245, 158, 11, 0.45);
+  border-left-color: var(--exp-accent, #f59e0b);
+}
+
+.exp-btn.active {
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.16), rgba(255, 255, 255, 0.03));
+  border-color: var(--gold-main);
+  border-left-width: 4px;
+  border-left-color: var(--exp-accent, #f59e0b);
+  box-shadow: 0 0 14px rgba(0, 0, 0, 0.5);
+}
+
+.exp-btn-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.exp-btn.active .exp-btn-name {
+  color: var(--gold-light);
+}
+
+.exp-btn-year {
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* 우측 도감 상세 뷰 */
+.journal-main {
+  background: rgba(11, 11, 19, 0.86);
+  border: 1px solid rgba(245, 158, 11, 0.26);
+  padding: 28px;
+  min-height: 540px;
+}
+
+.search-bar-wrap {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.journal-search {
+  flex: 1;
+  background: rgba(18, 18, 30, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--text-main);
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.journal-search:focus {
+  border-color: var(--gold-main);
+}
+
+.journal-search::placeholder {
+  color: rgba(194, 184, 212, 0.65);
+}
+
+.clear-search-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--text-muted);
+  padding: 0 14px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.clear-search-btn:hover {
+  border-color: var(--gold-main);
+  color: var(--gold-light);
+}
+
+/* 확장팩 헤더 배너 */
+.exp-banner {
+  padding: 22px 24px;
+  margin-bottom: 22px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(5, 3, 10, 0.85));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 3px solid var(--exp-accent, #f59e0b);
+}
+
+.exp-banner-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.exp-en {
+  font-family: 'Cinzel', serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  color: var(--exp-accent, var(--accent-bright));
+  text-transform: uppercase;
+}
+
+.exp-pill {
+  font-size: 0.75rem;
+  padding: 2px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--text-muted);
+}
+
+.exp-pill.current {
+  border-color: var(--gold-main);
+  color: var(--gold-light);
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.exp-banner-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: var(--gold-light);
+  margin-bottom: 10px;
+}
+
+.exp-banner-summary {
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+  word-break: keep-all;
+}
+
+/* 내부 탭 (지역 / 던전 / 공격대) */
+.journal-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 14px;
+}
+
+.j-tab {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--text-muted);
+  padding: 9px 16px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.j-tab:hover {
+  border-color: var(--gold-main);
+  color: var(--gold-light);
+}
+
+.j-tab.active {
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.22), rgba(245, 158, 11, 0.06));
+  border-color: var(--gold-main);
+  color: #fffbeb;
+}
+
+.j-tab-count {
+  font-family: 'Cinzel', serif;
+  font-size: 0.74rem;
+  padding: 1px 6px;
+  background: rgba(0, 0, 0, 0.45);
+  color: var(--gold-light);
+}
+
+/* 항목 카드 그리드 */
+.entry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.entry-card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 3px solid var(--exp-accent, #f59e0b);
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.entry-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.entry-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.entry-sub {
+  font-size: 0.78rem;
+  color: var(--exp-accent, var(--accent-bright));
+  white-space: nowrap;
+}
+
+.entry-note {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  word-break: keep-all;
+}
+
+.search-results-header {
+  font-size: 0.92rem;
+  color: var(--gold-light);
+  margin-bottom: 14px;
+}
+
+.empty-state {
+  padding: 36px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 880px) {
+  .journal-shell {
+    grid-template-columns: 1fr;
+  }
+  .journal-sidebar {
+    position: static;
+  }
+  .exp-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .journal-main {
+    padding: 20px 16px;
+  }
+  .exp-list {
+    grid-template-columns: 1fr;
+  }
+  .entry-grid {
+    grid-template-columns: 1fr;
+  }
+  .entry-head {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

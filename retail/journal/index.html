@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 오리지널부터 한밤(Midnight)까지 Retail 전 확장팩의 주요 지역, 던전, 공격대 도감." />
+  <meta name="theme-color" content="#05030a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="아제로스 던전 도감 (Retail 전 확장팩) | WoW Chronicles" />
+  <meta property="og:description" content="오리지널부터 한밤까지 월드 오브 워크래프트 전 확장팩의 지역, 던전, 공격대 정보를 한눈에 탐색하세요." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/journal/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/journal/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23c084fc' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>던전 도감 · Retail 확장팩 연대기 | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/edition.css" />
+  <link rel="stylesheet" href="./journal.css" />
+</head>
+<body class="theme-retail">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../" class="edition-tab active">Retail ★</a>
+        <a href="../../forever/" class="edition-tab">Forever</a>
+        <a href="../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="edition-hero">
+      <p class="breadcrumb">
+        <a href="../../">아제로스 공략 서고</a> / <a href="../">Retail</a> / 던전 도감
+      </p>
+      <span class="edition-badge">ADVENTURE GUIDE · ALL EXPANSIONS</span>
+      <h1 class="edition-title">Retail 확장팩 · 던전 도감</h1>
+      <div class="divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond"></span>
+        <span class="divider-line"></span>
+      </div>
+      <p class="edition-desc">
+        오리지널부터 한밤(Midnight)까지 아제로스의 모든 확장팩별 <strong>주요 지역 · 던전 · 공격대</strong> 정보를
+        와우 인게임 던전 도감처럼 한눈에 찾아볼 수 있는 연대기 아카이브입니다.
+      </p>
+    </section>
+
+    <div class="journal-shell">
+      <aside class="journal-sidebar" aria-label="확장팩 목록">
+        <div class="sidebar-head">
+          <span class="sidebar-title">EXPANSIONS</span>
+          <button type="button" class="sort-btn" id="sortToggle">최신순 ↓</button>
+        </div>
+        <ul class="exp-list" id="expList"></ul>
+      </aside>
+
+      <section class="journal-main" aria-live="polite">
+        <div class="search-bar-wrap">
+          <input
+            type="search"
+            id="journalSearch"
+            class="journal-search"
+            placeholder="전 확장팩 지역, 던전, 공격대, 보스 이름 검색 (예: 울두아르, 카라잔, 아즈카헤트)..."
+            aria-label="던전 도감 전체 검색"
+          />
+          <button type="button" id="clearSearch" class="clear-search-btn" hidden>초기화</button>
+        </div>
+
+        <div id="journalContent"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Dungeon Journal.
+  </footer>
+
+  <script src="./data.js"></script>
+  <script>
+    const expListEl = document.getElementById('expList');
+    const contentEl = document.getElementById('journalContent');
+    const searchInput = document.getElementById('journalSearch');
+    const clearSearchBtn = document.getElementById('clearSearch');
+    const sortToggleBtn = document.getElementById('sortToggle');
+
+    let newestFirst = true;
+    let activeExpId = EXPANSIONS[0].id;
+    let activeTab = 'zones'; // 'zones' | 'dungeons' | 'raids'
+
+    // URL 해시로 특정 확장팩 직접 진입 지원 (예: #legion, #wotlk)
+    function initFromHash() {
+      const hash = window.location.hash.replace('#', '').trim();
+      if (hash && EXPANSIONS.some(e => e.id === hash)) {
+        activeExpId = hash;
+      }
+    }
+
+    function getSortedExpansions() {
+      return [...EXPANSIONS].sort((a, b) => newestFirst ? b.order - a.order : a.order - b.order);
+    }
+
+    function renderSidebar() {
+      const list = getSortedExpansions();
+      expListEl.innerHTML = list.map(exp => `
+        <li>
+          <button
+            type="button"
+            class="exp-btn ${exp.id === activeExpId && !searchInput.value.trim() ? 'active' : ''}"
+            style="--exp-accent: ${exp.accent};"
+            data-id="${exp.id}"
+          >
+            <span class="exp-btn-name">${exp.nameKo}</span>
+            <span class="exp-btn-year">${exp.year}</span>
+          </button>
+        </li>
+      `).join('');
+
+      expListEl.querySelectorAll('.exp-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeExpId = btn.dataset.id;
+          searchInput.value = '';
+          clearSearchBtn.hidden = true;
+          history.replaceState(null, '', '#' + activeExpId);
+          renderSidebar();
+          renderExpansion();
+        });
+      });
+    }
+
+    function renderExpansion() {
+      const exp = EXPANSIONS.find(e => e.id === activeExpId) || EXPANSIONS[0];
+      const statusBadge = exp.status === 'current'
+        ? '<span class="exp-pill current">CURRENT · 공략 진행 중</span>'
+        : `<span class="exp-pill">${exp.year}년 출시</span>`;
+
+      let cardsHtml = '';
+      if (activeTab === 'zones') {
+        cardsHtml = exp.zones.map(z => `
+          <article class="entry-card" style="--exp-accent: ${exp.accent};">
+            <div class="entry-head">
+              <h3 class="entry-name">${z.name}</h3>
+              <span class="entry-sub">ZONE</span>
+            </div>
+            <p class="entry-note">${z.note}</p>
+          </article>
+        `).join('');
+      } else if (activeTab === 'dungeons') {
+        cardsHtml = exp.dungeons.map(d => `
+          <article class="entry-card" style="--exp-accent: ${exp.accent};">
+            <div class="entry-head">
+              <h3 class="entry-name">${d.name}</h3>
+              <span class="entry-sub">${d.zone}</span>
+            </div>
+            <p class="entry-note">${d.note}</p>
+          </article>
+        `).join('');
+      } else {
+        cardsHtml = exp.raids.map(r => `
+          <article class="entry-card" style="--exp-accent: ${exp.accent};">
+            <div class="entry-head">
+              <h3 class="entry-name">${r.name}</h3>
+              <span class="entry-sub">${r.zone}</span>
+            </div>
+            <p class="entry-note">핵심 우두머리: <strong>${r.boss}</strong></p>
+          </article>
+        `).join('');
+      }
+
+      contentEl.innerHTML = `
+        <div class="exp-banner" style="--exp-accent: ${exp.accent};">
+          <div class="exp-banner-meta">
+            <span class="exp-en">${exp.nameEn}</span>
+            ${statusBadge}
+            <span class="exp-pill">무대: ${exp.continent}</span>
+          </div>
+          <h2 class="exp-banner-title">${exp.nameKo}</h2>
+          <p class="exp-banner-summary">${exp.summary}</p>
+        </div>
+
+        <div class="journal-tabs" role="tablist">
+          <button type="button" class="j-tab ${activeTab === 'zones' ? 'active' : ''}" data-tab="zones">
+            지역 <span class="j-tab-count">${exp.zones.length}</span>
+          </button>
+          <button type="button" class="j-tab ${activeTab === 'dungeons' ? 'active' : ''}" data-tab="dungeons">
+            던전 <span class="j-tab-count">${exp.dungeons.length}</span>
+          </button>
+          <button type="button" class="j-tab ${activeTab === 'raids' ? 'active' : ''}" data-tab="raids">
+            공격대 <span class="j-tab-count">${exp.raids.length}</span>
+          </button>
+        </div>
+
+        <div class="entry-grid">${cardsHtml}</div>
+      `;
+
+      contentEl.querySelectorAll('.j-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          activeTab = tab.dataset.tab;
+          renderExpansion();
+        });
+      });
+    }
+
+    function renderSearch(query) {
+      const q = query.trim().toLowerCase();
+      if (!q) {
+        clearSearchBtn.hidden = true;
+        renderSidebar();
+        renderExpansion();
+        return;
+      }
+
+      clearSearchBtn.hidden = false;
+      renderSidebar();
+
+      const results = [];
+      EXPANSIONS.forEach(exp => {
+        exp.zones.forEach(z => {
+          if (`${z.name} ${z.note} ${exp.nameKo} ${exp.continent}`.toLowerCase().includes(q)) {
+            results.push({ type: '지역', exp, name: z.name, sub: exp.nameKo, note: z.note });
+          }
+        });
+        exp.dungeons.forEach(d => {
+          if (`${d.name} ${d.zone} ${d.note} ${exp.nameKo}`.toLowerCase().includes(q)) {
+            results.push({ type: '던전', exp, name: d.name, sub: `${exp.nameKo} · ${d.zone}`, note: d.note });
+          }
+        });
+        exp.raids.forEach(r => {
+          if (`${r.name} ${r.zone} ${r.boss} ${exp.nameKo}`.toLowerCase().includes(q)) {
+            results.push({ type: '공격대', exp, name: r.name, sub: `${exp.nameKo} · ${r.zone}`, note: `핵심 우두머리: ${r.boss}` });
+          }
+        });
+      });
+
+      if (results.length === 0) {
+        contentEl.innerHTML = `<div class="empty-state">"${query}"에 해당하는 지역·던전·공격대가 없습니다.</div>`;
+        return;
+      }
+
+      contentEl.innerHTML = `
+        <p class="search-results-header">전체 확장팩 검색 결과: <strong>${results.length}건</strong></p>
+        <div class="entry-grid">
+          ${results.map(item => `
+            <article class="entry-card" style="--exp-accent: ${item.exp.accent};">
+              <div class="entry-head">
+                <h3 class="entry-name">[${item.type}] ${item.name}</h3>
+                <span class="entry-sub">${item.sub}</span>
+              </div>
+              <p class="entry-note">${item.note}</p>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    sortToggleBtn.addEventListener('click', () => {
+      newestFirst = !newestFirst;
+      sortToggleBtn.textContent = newestFirst ? '최신순 ↓' : '출시순 ↑';
+      renderSidebar();
+    });
+
+    searchInput.addEventListener('input', (e) => renderSearch(e.target.value));
+    clearSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      renderSearch('');
+    });
+
+    initFromHash();
+    renderSidebar();
+    renderExpansion();
+  </script>
+</body>
+</html>
