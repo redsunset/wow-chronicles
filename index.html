@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="월드 오브 워크래프트 직업별 공략, 레이드·쐐기(PvE) 컨텐츠 및 실전 팁 아카이브." />
+  <meta name="description" content="월드 오브 워크래프트 Retail, Classic, Forever 버전별 직업 공략, PvE 컨텐츠 및 실전 팁 아카이브." />
   <meta name="theme-color" content="#05030a" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="WoW Chronicles" />
   <meta property="og:locale" content="ko_KR" />
-  <meta property="og:title" content="한밤의 공략 서고 | WoW Chronicles" />
-  <meta property="og:description" content="월드 오브 워크래프트 직업별 공략, PvE 컨텐츠, 애드온 및 실전 팁 정리." />
+  <meta property="og:title" content="아제로스 공략 서고 | WoW Chronicles" />
+  <meta property="og:description" content="월드 오브 워크래프트 Retail · Classic · Forever 버전별 직업 공략, PvE 컨텐츠 및 실전 팁 정리." />
   <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/" />
   <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
   <meta property="og:image:width" content="1344" />
   <meta property="og:image:height" content="756" />
-  <meta property="og:image:alt" content="WoW Chronicles Midnight Archives" />
+  <meta property="og:image:alt" content="WoW Chronicles Azeroth Archives" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="한밤의 공략 서고 | WoW Chronicles" />
-  <meta name="twitter:description" content="월드 오브 워크래프트 직업별 공략, PvE 컨텐츠, 애드온 및 실전 팁 정리." />
+  <meta name="twitter:title" content="아제로스 공략 서고 | WoW Chronicles" />
+  <meta name="twitter:description" content="월드 오브 워크래프트 Retail · Classic · Forever 버전별 직업 공략, PvE 컨텐츠 및 실전 팁 정리." />
   <meta name="twitter:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
   <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23c084fc' stroke-width='2'/%3E%3C/svg%3E" />
-  <title>한밤의 공략 서고 | WoW Chronicles</title>
+  <title>아제로스 공략 서고 | WoW Chronicles</title>
   <!-- 판타지 감성 웹폰트 로드 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -298,12 +298,45 @@
       box-shadow: 0 0 24px rgba(168, 85, 247, 0.6);
     }
 
-    /* 3단 포털 카드 (쿠엘탈라스 금장 프레임) */
+    /* 포털 그리드 (메인 1 + 서브 2 계층 구조) */
     .portal-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 22px;
       width: 100%;
+    }
+
+    .portal-card.edition-main {
+      grid-column: 1 / -1;
+      padding: 34px 30px;
+      border-color: rgba(245, 158, 11, 0.72);
+      background: linear-gradient(135deg, rgba(46, 16, 101, 0.82) 0%, rgba(18, 7, 38, 0.92) 60%, rgba(10, 4, 20, 0.94) 100%);
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.7), 0 0 24px rgba(147, 51, 234, 0.32);
+    }
+
+    .portal-card.edition-main .card-title {
+      font-size: 1.5rem;
+    }
+
+    .portal-card.edition-main .card-desc {
+      max-width: 680px;
+    }
+
+    .role-badge {
+      display: inline-block;
+      font-family: 'Cinzel', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      padding: 3px 10px;
+      margin-bottom: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--text-muted);
+    }
+
+    .portal-card.edition-main .role-badge {
+      border-color: var(--gold-main);
+      color: var(--gold-light);
+      background: rgba(245, 158, 11, 0.14);
     }
 
     .portal-card {
@@ -364,6 +397,44 @@
       line-height: 1.6;
       color: var(--text-muted);
       word-break: keep-all;
+      margin-bottom: 16px;
+    }
+
+    .card-cta {
+      margin-top: auto;
+      font-family: 'Cinzel', serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      color: var(--gold-main);
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .portal-card:hover .card-cta {
+      color: var(--gold-light);
+      transform: translateX(3px);
+    }
+
+    /* 버전별 카드 미세 포인트 컬러 */
+    .portal-card.edition-classic {
+      border-color: rgba(234, 88, 12, 0.45);
+    }
+    .portal-card.edition-classic .card-tag {
+      color: #fdba74;
+    }
+    .portal-card.edition-classic:hover {
+      border-color: #fb923c;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8), 0 0 22px rgba(234, 88, 12, 0.4);
+    }
+
+    .portal-card.edition-forever {
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .portal-card.edition-forever .card-tag {
+      color: #7dd3fc;
+    }
+    .portal-card.edition-forever:hover {
+      border-color: #38bdf8;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8), 0 0 22px rgba(56, 189, 248, 0.4);
     }
 
     footer {
@@ -469,8 +540,8 @@
       </svg>
     </div>
 
-    <p class="subtitle-en">WORLD OF WARCRAFT · MIDNIGHT ARCHIVES</p>
-    <h1 class="main-title">한밤의 공략 서고</h1>
+    <p class="subtitle-en">WORLD OF WARCRAFT · CHRONICLES</p>
+    <h1 class="main-title">아제로스 공략 서고</h1>
 
     <div class="divider">
       <span class="divider-line"></span>
@@ -479,32 +550,38 @@
     </div>
 
     <p class="description">
-      월드 오브 워크래프트의 <strong>직업별 공략, 레이드·쐐기(PvE) 컨텐츠</strong>, 그리고 실전 팁을 정리하는 공간입니다.<br />
-      아제로스의 전장에서 검증된 세팅과 공략 노트를 차곡차곡 기록합니다.
+      <strong>Retail(본섭)</strong>을 중심으로 <strong>Forever · Classic</strong> 서브 아카이브까지 아우르는 월드 오브 워크래프트 공략 공간입니다.<br />
+      플레이하는 버전을 선택해 검증된 세팅과 공략 노트를 확인하세요.
     </p>
 
     <div class="cta-group">
-      <a href="#guides" class="wow-btn">공략 서고 둘러보기</a>
+      <a href="./retail/" class="wow-btn">Retail 공략 서고 입장</a>
       <a href="https://redsunset.github.io" class="wow-btn secondary">메인 허브로 돌아가기</a>
     </div>
 
-    <section class="portal-grid" id="guides">
-      <a href="#" class="portal-card">
-        <span class="card-tag">CLASS GUIDES</span>
-        <h2 class="card-title">직업별 공략</h2>
-        <p class="card-desc">전문화별 특성 트리, 딜사이클(로테이션), 스탯 우선순위와 장신구 세팅을 정리합니다.</p>
+    <section class="portal-grid" id="editions" aria-label="월드 오브 워크래프트 버전별 공략 서고">
+      <a href="./retail/" class="portal-card edition-retail edition-main">
+        <span class="role-badge">MAIN ARCHIVE</span>
+        <span class="card-tag">RETAIL · MIDNIGHT</span>
+        <h2 class="card-title">Retail (본섭)</h2>
+        <p class="card-desc">한밤(Midnight) 본섭 기준 직업별 특성·딜사이클, 레이드 및 신화+ 쐐기돌(PvE), 애드온 세팅을 정리하는 메인 공략 서고입니다. 지난 확장팩 공략도 하부 아카이브에 보관됩니다.</p>
+        <span class="card-cta">ENTER RETAIL →</span>
       </a>
 
-      <a href="#" class="portal-card">
-        <span class="card-tag">PVE CONTENT</span>
-        <h2 class="card-title">PvE 컨텐츠</h2>
-        <p class="card-desc">레이드 네임드 공략, 신화+ 쐐기돌 던전 루트와 핵심 패턴 대응법을 기록합니다.</p>
+      <a href="./forever/" class="portal-card edition-forever">
+        <span class="role-badge">SUB ARCHIVE</span>
+        <span class="card-tag">FOREVER · 2026.11</span>
+        <h2 class="card-title">Forever (포에버)</h2>
+        <p class="card-desc">2026년 11월 오픈한 월드 오브 워크래프트 포에버 전용 직업 공략, 컨텐츠 가이드와 실전 팁을 모아둡니다.</p>
+        <span class="card-cta">ENTER FOREVER →</span>
       </a>
 
-      <a href="#" class="portal-card">
-        <span class="card-tag">ADDONS &amp; TIPS</span>
-        <h2 class="card-title">애드온 · 실전 팁</h2>
-        <p class="card-desc">위크오라, 매크로, UI 설정 및 시즌별 파밍 체크리스트를 한곳에 모아둡니다.</p>
+      <a href="./classic/" class="portal-card edition-classic">
+        <span class="role-badge">SUB ARCHIVE</span>
+        <span class="card-tag">CLASSIC</span>
+        <h2 class="card-title">Classic (클래식)</h2>
+        <p class="card-desc">클래식 서버 직업별 빌드와 로테이션, 공격대 네임드 공략, 파밍 루트 및 필수 애드온을 기록합니다.</p>
+        <span class="card-cta">ENTER CLASSIC →</span>
       </a>
     </section>
   </main>
