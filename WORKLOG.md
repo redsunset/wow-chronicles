@@ -12,7 +12,7 @@
 - **주요 파일**:
   - `index.html`: **아제로스 공략 서고** 메인 페이지 (Retail 메인 + Forever·Classic 서브 3단 진입 허브)
   - `retail/index.html`: **Retail (메인)** 공략 서고, 확장팩 아카이브 진입점 및 와우 핵심 참고 사이트(`Essential Resources`)
-  - `retail/classes/`: **Retail 13개 직업 · 39개 전문화 공략 허브** (`index.html`, `classes.css`, `data.js` — 역할군 필터 및 공략 현황)
+  - `retail/classes/`: **Retail 13개 직업 · 39개 전문화 공략 허브** (`index.html`, `classes.css`, `guide.css`, `data.js`, `mage/index.html`)
   - `retail/journal/`: **Retail 전 확장팩 던전 도감** (`index.html`, `journal.css`, `data/era1~era4*.js` — 오리지널 ~ 한밤 12개 확장팩 전체 지역·던전 및 60개 공격대·429명 보스 로스터 통합 검색)
   - `forever/index.html`: **Forever (2026.11 오픈 · 서브)** 공략 서고
   - `classic/index.html`: **Classic (서브)** 공략 서고
@@ -41,9 +41,13 @@
 - **던전 도감 전체 데이터 확장 (축소 제거)** (`533c55b`, `aab1d7f`):
   - 데이터를 4개 시대별 모듈(`retail/journal/data/era1~era4*.js`)로 분리하고, 전 확장팩의 모든 지역·던전을 개별 항목으로 확장.
   - 총 **60개 공격대 · 429명 전체 네임드 보스 로스터** 표시, 보스명 기준 전 확장팩 통합 검색 지원 및 공격대 그리드·캐시 버스팅 안정화.
-- **Retail 13개 직업 허브 및 와우 핵심 참고 사이트 추가**:
+- **Retail 13개 직업 허브 및 와우 핵심 참고 사이트 추가** (`ac341d9`):
   - `retail/classes/`에 13개 직업 · 39개 전문화 공략 허브(역할군 필터 + WCAG AA/AAA 직업 컬러 + 추후 공략 URL 추가 시 자동 활성화 구조) 구축.
-  - `retail/index.html`에 와우 플레이·공략 작성 시 필수 참고 사이트(Wowhead, Icy Veins, Archon, Murlok.io, Warcraft Logs, Raidbots, Harldan, 인벤, 직업 전문 사이트) 섹션 추가.
+  - `retail/index.html`에 와우 핵심 참고 사이트 섹션 추가.
+- **첫 주력 직업(마법사) 표준 공략 및 전체 사이트 접기/펼치기 UX 적용**:
+  - 전 직업 재사용 표준 스타일(`retail/classes/guide.css`) 및 **마법사 (`retail/classes/mage/`)** 비전·화염·냉기·레벨링/원클릭 복사 매크로 공략 작성, 13개 직업 허브에 링크 연결.
+  - 페이지 성격에 맞춘 접기/펼치기 UX 통일: 직업 공략 섹션(기본 펼침 + 모두 접기/펼치기), 던전 도감 공격대 로스터(기본 접힘 + 모두 펼치기), 참고 사이트(기본 접힘).
+  - 참고 사이트 27개 전수 리다이렉트·접속 검증 실시 — 외부 도박 스팸으로 리다이렉트된 `warcraftpriests.com` 제거 및 Method, Warcraft Wiki, Raider.IO, Bloodmallet, QE Live, Lorrgs, Keystone.guru, CurseForge, Wago.io, Simple Armory, DataForAzeroth, Storm Earth and Lava, WingsIsUp, Kalamazi, Ravenholdt 등 안전 검증 완료 사이트 확장.
 
 ---
 
@@ -52,4 +56,5 @@
 - [x] 버전별 하위 공략 페이지 구조 설계 (`Retail` 메인 / `Forever` · `Classic` 서브 + 확장팩 아카이브)
 - [x] Retail 전 확장팩 던전 도감(`/retail/journal/`) 구축 및 가독성 개선
 - [x] Retail 13개 직업 허브(`/retail/classes/`) 및 핵심 참고 사이트 섹션 구축
-- [ ] 첫 주력 직업 공략 문서 표준 템플릿 생성 및 작성 시작
+- [x] 첫 주력 직업(마법사) 공략 표준 템플릿 작성 및 사이트 전반 접기/펼치기 UX 적용
+- [ ] 다음 직업 공략 순차 확장 및 Retail(한밤) / Forever 첫 실전 공략 추가

@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/edition.css?v=20261210" />
-  <link rel="stylesheet" href="./journal.css?v=20261210" />
+  <link rel="stylesheet" href="../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="./journal.css?v=20261210d" />
 </head>
 <body class="theme-retail">
   <header class="top-nav">
@@ -169,29 +169,37 @@
           </article>
         `).join('')}</div>`;
       } else {
-        bodyHtml = `<div class="raid-list">${exp.raids.map(r => {
-          const isPending = !r.bosses || r.bosses.length === 0;
-          const metaText = isPending ? `${r.zone} · 업데이트 예정` : `${r.zone} · 우두머리 ${r.bosses.length}명`;
-          const rosterHtml = isPending
-            ? `<p class="raid-pending">${r.note || '상세 네임드 공략 및 보스 로스터 업데이트 예정입니다.'}</p>`
-            : `<ol class="boss-list ${r.bosses.length === 1 ? 'single' : ''}">
-                ${r.bosses.map((b, idx) => `
-                  <li class="boss-chip">
-                    <span class="boss-num">${String(idx + 1).padStart(2, '0')}</span>
-                    <span>${b}</span>
-                  </li>
-                `).join('')}
-              </ol>`;
-          return `
-            <article class="raid-card" style="--exp-accent: ${exp.accent};">
-              <div class="raid-head">
-                <h3 class="raid-title">${r.name}</h3>
-                <span class="raid-meta">${metaText}</span>
-              </div>
-              ${rosterHtml}
-            </article>
-          `;
-        }).join('')}</div>`;
+        bodyHtml = `
+          <div class="raid-toolbar">
+            <span class="raid-toolbar-hint">공격대를 클릭해 전체 우두머리 로스터를 펼치세요.</span>
+            <button type="button" class="raid-toggle-all" id="raidToggleAll">모두 펼치기</button>
+          </div>
+          <div class="raid-list">${exp.raids.map(r => {
+            const isPending = !r.bosses || r.bosses.length === 0;
+            const metaText = isPending ? `${r.zone} · 업데이트 예정` : `${r.zone} · 우두머리 ${r.bosses.length}명`;
+            const rosterHtml = isPending
+              ? `<p class="raid-pending">${r.note || '상세 네임드 공략 및 보스 로스터 업데이트 예정입니다.'}</p>`
+              : `<ol class="boss-list ${r.bosses.length === 1 ? 'single' : ''}">
+                  ${r.bosses.map((b, idx) => `
+                    <li class="boss-chip">
+                      <span class="boss-num">${String(idx + 1).padStart(2, '0')}</span>
+                      <span>${b}</span>
+                    </li>
+                  `).join('')}
+                </ol>`;
+            return `
+              <details class="raid-card" style="--exp-accent: ${exp.accent};">
+                <summary class="raid-head">
+                  <span class="raid-title">${r.name}</span>
+                  <span class="raid-head-right">
+                    <span class="raid-meta">${metaText}</span>
+                    <span class="raid-caret" aria-hidden="true">▾</span>
+                  </span>
+                </summary>
+                <div class="raid-body">${rosterHtml}</div>
+              </details>
+            `;
+          }).join('')}</div>`;
       }
 
       contentEl.innerHTML = `
@@ -226,6 +234,16 @@
           renderExpansion();
         });
       });
+
+      const raidToggleAllBtn = document.getElementById('raidToggleAll');
+      if (raidToggleAllBtn) {
+        raidToggleAllBtn.addEventListener('click', () => {
+          const cards = contentEl.querySelectorAll('details.raid-card');
+          const allOpen = Array.from(cards).every(c => c.open);
+          cards.forEach(c => { c.open = !allOpen; });
+          raidToggleAllBtn.textContent = allOpen ? '모두 펼치기' : '모두 접기';
+        });
+      }
     }
 
     function renderSearch(query) {

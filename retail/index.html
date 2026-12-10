@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/edition.css?v=20261210b" />
+  <link rel="stylesheet" href="../assets/edition.css?v=20261210d" />
 </head>
 <body class="theme-retail">
   <header class="top-nav">
@@ -122,115 +122,204 @@
       </div>
     </section>
 
-    <section class="resources-section" id="resources" aria-label="와우 핵심 참고 사이트">
-      <div class="notes-header">
-        <h2 class="notes-title">와우 핵심 참고 사이트 (Essential Resources)</h2>
-        <span class="notes-meta">공략 · 로그 · 심크 · DB 필수 링크 모음</span>
+    <details class="resources-section" id="resources">
+      <summary class="resources-summary">
+        <span class="notes-title">와우 핵심 참고 사이트 (Essential Resources)</span>
+        <span class="resources-summary-right">
+          <span class="notes-meta">검증된 27개 필수 사이트 · 클릭하여 펼치기</span>
+          <span class="resources-caret" aria-hidden="true">▾</span>
+        </span>
+      </summary>
+      <div class="resources-body">
+        <div class="resource-groups">
+          <div class="resource-group">
+            <h3 class="resource-group-title">가이드 · 데이터베이스</h3>
+            <ul class="resource-list">
+              <li>
+                <a href="https://www.wowhead.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Wowhead <span>wowhead.com ↗</span></span>
+                  <span class="resource-desc">전 직업·전문화 공략, 패치노트, 퀘스트·아이템 종합 DB</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.wowhead.com/ko" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Wowhead 한국어 <span>wowhead.com/ko ↗</span></span>
+                  <span class="resource-desc">공식 한국어 스킬명·특성명·장신구 명칭 확인용</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.icy-veins.com/wow/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Icy Veins <span>icy-veins.com ↗</span></span>
+                  <span class="resource-desc">입문용(Easy Mode) 및 심화 딜사이클·레벨링 가이드</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.method.gg/guides" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Method Guides <span>method.gg ↗</span></span>
+                  <span class="resource-desc">월드 퍼스트 길드 Method의 직업·레이드 공략</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://warcraft.wiki.gg/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Warcraft Wiki <span>warcraft.wiki.gg ↗</span></span>
+                  <span class="resource-desc">워크래프트 세계관·스토리·게임 시스템 공식 커뮤니티 위키</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resource-group">
+            <h3 class="resource-group-title">메타 통계 · 로그 · 심크 · 쐐기</h3>
+            <ul class="resource-list">
+              <li>
+                <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Archon <span>archon.gg ↗</span></span>
+                  <span class="resource-desc">상위 레이드·쐐기 유저의 특성·장신구·스탯 실시간 통계</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://murlok.io/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Murlok.io <span>murlok.io ↗</span></span>
+                  <span class="resource-desc">상위 50인 기준 쐐기·PvP 세팅 및 마법부여 트렌드</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.warcraftlogs.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Warcraft Logs <span>warcraftlogs.com ↗</span></span>
+                  <span class="resource-desc">공격대·신화+ 전투 로그 분석 및 오프닝 시퀀스 확인</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://raider.io/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Raider.IO <span>raider.io ↗</span></span>
+                  <span class="resource-desc">신화+ 쐐기돌 점수, 레이드 진행도 및 글로벌 랭킹</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.raidbots.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Raidbots <span>raidbots.com ↗</span></span>
+                  <span class="resource-desc">내 캐릭터 장비·장신구·특성 SimC 시뮬레이션(Top Gear)</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://bloodmallet.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Bloodmallet <span>bloodmallet.com ↗</span></span>
+                  <span class="resource-desc">전문화별 장신구·종족·보조 스탯 비교 차트</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.questionablyepic.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Questionably Epic (QE Live) <span>questionablyepic.com ↗</span></span>
+                  <span class="resource-desc">힐러 전용 장비·장신구 최적화 시뮬레이터</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://lorrgs.io/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Lorrgs <span>lorrgs.io ↗</span></span>
+                  <span class="resource-desc">상위 레이드 네임드별 쿨기 사용 타이밍 타임라인 분석</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://keystone.guru/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Keystone.guru <span>keystone.guru ↗</span></span>
+                  <span class="resource-desc">신화+ 쐐기돌 던전 MDT 루트 공유 및 설계</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resource-group">
+            <h3 class="resource-group-title">애드온 · UI · 수집 · 커뮤니티</h3>
+            <ul class="resource-list">
+              <li>
+                <a href="https://www.curseforge.com/wow" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">CurseForge <span>curseforge.com ↗</span></span>
+                  <span class="resource-desc">와우 애드온 다운로드 및 자동 업데이트 표준 플랫폼</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://wago.io/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Wago.io <span>wago.io ↗</span></span>
+                  <span class="resource-desc">위크오라(WeakAuras), Plater, ElvUI, MDT 프로필 공유</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.harldan.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Harldan's Leveling Guide <span>harldan.com ↗</span></span>
+                  <span class="resource-desc">빠른 만렙 육성 동선 및 크로미의 시간 추천 루트</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://simplearmory.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Simple Armory <span>simplearmory.com ↗</span></span>
+                  <span class="resource-desc">탈것·애완동물·업적 수집 현황 및 탈것 파밍 플래너</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.dataforazeroth.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">DataForAzeroth <span>dataforazeroth.com ↗</span></span>
+                  <span class="resource-desc">계정 전체 수집률, 희귀 아이템 획득 비율 및 랭킹</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://wow.inven.co.kr/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">와우 인벤 <span>wow.inven.co.kr ↗</span></span>
+                  <span class="resource-desc">국내 유저 실전 팁, 위크오라 공유 및 직업 게시판</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resource-group">
+            <h3 class="resource-group-title">직업별 전문 사이트 (안전 검증 완료)</h3>
+            <ul class="resource-list">
+              <li>
+                <a href="https://www.mage-hub.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Mage-Hub <span>마법사 ↗</span></span>
+                  <span class="resource-desc">비전·화염·냉기 마법사 로테이션 및 심화 팁</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.peakofserenity.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Peak of Serenity <span>수도사 ↗</span></span>
+                  <span class="resource-desc">양조·운무·풍운 수도사 전문 공략</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.dreamgrove.gg/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Dreamgrove <span>드루이드 ↗</span></span>
+                  <span class="resource-desc">조화·야성·수호·회복 드루이드 전문 아카이브</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://stormearthandlava.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Storm, Earth, and Lava <span>주술사 ↗</span></span>
+                  <span class="resource-desc">정기 주술사 심화 이론 및 패치 분석</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://wingsisup.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">WingsIsUp <span>성기사 ↗</span></span>
+                  <span class="resource-desc">신성 성기사 레이드·쐐기 전문 공략</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.kalamazi.gg/" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Kalamazi <span>흑마법사 ↗</span></span>
+                  <span class="resource-desc">고통·악마·파괴 흑마법사 가이드 및 심크 리소스</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://discord.com/invite/ravenholdt" target="_blank" rel="noopener noreferrer" class="resource-link">
+                  <span class="resource-name">Ravenholdt <span>도적 Discord ↗</span></span>
+                  <span class="resource-desc">암살·무법·잠행 도적 공식 커뮤니티 디스코드</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="resource-groups">
-        <div class="resource-group">
-          <h3 class="resource-group-title">가이드 · 데이터베이스</h3>
-          <ul class="resource-list">
-            <li>
-              <a href="https://www.wowhead.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Wowhead <span>wowhead.com ↗</span></span>
-                <span class="resource-desc">전 직업·전문화 공략, 패치노트, 퀘스트·아이템 종합 DB</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.wowhead.com/ko" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Wowhead 한국어 <span>wowhead.com/ko ↗</span></span>
-                <span class="resource-desc">공식 한국어 스킬명·특성명·장신구 명칭 확인용</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.icy-veins.com/wow/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Icy Veins <span>icy-veins.com ↗</span></span>
-                <span class="resource-desc">입문용(Easy Mode) 및 심화 딜사이클·레벨링 가이드</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="resource-group">
-          <h3 class="resource-group-title">메타 통계 · 로그 · 심크</h3>
-          <ul class="resource-list">
-            <li>
-              <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Archon <span>archon.gg ↗</span></span>
-                <span class="resource-desc">상위 레이드·쐐기 유저의 특성·장신구·스탯 실시간 통계</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://murlok.io/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Murlok.io <span>murlok.io ↗</span></span>
-                <span class="resource-desc">상위 50인 기준 쐐기·PvP 세팅 및 마법부여 트렌드</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.warcraftlogs.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Warcraft Logs <span>warcraftlogs.com ↗</span></span>
-                <span class="resource-desc">공격대·신화+ 전투 로그 분석 및 오프닝 시퀀스 확인</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.raidbots.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Raidbots / Bloodmallet <span>raidbots.com ↗</span></span>
-                <span class="resource-desc">내 캐릭터 장비·장신구·특성 SimC 시뮬레이션 검증</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="resource-group">
-          <h3 class="resource-group-title">레벨링 · 국내 커뮤니티</h3>
-          <ul class="resource-list">
-            <li>
-              <a href="https://www.harldan.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Harldan's Leveling Guide <span>harldan.com ↗</span></span>
-                <span class="resource-desc">빠른 만렙 육성 동선 및 크로미의 시간 추천 루트</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://wow.inven.co.kr/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">와우 인벤 <span>wow.inven.co.kr ↗</span></span>
-                <span class="resource-desc">국내 유저 실전 팁, 위크오라 공유 및 직업 게시판</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="resource-group">
-          <h3 class="resource-group-title">대표 직업 전문 사이트</h3>
-          <ul class="resource-list">
-            <li>
-              <a href="https://warcraftpriests.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">WarcraftPriests <span>사제 ↗</span></span>
-                <span class="resource-desc">수양·신성·암흑 사제 심화 이론 및 매크로</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.peakofserenity.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Peak of Serenity <span>수도사 ↗</span></span>
-                <span class="resource-desc">양조·운무·풍운 수도사 전문 공략</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.dreamgrove.gg/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Dreamgrove <span>드루이드 ↗</span></span>
-                <span class="resource-desc">조화·야성·수호·회복 드루이드 전문 아카이브</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.mage-hub.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
-                <span class="resource-name">Mage-Hub <span>마법사 ↗</span></span>
-                <span class="resource-desc">비전·화염·냉기 마법사 로테이션 및 심화 팁</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    </details>
   </main>
 
   <footer>

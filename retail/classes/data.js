@@ -92,9 +92,9 @@ window.WOW_CLASSES = [
     armor: '천',
     color: '#69ccf0',
     specs: [
-      { name: '비전', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '화염', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '냉기', role: 'ranged', roleLabel: '원거리 딜러' }
+      { name: '비전', role: 'ranged', roleLabel: '원거리 딜러', url: './mage/#arcane' },
+      { name: '화염', role: 'ranged', roleLabel: '원거리 딜러', url: './mage/#fire' },
+      { name: '냉기', role: 'ranged', roleLabel: '원거리 딜러', url: './mage/#frost' }
     ]
   },
   {

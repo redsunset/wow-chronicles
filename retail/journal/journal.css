@@ -293,11 +293,40 @@
   word-break: keep-all;
 }
 
-/* 공격대 전체 네임드 로스터 카드 */
+/* 공격대 전체 네임드 로스터 카드 (기본 접힘 + 펼치기) */
+.raid-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.raid-toolbar-hint {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.raid-toggle-all {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--text-main);
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.raid-toggle-all:hover {
+  border-color: var(--gold-main);
+  color: var(--gold-light);
+}
+
 .raid-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
   min-width: 0;
 }
 
@@ -306,18 +335,44 @@
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid rgba(255, 255, 255, 0.11);
   border-left: 3px solid var(--exp-accent, #f59e0b);
-  padding: 18px 20px;
+  padding: 16px 20px;
 }
 
 .raid-head {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 14px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.raid-head::-webkit-details-marker {
+  display: none;
+}
+
+.raid-head-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.raid-caret {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+
+details.raid-card[open] > .raid-head .raid-caret {
+  transform: rotate(180deg);
+}
+
+.raid-body {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .raid-title {

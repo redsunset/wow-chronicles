@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 마법사(비전 · 화염 · 냉기) 딜사이클, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="마법사 (비전 · 화염 · 냉기) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 마법사 전 전문화 영웅 특성, 오프닝, 단일/광역 딜사이클, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/mage/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/mage/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2369ccf0' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>마법사 (Mage) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210d" />
+</head>
+<body class="theme-retail" style="--class-color: #69ccf0;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 마법사
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">MAGE · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">원거리 딜러</span>
+          <span class="meta-pill">방어구: 천</span>
+          <span class="meta-pill">공대 시너지: 신비한 지능 · 시간 왜곡</span>
+        </div>
+      </div>
+      <h1 class="class-page-title">마법사 (Mage)</h1>
+      <p class="class-page-desc">
+        비전·화염·냉기 세 가지 순수 원거리 딜러 전문화를 보유한 아제로스의 대표 캐스터입니다.
+        탁월한 기동성(일렁임·시간 돌리기), 강력한 개인 생존기(얼음 방패·상급 투명화), 그리고 공대 필수 버프인
+        <strong>신비한 지능</strong>과 블러드(<strong>시간 왜곡</strong>)를 제공합니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="마법사 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="arcane" role="tab">비전 (Arcane)</button>
+        <button type="button" class="spec-tab" data-spec="fire" role="tab">화염 (Fire)</button>
+        <button type="button" class="spec-tab" data-spec="frost" role="tab">냉기 (Frost)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab">레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 비전 마법사 -->
+    <section class="spec-panel active" id="panel-arcane">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">성난태양 vs 주문술사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <div class="hero-talent-grid">
+          <div class="ht-card recommended">
+            <div class="ht-head">
+              <span class="ht-name">성난태양 (Sunfury)</span>
+              <span class="ht-badge">폭딜 · 레이드 추천</span>
+            </div>
+            <p class="ht-desc">
+              비전 불사조 소환과 주문불꽃 구체 중첩을 통해 <strong>비전의 쇄도</strong> 구간에 폭발적인 순간 화력을 몰아넣는 빌드입니다.
+              단일 네임드 및 우선 대상 점사에 매우 강력합니다.
+            </p>
+          </div>
+          <div class="ht-card">
+            <div class="ht-head">
+              <span class="ht-name">주문술사 (Spellslinger)</span>
+              <span class="ht-badge">지속딜 · 쐐기 추천</span>
+            </div>
+            <p class="ht-desc">
+              비전 파편을 축적해 다수의 대상에게 꾸준히 피해를 입히는 빌드입니다.
+              이동이 잦거나 몹 무리가 지속적으로 이어지는 신화+ 쐐기돌에서 안정적인 딜 그래프를 보입니다.
+            </p>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+        <div class="stat-flow">
+          <span class="stat-chip primary">지능</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">특화</span>
+          <span class="stat-arrow">≈</span>
+          <span class="stat-chip">가속</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">치명타</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">유연성</span>
+        </div>
+        <p class="stat-note">
+          비전은 <strong>특화</strong>(비전 충전물 피해 및 마나 재생)와 <strong>가속</strong>의 효율이 높습니다.
+          정확한 2차 스탯 비중은 현재 장비 세팅에 따라 달라지므로 Raidbots 심크(Top Gear)로 확인하는 것을 권장합니다.
+        </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">비전의 쇄도 · 마법학자의 손길 정렬</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <ol class="step-list">
+          <li><span class="step-num">01</span><span>전투 시작 직전 <span class="skill">환기</span>를 미리 시전해 착취 버프(지능 증가)를 확보합니다.</span></li>
+          <li><span class="step-num">02</span><span>비전 충전물 4중첩을 빠르게 채운 뒤 <span class="skill">비전의 쇄도</span> + 장신구/물약을 동시에 활성화합니다.</span></li>
+          <li><span class="step-num">03</span><span><span class="skill">비전 탄막</span> 시전 직후(투사체가 닿기 전) <span class="skill">마법학자의 손길</span>을 넣어 4충전물을 즉시 복구하며 누적 딜 구간을 시작합니다.</span></li>
+          <li><span class="step-num">04</span><span>손길 지속 시간 동안 <span class="skill">번뜩임(신비한 화살)</span>과 강화된 <span class="skill">비전 작렬</span>을 최우선으로 쏟아붓습니다.</span></li>
+        </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+        <div class="rotation-grid">
+          <div class="rotation-col">
+            <h4>단일 대상 (Single Target)</h4>
+            <ol class="step-list">
+              <li><span class="step-num">01</span><span><span class="skill">환기</span> → <span class="skill">비전의 쇄도</span> → <span class="skill">마법학자의 손길</span> 쿨기를 90초/45초 주기에 맞춰 정렬합니다.</span></li>
+              <li><span class="step-num">02</span><span><span class="skill">번뜩임</span> 발동 시 <span class="skill">신비한 화살</span>을 시전해 황천의 정밀함 중첩을 확보합니다.</span></li>
+              <li><span class="step-num">03</span><span>황천의 정밀함 버프가 있을 때 <span class="skill">비전 작렬</span>로 높은 피해를 입힙니다.</span></li>
+              <li><span class="step-num">04</span><span>특성 조건(마나·중첩 조건)이 충족될 때만 <span class="skill">비전 탄막</span>으로 충전물을 소모하고, 즉시 <span class="skill">비전 보주</span>로 복구합니다.</span></li>
+            </ol>
+          </div>
+          <div class="rotation-col">
+            <h4>광역 (AoE · 3타겟 이상)</h4>
+            <ol class="step-list">
+              <li><span class="step-num">01</span><span><span class="skill">비전 보주</span>로 4충전물을 빠르게 수급합니다.</span></li>
+              <li><span class="step-num">02</span><span><span class="skill">마법학자의 손길</span>을 가장 체력이 높은 핵심 몹에 걸고 광역 딜을 집중합니다.</span></li>
+              <li><span class="step-num">03</span><span><span class="skill">신비한 폭발</span>과 <span class="skill">비전 보주</span>로 충전물을 채운 뒤, 4충전물 <span class="skill">비전 탄막</span>으로 광역 피해를 터뜨립니다.</span></li>
+              <li><span class="step-num">04</span><span><span class="skill">번뜩임</span> 발동 시 <span class="skill">신비한 화살</span>을 활용해 광역 버프 및 파편을 유지합니다.</span></li>
+            </ol>
+          </div>
+        </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 화염 마법사 -->
+    <section class="spec-panel" id="panel-fire">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">성난태양 주력 메타</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <div class="hero-talent-grid">
+          <div class="ht-card recommended">
+            <div class="ht-head">
+              <span class="ht-name">성난태양 (Sunfury)</span>
+              <span class="ht-badge">레이드 · 쐐기 주력</span>
+            </div>
+            <p class="ht-desc">
+              <strong>발화</strong> 구간과 점화(Ignite) 시너지가 압도적인 주력 빌드입니다.
+              주문불꽃 구체와 비전 불사조가 발화 타이밍의 폭발력을 극대화합니다.
+            </p>
+          </div>
+          <div class="ht-card">
+            <div class="ht-head">
+              <span class="ht-name">서리불꽃 (Frostfire)</span>
+              <span class="ht-badge">대안 · 안정성</span>
+            </div>
+            <p class="ht-desc">
+              서리불꽃 화살과 과열/서리 중첩으로 부드러운 딜 흐름과 추가 생존 유틸리티를 제공합니다.
+              성난태양보다 세팅 난도가 낮아 입문용으로도 좋습니다.
+            </p>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+        <div class="stat-flow">
+          <span class="stat-chip primary">지능</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">가속</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">특화</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">유연성</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">치명타</span>
+        </div>
+        <p class="stat-note">
+          <strong>발화</strong> 중에는 치명타가 100% 확정되므로, 발화 안에 더 많은 스킬을 우겨 넣는 <strong>가속</strong>과
+          점화(Ignite) 도트·전이를 키우는 <strong>특화</strong>가 최우선입니다.
+        </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">발화(Combustion) 진입 전 화염 작렬 충전 확보 필수</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <ol class="step-list">
+          <li><span class="step-num">01</span><span>발화 진입 전 <span class="skill">화염 작렬</span> 충전이 충분히 남아 있는지 확인합니다.</span></li>
+          <li><span class="step-num">02</span><span><span class="skill">화염구</span>(또는 불덩이 작렬) 시전이 끝나기 직전, 캐스팅 도중 <span class="skill">발화</span>를 누릅니다.</span></li>
+          <li><span class="step-num">03</span><span>발화 중에는 <span class="skill">몰아치는 열기</span>(즉시 <span class="skill">불덩이 작렬</span>) → <span class="skill">화염 작렬</span>로 <span class="skill">열기</span>를 즉시 승급시키는 연쇄 콤보를 쉼 없이 이어갑니다.</span></li>
+          <li><span class="step-num">04</span><span>화염 작렬이 비는 타이밍에는 <span class="skill">불사조의 불길</span> 또는 <span class="skill">불태우기</span>로 즉시 열기를 보충합니다.</span></li>
+        </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+        <div class="rotation-grid">
+          <div class="rotation-col">
+            <h4>단일 대상 (Single Target)</h4>
+            <ol class="step-list">
+              <li><span class="step-num">01</span><span><span class="skill">몰아치는 열기</span>가 뜨면 즉시 <span class="skill">불덩이 작렬</span>을 소모합니다.</span></li>
+              <li><span class="step-num">02</span><span><span class="skill">열기</span>(1단계 치명타) 상태에서 <span class="skill">화염 작렬</span>을 캐스팅 도중 눌러 몰아치는 열기로 전환합니다.</span></li>
+              <li><span class="step-num">03</span><span>발화 대기 시간에는 <span class="skill">화염구</span>를 기본 필러로 시전하며 쿨기를 줄입니다.</span></li>
+              <li><span class="step-num">04</span><span>이동 구간이나 마무리(체력 30% 미만) 구간에서는 <span class="skill">불태우기</span>로 무빙 딜을 유지합니다.</span></li>
+            </ol>
+          </div>
+          <div class="rotation-col">
+            <h4>광역 (AoE · 3~4타겟 이상)</h4>
+            <ol class="step-list">
+              <li><span class="step-num">01</span><span><span class="skill">몰아치는 열기</span> 소모 시 대상 수가 충분하면 불덩이 작렬 대신 <span class="skill">불기둥</span>을 바닥에 시전합니다.</span></li>
+              <li><span class="step-num">02</span><span>단일 점사(우선 몹)가 중요할 때는 <span class="skill">불덩이 작렬</span>로 높은 점화(Ignite)를 쌓아 주변에 전이시킵니다.</span></li>
+              <li><span class="step-num">03</span><span><span class="skill">용의 숨결</span>과 <span class="skill">불사조의 불길</span>을 광역 쿨기 사이클에 적극 섞어줍니다.</span></li>
+            </ol>
+          </div>
+        </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 냉기 마법사 -->
+    <section class="spec-panel" id="panel-frost">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">주문술사 · 서리불꽃 양강 구도</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <div class="hero-talent-grid">
+          <div class="ht-card recommended">
+            <div class="ht-head">
+              <span class="ht-name">주문술사 (Spellslinger)</span>
+              <span class="ht-badge">쐐기 · 다중 타겟 추천</span>
+            </div>
+            <p class="ht-desc">
+              얼음 파편을 다량 생성해 <strong>얼음 창</strong> 산산조각(Shatter) 효율을 끌어올리는 빌드입니다.
+              타겟 전환으로 혹한의 추위·파편을 고르게 묻혀주면 광역 화력이 매우 뛰어납니다.
+            </p>
+          </div>
+          <div class="ht-card recommended">
+            <div class="ht-head">
+              <span class="ht-name">서리불꽃 (Frostfire)</span>
+              <span class="ht-badge">레이드 · 범용 추천</span>
+            </div>
+            <p class="ht-desc">
+              서리불꽃 화살과 강화 버프로 묵직한 단일·광역 피해와 쾌적한 사이클을 제공합니다.
+              레이드와 쐐기 모두 주문술사와 대등한 최상위권 성능을 보여줍니다.
+            </p>
+          </div>
+        </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+        <div class="stat-flow">
+          <span class="stat-chip primary">지능</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">가속</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">치명타 (산산조각 캡까지)</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">특화</span>
+          <span class="stat-arrow">&gt;</span>
+          <span class="stat-chip">유연성</span>
+        </div>
+        <p class="stat-note">
+          냉기는 <strong>얼음 핏줄</strong> 유지와 빠른 글로벌 쿨다운 확보를 위해 <strong>가속</strong>이 핵심이며,
+          산산조각(동결 대상 치명타 보정) 구간을 맞추는 치명타(약 33.34% 기준선) 이후에는 가속·특화 비중이 올라갑니다.
+        </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">얼음 핏줄 · 얼어붙은 구슬 가동</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <ol class="step-list">
+          <li><span class="step-num">01</span><span>전투 시작 직전 <span class="skill">얼음 화살</span>(또는 서리불꽃 화살)을 선시전합니다.</span></li>
+          <li><span class="step-num">02</span><span><span class="skill">얼음 핏줄</span> + 장신구/물약을 켜고 즉시 <span class="skill">얼어붙은 구슬</span>을 던집니다.</span></li>
+          <li><span class="step-num">03</span><span><span class="skill">두뇌 빙결</span>이 발동하면 <span class="skill">진눈깨비</span>로 혹한의 추위(2중첩)를 묻힌 뒤 <span class="skill">얼음 창</span> 2발로 산산조각을 터뜨립니다.</span></li>
+          <li><span class="step-num">04</span><span>고드름 5개가 모이면 <span class="skill">혹한의 쐐기</span> 직후 <span class="skill">진눈깨비</span>를 날려 쐐기에 확정 산산조각을 적용합니다.</span></li>
+        </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>딜사이클 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+        <div class="rotation-grid">
+          <div class="rotation-col">
+            <h4>단일 대상 (Single Target)</h4>
+            <ol class="step-list">
+              <li><span class="step-num">01</span><span><span class="skill">얼음 핏줄</span>과 <span class="skill">얼어붙은 구슬</span>은 쿨다운마다 바로 사용합니다.</span></li>
+              <li><span class="step-num">02</span><span>고드름 5중첩 시 <span class="skill">혹한의 쐐기</span>를 시전하고, 가능하면 직후 <span class="skill">진눈깨비</span>로 산산조각을 맞춥니다.</span></li>
+              <li><span class="step-num">03</span><span><span class="skill">두뇌 빙결(진눈깨비)</span>과 <span class="skill">서리의 손가락(얼음 창)</span> 발동 효과를 넘치지 않게 소모합니다.</span></li>
+              <li><span class="step-num">04</span><span>남는 시간에는 <span class="skill">얼음 화살</span>(서리불꽃 화살)을 필러로 시전합니다.</span></li>
+            </ol>
+          </div>
+          <div class="rotation-col">
+            <h4>광역 (AoE · 3타겟 이상)</h4>
+            <ol class="step-list">
+              <li><span class="step-num">01</span><span><span class="skill">얼어붙은 구슬</span>을 몹 무리에 던지고, <span class="skill">눈보라</span>를 쿨마다 깔아 구슬 재사용 대기시간을 계속 단축합니다.</span></li>
+              <li><span class="step-num">02</span><span><span class="skill">혜성 폭풍</span>과 <span class="skill">냉기 돌풍</span>을 묶어 광역 동결·산산조각 폭발을 노립니다.</span></li>
+              <li><span class="step-num">03</span><span>서리의 손가락이 뜰 때마다 <span class="skill">얼음 창</span>으로 2타겟 동시 타격(갈라지는 얼음)을 유지합니다.</span></li>
+            </ol>
+          </div>
+        </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 & 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">안정성: 냉기 / 초반 폭딜: 비전</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <ol class="step-list">
+          <li><span class="step-num">01</span><span><strong>냉기 (가장 추천)</strong>: 모든 기본 공격에 이동 속도 감소가 붙고 <span class="skill">얼음 회오리</span>·<span class="skill">얼어붙은 구슬</span>·<span class="skill">눈보라</span>로 다수의 몹을 안전하게 몰아 잡을 수 있어 솔로잉·정예 퀘스트 안정성이 압도적입니다.</span></li>
+          <li><span class="step-num">02</span><span><strong>비전 (저레벨 고속 육성)</strong>: 초반 구간에서 4충전물 <span class="skill">비전 작렬</span>과 <span class="skill">신비한 화살</span>의 단기 화력이 매우 높아 몹을 빠르게 녹이며 진행할 수 있습니다.</span></li>
+          <li><span class="step-num">03</span><span><strong>생존 습관</strong>: 큰 피해를 받기 직전 <span class="skill">시간 돌리기</span>를 켜고, 위험 시 <span class="skill">얼음 방패(얼음 빙벽)</span>와 <span class="skill">상급 투명화</span>(어그로 초기화·피해 감소)를 적극 활용하세요.</span></li>
+        </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>마법사 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+        <div class="macro-grid">
+          <div class="macro-card">
+            <div class="macro-head">
+              <span class="macro-title">마우스오버 마법 차단 (시전 즉시 끊기)</span>
+              <button type="button" class="copy-btn" data-copy="macro-cs">복사</button>
+            </div>
+            <pre class="macro-code" id="macro-cs">#showtooltip 마법 차단
+/stopcasting
+/cast [@mouseover,harm,nodead][harm,nodead] 마법 차단</pre>
+            </div>
+      </details>
+
+          <div class="macro-card">
+            <div class="macro-head">
+              <span class="macro-title">얼음 방패 (재클릭 시 즉시 해제)</span>
+              <button type="button" class="copy-btn" data-copy="macro-ib">복사</button>
+            </div>
+            <pre class="macro-code" id="macro-ib">#showtooltip 얼음 방패
+/stopcasting
+/cancelaura 얼음 방패
+/cast 얼음 방패</pre>
+          </div>
+
+          <div class="macro-card">
+            <div class="macro-head">
+              <span class="macro-title">커서 위치 눈보라 / 불기둥 즉시 시전</span>
+              <button type="button" class="copy-btn" data-copy="macro-cursor">복사</button>
+            </div>
+            <pre class="macro-code" id="macro-cursor">#showtooltip 눈보라
+/cast [@cursor] 눈보라</pre>
+          </div>
+
+          <div class="macro-card">
+            <div class="macro-head">
+              <span class="macro-title">마우스오버 저주 해제</span>
+              <button type="button" class="copy-btn" data-copy="macro-curse">복사</button>
+            </div>
+            <pre class="macro-code" id="macro-curse">#showtooltip 저주 해제
+/cast [@mouseover,help,nodead][help,nodead][@player] 저주 해제</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>마법사 심화 참고 사이트</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭하여 펼치기</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.mage-hub.com/" target="_blank" rel="noopener noreferrer" class="ref-pill">Mage-Hub ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/mage" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Mage ↗</a>
+        <a href="https://www.archon.gg/wow" target="_blank" rel="noopener noreferrer" class="ref-pill">Archon 통계 ↗</a>
+        <a href="https://murlok.io/mage" target="_blank" rel="noopener noreferrer" class="ref-pill">Murlok.io Mage ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Mage Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    // URL 해시(#arcane, #fire, #frost, #leveling) 직접 진입 지원
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    }
+
+    // 매크로 원클릭 복사
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

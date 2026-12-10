@@ -406,12 +406,49 @@ a.archive-item:hover .archive-cta {
   color: var(--gold-light);
 }
 
-/* 와우 핵심 참고 사이트 섹션 */
-.resources-section {
+/* 와우 핵심 참고 사이트 섹션 (기본 접힘 + 펼치기) */
+details.resources-section {
   margin-top: 32px;
   background: rgba(11, 11, 19, 0.82);
-  border: 1px solid rgba(245, 158, 11, 0.22);
-  padding: 26px;
+  border: 1px solid rgba(245, 158, 11, 0.24);
+  padding: 22px 26px;
+}
+
+summary.resources-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+summary.resources-summary::-webkit-details-marker {
+  display: none;
+}
+
+.resources-summary-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.resources-caret {
+  font-size: 0.86rem;
+  color: var(--gold-light);
+  transition: transform 0.2s ease;
+}
+
+details.resources-section[open] > summary.resources-summary .resources-caret {
+  transform: rotate(180deg);
+}
+
+.resources-body {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .resource-groups {
