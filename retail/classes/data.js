@@ -126,9 +126,9 @@ window.WOW_CLASSES = [
     armor: '가죽',
     color: '#34eba8',
     specs: [
-      { name: '양조', role: 'tank', roleLabel: '탱커' },
-      { name: '운무', role: 'healer', roleLabel: '힐러' },
-      { name: '풍운', role: 'melee', roleLabel: '근접 딜러' }
+      { name: '양조', role: 'tank', roleLabel: '탱커', url: './monk/#brewmaster' },
+      { name: '운무', role: 'healer', roleLabel: '힐러', url: './monk/#mistweaver' },
+      { name: '풍운', role: 'melee', roleLabel: '근접 딜러', url: './monk/#windwalker' }
     ]
   },
   {
