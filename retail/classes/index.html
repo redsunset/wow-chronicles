@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/edition.css?v=20261210" />
-  <link rel="stylesheet" href="./classes.css?v=20261210" />
+  <link rel="stylesheet" href="../../assets/edition.css?v=20261210e" />
+  <link rel="stylesheet" href="./classes.css?v=20261210e" />
 </head>
 <body class="theme-retail">
   <header class="top-nav">
@@ -73,7 +73,7 @@
     © 2026 redsunset. WoW Chronicles — Retail Class Guides.
   </footer>
 
-  <script src="./data.js?v=20261210c"></script>
+  <script src="./data.js?v=20261210e"></script>
   <script>
     const CLASSES = window.WOW_CLASSES || [];
     const gridEl = document.getElementById('classGrid');
@@ -101,9 +101,12 @@
       gridEl.innerHTML = filtered.map(cls => `
         <article class="class-card" style="--class-color: ${cls.color};">
           <div class="class-head">
-            <div>
-              <h2 class="class-name-ko">${cls.nameKo}</h2>
-              <span class="class-name-en">${cls.nameEn}</span>
+            <div class="class-identity">
+              <img class="class-icon" src="https://wow.zamimg.com/images/wow/icons/medium/${cls.icon}.jpg" alt="${cls.nameKo} 아이콘" loading="lazy" />
+              <div>
+                <h2 class="class-name-ko">${cls.nameKo}</h2>
+                <span class="class-name-en">${cls.nameEn}</span>
+              </div>
             </div>
             <span class="armor-badge">${cls.armor}</span>
           </div>

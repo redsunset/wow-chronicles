@@ -3,6 +3,7 @@
 window.WOW_CLASSES = [
   {
     id: 'warrior',
+    icon: 'classicon_warrior',
     nameKo: '전사',
     nameEn: 'Warrior',
     armor: '판금',
@@ -15,6 +16,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'paladin',
+    icon: 'classicon_paladin',
     nameKo: '성기사',
     nameEn: 'Paladin',
     armor: '판금',
@@ -27,6 +29,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'hunter',
+    icon: 'classicon_hunter',
     nameKo: '사냥꾼',
     nameEn: 'Hunter',
     armor: '사슬',
@@ -39,6 +42,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'rogue',
+    icon: 'classicon_rogue',
     nameKo: '도적',
     nameEn: 'Rogue',
     armor: '가죽',
@@ -51,6 +55,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'priest',
+    icon: 'classicon_priest',
     nameKo: '사제',
     nameEn: 'Priest',
     armor: '천',
@@ -63,6 +68,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'death-knight',
+    icon: 'classicon_deathknight',
     nameKo: '죽음의 기사',
     nameEn: 'Death Knight',
     armor: '판금',
@@ -75,6 +81,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'shaman',
+    icon: 'classicon_shaman',
     nameKo: '주술사',
     nameEn: 'Shaman',
     armor: '사슬',
@@ -87,6 +94,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'mage',
+    icon: 'classicon_mage',
     nameKo: '마법사',
     nameEn: 'Mage',
     armor: '천',
@@ -99,6 +107,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'warlock',
+    icon: 'classicon_warlock',
     nameKo: '흑마법사',
     nameEn: 'Warlock',
     armor: '천',
@@ -111,6 +120,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'monk',
+    icon: 'classicon_monk',
     nameKo: '수도사',
     nameEn: 'Monk',
     armor: '가죽',
@@ -123,6 +133,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'druid',
+    icon: 'classicon_druid',
     nameKo: '드루이드',
     nameEn: 'Druid',
     armor: '가죽',
@@ -136,6 +147,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'demon-hunter',
+    icon: 'classicon_demonhunter',
     nameKo: '악마사냥꾼',
     nameEn: 'Demon Hunter',
     armor: '가죽',
@@ -147,6 +159,7 @@ window.WOW_CLASSES = [
   },
   {
     id: 'evoker',
+    icon: 'classicon_evoker',
     nameKo: '기원사',
     nameEn: 'Evoker',
     armor: '사슬',

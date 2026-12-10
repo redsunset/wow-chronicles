@@ -46,6 +46,18 @@
   font-weight: 900;
   color: var(--class-color, var(--gold-light));
   margin-bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.class-title-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  border: 2px solid var(--class-color, var(--gold-main));
+  box-shadow: 0 0 14px rgba(0, 0, 0, 0.7);
+  flex-shrink: 0;
 }
 
 .class-page-desc {
@@ -92,13 +104,24 @@
   background: rgba(11, 11, 19, 0.86);
   border: 1px solid rgba(255, 255, 255, 0.14);
   color: var(--text-muted);
-  padding: 11px 18px;
+  padding: 10px 16px;
   font-family: inherit;
   font-size: 0.92rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s ease;
   min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spec-tab-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  flex-shrink: 0;
 }
 
 .spec-tab:hover {
@@ -292,9 +315,18 @@ details.guide-box[open] > .guide-box-title .collapse-caret {
   flex-shrink: 0;
 }
 
-.skill {
+.skill,
+.skill-link {
   color: var(--gold-light);
   font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(254, 240, 138, 0.45);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.skill-link:hover {
+  color: #ffffff;
+  border-bottom-color: var(--class-color, var(--gold-light));
 }
 
 /* 단일 / 광역 2단 */

@@ -19,7 +19,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
-  <link rel="stylesheet" href="../guide.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210e" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
 </head>
 <body class="theme-retail" style="--class-color: #69ccf0;">
   <header class="top-nav">
@@ -51,7 +53,7 @@
           <span class="meta-pill">공대 시너지: 신비한 지능 · 시간 왜곡</span>
         </div>
       </div>
-      <h1 class="class-page-title">마법사 (Mage)</h1>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_mage.jpg" alt="마법사 아이콘" />마법사 (Mage)</h1>
       <p class="class-page-desc">
         비전·화염·냉기 세 가지 순수 원거리 딜러 전문화를 보유한 아제로스의 대표 캐스터입니다.
         탁월한 기동성(일렁임·시간 돌리기), 강력한 개인 생존기(얼음 방패·상급 투명화), 그리고 공대 필수 버프인
@@ -61,10 +63,10 @@
 
     <div class="spec-controls">
       <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="마법사 전문화 선택">
-        <button type="button" class="spec-tab active" data-spec="arcane" role="tab">비전 (Arcane)</button>
-        <button type="button" class="spec-tab" data-spec="fire" role="tab">화염 (Fire)</button>
-        <button type="button" class="spec-tab" data-spec="frost" role="tab">냉기 (Frost)</button>
-        <button type="button" class="spec-tab" data-spec="leveling" role="tab">레벨링 · 매크로</button>
+        <button type="button" class="spec-tab active" data-spec="arcane" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_holy_magicalsentry.jpg" alt="" />비전 (Arcane)</button>
+        <button type="button" class="spec-tab" data-spec="fire" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_fire_firebolt02.jpg" alt="" />화염 (Fire)</button>
+        <button type="button" class="spec-tab" data-spec="frost" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_frost_frostbolt02.jpg" alt="" />냉기 (Frost)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
       </nav>
       <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
     </div>
@@ -124,10 +126,10 @@
         <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">비전의 쇄도 · 마법학자의 손길 정렬</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
         <div class="guide-box-body">
         <ol class="step-list">
-          <li><span class="step-num">01</span><span>전투 시작 직전 <span class="skill">환기</span>를 미리 시전해 착취 버프(지능 증가)를 확보합니다.</span></li>
-          <li><span class="step-num">02</span><span>비전 충전물 4중첩을 빠르게 채운 뒤 <span class="skill">비전의 쇄도</span> + 장신구/물약을 동시에 활성화합니다.</span></li>
-          <li><span class="step-num">03</span><span><span class="skill">비전 탄막</span> 시전 직후(투사체가 닿기 전) <span class="skill">마법학자의 손길</span>을 넣어 4충전물을 즉시 복구하며 누적 딜 구간을 시작합니다.</span></li>
-          <li><span class="step-num">04</span><span>손길 지속 시간 동안 <span class="skill">번뜩임(신비한 화살)</span>과 강화된 <span class="skill">비전 작렬</span>을 최우선으로 쏟아붓습니다.</span></li>
+          <li><span class="step-num">01</span><span>전투 시작 직전 <a href="https://www.wowhead.com/ko/spell=12051" target="_blank" rel="noopener noreferrer" class="skill-link">환기</a>를 미리 시전해 착취 버프(지능 증가)를 확보합니다.</span></li>
+          <li><span class="step-num">02</span><span>비전 충전물 4중첩을 빠르게 채운 뒤 <a href="https://www.wowhead.com/ko/spell=365350" target="_blank" rel="noopener noreferrer" class="skill-link">비전의 쇄도</a> + 장신구/물약을 동시에 활성화합니다.</span></li>
+          <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=44425" target="_blank" rel="noopener noreferrer" class="skill-link">비전 탄막</a> 시전 직후(투사체가 닿기 전) <a href="https://www.wowhead.com/ko/spell=321507" target="_blank" rel="noopener noreferrer" class="skill-link">마법학자의 손길</a>을 넣어 4충전물을 즉시 복구하며 누적 딜 구간을 시작합니다.</span></li>
+          <li><span class="step-num">04</span><span>손길 지속 시간 동안 <a href="https://www.wowhead.com/ko/spell=5143" target="_blank" rel="noopener noreferrer" class="skill-link">번뜩임(신비한 화살)</a>과 강화된 <a href="https://www.wowhead.com/ko/spell=30451" target="_blank" rel="noopener noreferrer" class="skill-link">비전 작렬</a>을 최우선으로 쏟아붓습니다.</span></li>
         </ol>
         </div>
       </details>
@@ -139,19 +141,19 @@
           <div class="rotation-col">
             <h4>단일 대상 (Single Target)</h4>
             <ol class="step-list">
-              <li><span class="step-num">01</span><span><span class="skill">환기</span> → <span class="skill">비전의 쇄도</span> → <span class="skill">마법학자의 손길</span> 쿨기를 90초/45초 주기에 맞춰 정렬합니다.</span></li>
-              <li><span class="step-num">02</span><span><span class="skill">번뜩임</span> 발동 시 <span class="skill">신비한 화살</span>을 시전해 황천의 정밀함 중첩을 확보합니다.</span></li>
-              <li><span class="step-num">03</span><span>황천의 정밀함 버프가 있을 때 <span class="skill">비전 작렬</span>로 높은 피해를 입힙니다.</span></li>
-              <li><span class="step-num">04</span><span>특성 조건(마나·중첩 조건)이 충족될 때만 <span class="skill">비전 탄막</span>으로 충전물을 소모하고, 즉시 <span class="skill">비전 보주</span>로 복구합니다.</span></li>
+              <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=12051" target="_blank" rel="noopener noreferrer" class="skill-link">환기</a> → <a href="https://www.wowhead.com/ko/spell=365350" target="_blank" rel="noopener noreferrer" class="skill-link">비전의 쇄도</a> → <a href="https://www.wowhead.com/ko/spell=321507" target="_blank" rel="noopener noreferrer" class="skill-link">마법학자의 손길</a> 쿨기를 90초/45초 주기에 맞춰 정렬합니다.</span></li>
+              <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=263725" target="_blank" rel="noopener noreferrer" class="skill-link">번뜩임</a> 발동 시 <a href="https://www.wowhead.com/ko/spell=5143" target="_blank" rel="noopener noreferrer" class="skill-link">신비한 화살</a>을 시전해 황천의 정밀함 중첩을 확보합니다.</span></li>
+              <li><span class="step-num">03</span><span>황천의 정밀함 버프가 있을 때 <a href="https://www.wowhead.com/ko/spell=30451" target="_blank" rel="noopener noreferrer" class="skill-link">비전 작렬</a>로 높은 피해를 입힙니다.</span></li>
+              <li><span class="step-num">04</span><span>특성 조건(마나·중첩 조건)이 충족될 때만 <a href="https://www.wowhead.com/ko/spell=44425" target="_blank" rel="noopener noreferrer" class="skill-link">비전 탄막</a>으로 충전물을 소모하고, 즉시 <a href="https://www.wowhead.com/ko/spell=153626" target="_blank" rel="noopener noreferrer" class="skill-link">비전 보주</a>로 복구합니다.</span></li>
             </ol>
           </div>
           <div class="rotation-col">
             <h4>광역 (AoE · 3타겟 이상)</h4>
             <ol class="step-list">
-              <li><span class="step-num">01</span><span><span class="skill">비전 보주</span>로 4충전물을 빠르게 수급합니다.</span></li>
-              <li><span class="step-num">02</span><span><span class="skill">마법학자의 손길</span>을 가장 체력이 높은 핵심 몹에 걸고 광역 딜을 집중합니다.</span></li>
-              <li><span class="step-num">03</span><span><span class="skill">신비한 폭발</span>과 <span class="skill">비전 보주</span>로 충전물을 채운 뒤, 4충전물 <span class="skill">비전 탄막</span>으로 광역 피해를 터뜨립니다.</span></li>
-              <li><span class="step-num">04</span><span><span class="skill">번뜩임</span> 발동 시 <span class="skill">신비한 화살</span>을 활용해 광역 버프 및 파편을 유지합니다.</span></li>
+              <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=153626" target="_blank" rel="noopener noreferrer" class="skill-link">비전 보주</a>로 4충전물을 빠르게 수급합니다.</span></li>
+              <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=321507" target="_blank" rel="noopener noreferrer" class="skill-link">마법학자의 손길</a>을 가장 체력이 높은 핵심 몹에 걸고 광역 딜을 집중합니다.</span></li>
+              <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=1449" target="_blank" rel="noopener noreferrer" class="skill-link">신비한 폭발</a>과 <a href="https://www.wowhead.com/ko/spell=153626" target="_blank" rel="noopener noreferrer" class="skill-link">비전 보주</a>로 충전물을 채운 뒤, 4충전물 <a href="https://www.wowhead.com/ko/spell=44425" target="_blank" rel="noopener noreferrer" class="skill-link">비전 탄막</a>으로 광역 피해를 터뜨립니다.</span></li>
+              <li><span class="step-num">04</span><span><a href="https://www.wowhead.com/ko/spell=263725" target="_blank" rel="noopener noreferrer" class="skill-link">번뜩임</a> 발동 시 <a href="https://www.wowhead.com/ko/spell=5143" target="_blank" rel="noopener noreferrer" class="skill-link">신비한 화살</a>을 활용해 광역 버프 및 파편을 유지합니다.</span></li>
             </ol>
           </div>
         </div>
@@ -214,10 +216,10 @@
         <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">발화(Combustion) 진입 전 화염 작렬 충전 확보 필수</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
         <div class="guide-box-body">
         <ol class="step-list">
-          <li><span class="step-num">01</span><span>발화 진입 전 <span class="skill">화염 작렬</span> 충전이 충분히 남아 있는지 확인합니다.</span></li>
-          <li><span class="step-num">02</span><span><span class="skill">화염구</span>(또는 불덩이 작렬) 시전이 끝나기 직전, 캐스팅 도중 <span class="skill">발화</span>를 누릅니다.</span></li>
-          <li><span class="step-num">03</span><span>발화 중에는 <span class="skill">몰아치는 열기</span>(즉시 <span class="skill">불덩이 작렬</span>) → <span class="skill">화염 작렬</span>로 <span class="skill">열기</span>를 즉시 승급시키는 연쇄 콤보를 쉼 없이 이어갑니다.</span></li>
-          <li><span class="step-num">04</span><span>화염 작렬이 비는 타이밍에는 <span class="skill">불사조의 불길</span> 또는 <span class="skill">불태우기</span>로 즉시 열기를 보충합니다.</span></li>
+          <li><span class="step-num">01</span><span>발화 진입 전 <a href="https://www.wowhead.com/ko/spell=108853" target="_blank" rel="noopener noreferrer" class="skill-link">화염 작렬</a> 충전이 충분히 남아 있는지 확인합니다.</span></li>
+          <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=133" target="_blank" rel="noopener noreferrer" class="skill-link">화염구</a>(또는 불덩이 작렬) 시전이 끝나기 직전, 캐스팅 도중 <a href="https://www.wowhead.com/ko/spell=190319" target="_blank" rel="noopener noreferrer" class="skill-link">발화</a>를 누릅니다.</span></li>
+          <li><span class="step-num">03</span><span>발화 중에는 <a href="https://www.wowhead.com/ko/spell=48108" target="_blank" rel="noopener noreferrer" class="skill-link">몰아치는 열기</a>(즉시 <a href="https://www.wowhead.com/ko/spell=11366" target="_blank" rel="noopener noreferrer" class="skill-link">불덩이 작렬</a>) → <a href="https://www.wowhead.com/ko/spell=108853" target="_blank" rel="noopener noreferrer" class="skill-link">화염 작렬</a>로 <a href="https://www.wowhead.com/ko/spell=48107" target="_blank" rel="noopener noreferrer" class="skill-link">열기</a>를 즉시 승급시키는 연쇄 콤보를 쉼 없이 이어갑니다.</span></li>
+          <li><span class="step-num">04</span><span>화염 작렬이 비는 타이밍에는 <a href="https://www.wowhead.com/ko/spell=257541" target="_blank" rel="noopener noreferrer" class="skill-link">불사조의 불길</a> 또는 <a href="https://www.wowhead.com/ko/spell=2948" target="_blank" rel="noopener noreferrer" class="skill-link">불태우기</a>로 즉시 열기를 보충합니다.</span></li>
         </ol>
         </div>
       </details>
@@ -229,18 +231,18 @@
           <div class="rotation-col">
             <h4>단일 대상 (Single Target)</h4>
             <ol class="step-list">
-              <li><span class="step-num">01</span><span><span class="skill">몰아치는 열기</span>가 뜨면 즉시 <span class="skill">불덩이 작렬</span>을 소모합니다.</span></li>
-              <li><span class="step-num">02</span><span><span class="skill">열기</span>(1단계 치명타) 상태에서 <span class="skill">화염 작렬</span>을 캐스팅 도중 눌러 몰아치는 열기로 전환합니다.</span></li>
-              <li><span class="step-num">03</span><span>발화 대기 시간에는 <span class="skill">화염구</span>를 기본 필러로 시전하며 쿨기를 줄입니다.</span></li>
-              <li><span class="step-num">04</span><span>이동 구간이나 마무리(체력 30% 미만) 구간에서는 <span class="skill">불태우기</span>로 무빙 딜을 유지합니다.</span></li>
+              <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=48108" target="_blank" rel="noopener noreferrer" class="skill-link">몰아치는 열기</a>가 뜨면 즉시 <a href="https://www.wowhead.com/ko/spell=11366" target="_blank" rel="noopener noreferrer" class="skill-link">불덩이 작렬</a>을 소모합니다.</span></li>
+              <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=48107" target="_blank" rel="noopener noreferrer" class="skill-link">열기</a>(1단계 치명타) 상태에서 <a href="https://www.wowhead.com/ko/spell=108853" target="_blank" rel="noopener noreferrer" class="skill-link">화염 작렬</a>을 캐스팅 도중 눌러 몰아치는 열기로 전환합니다.</span></li>
+              <li><span class="step-num">03</span><span>발화 대기 시간에는 <a href="https://www.wowhead.com/ko/spell=133" target="_blank" rel="noopener noreferrer" class="skill-link">화염구</a>를 기본 필러로 시전하며 쿨기를 줄입니다.</span></li>
+              <li><span class="step-num">04</span><span>이동 구간이나 마무리(체력 30% 미만) 구간에서는 <a href="https://www.wowhead.com/ko/spell=2948" target="_blank" rel="noopener noreferrer" class="skill-link">불태우기</a>로 무빙 딜을 유지합니다.</span></li>
             </ol>
           </div>
           <div class="rotation-col">
             <h4>광역 (AoE · 3~4타겟 이상)</h4>
             <ol class="step-list">
-              <li><span class="step-num">01</span><span><span class="skill">몰아치는 열기</span> 소모 시 대상 수가 충분하면 불덩이 작렬 대신 <span class="skill">불기둥</span>을 바닥에 시전합니다.</span></li>
-              <li><span class="step-num">02</span><span>단일 점사(우선 몹)가 중요할 때는 <span class="skill">불덩이 작렬</span>로 높은 점화(Ignite)를 쌓아 주변에 전이시킵니다.</span></li>
-              <li><span class="step-num">03</span><span><span class="skill">용의 숨결</span>과 <span class="skill">불사조의 불길</span>을 광역 쿨기 사이클에 적극 섞어줍니다.</span></li>
+              <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=48108" target="_blank" rel="noopener noreferrer" class="skill-link">몰아치는 열기</a> 소모 시 대상 수가 충분하면 불덩이 작렬 대신 <a href="https://www.wowhead.com/ko/spell=2120" target="_blank" rel="noopener noreferrer" class="skill-link">불기둥</a>을 바닥에 시전합니다.</span></li>
+              <li><span class="step-num">02</span><span>단일 점사(우선 몹)가 중요할 때는 <a href="https://www.wowhead.com/ko/spell=11366" target="_blank" rel="noopener noreferrer" class="skill-link">불덩이 작렬</a>로 높은 점화(Ignite)를 쌓아 주변에 전이시킵니다.</span></li>
+              <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=31661" target="_blank" rel="noopener noreferrer" class="skill-link">용의 숨결</a>과 <a href="https://www.wowhead.com/ko/spell=257541" target="_blank" rel="noopener noreferrer" class="skill-link">불사조의 불길</a>을 광역 쿨기 사이클에 적극 섞어줍니다.</span></li>
             </ol>
           </div>
         </div>
@@ -303,10 +305,10 @@
         <summary class="guide-box-title"><span>핵심 오프닝 시퀀스</span><span class="guide-box-title-right"><span class="guide-box-sub">얼음 핏줄 · 얼어붙은 구슬 가동</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
         <div class="guide-box-body">
         <ol class="step-list">
-          <li><span class="step-num">01</span><span>전투 시작 직전 <span class="skill">얼음 화살</span>(또는 서리불꽃 화살)을 선시전합니다.</span></li>
-          <li><span class="step-num">02</span><span><span class="skill">얼음 핏줄</span> + 장신구/물약을 켜고 즉시 <span class="skill">얼어붙은 구슬</span>을 던집니다.</span></li>
-          <li><span class="step-num">03</span><span><span class="skill">두뇌 빙결</span>이 발동하면 <span class="skill">진눈깨비</span>로 혹한의 추위(2중첩)를 묻힌 뒤 <span class="skill">얼음 창</span> 2발로 산산조각을 터뜨립니다.</span></li>
-          <li><span class="step-num">04</span><span>고드름 5개가 모이면 <span class="skill">혹한의 쐐기</span> 직후 <span class="skill">진눈깨비</span>를 날려 쐐기에 확정 산산조각을 적용합니다.</span></li>
+          <li><span class="step-num">01</span><span>전투 시작 직전 <a href="https://www.wowhead.com/ko/spell=116" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 화살</a>(또는 서리불꽃 화살)을 선시전합니다.</span></li>
+          <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=12472" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 핏줄</a> + 장신구/물약을 켜고 즉시 <a href="https://www.wowhead.com/ko/spell=84714" target="_blank" rel="noopener noreferrer" class="skill-link">얼어붙은 구슬</a>을 던집니다.</span></li>
+          <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=190447" target="_blank" rel="noopener noreferrer" class="skill-link">두뇌 빙결</a>이 발동하면 <a href="https://www.wowhead.com/ko/spell=44614" target="_blank" rel="noopener noreferrer" class="skill-link">진눈깨비</a>로 혹한의 추위(2중첩)를 묻힌 뒤 <a href="https://www.wowhead.com/ko/spell=30455" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 창</a> 2발로 산산조각을 터뜨립니다.</span></li>
+          <li><span class="step-num">04</span><span>고드름 5개가 모이면 <a href="https://www.wowhead.com/ko/spell=199786" target="_blank" rel="noopener noreferrer" class="skill-link">혹한의 쐐기</a> 직후 <a href="https://www.wowhead.com/ko/spell=44614" target="_blank" rel="noopener noreferrer" class="skill-link">진눈깨비</a>를 날려 쐐기에 확정 산산조각을 적용합니다.</span></li>
         </ol>
         </div>
       </details>
@@ -318,18 +320,18 @@
           <div class="rotation-col">
             <h4>단일 대상 (Single Target)</h4>
             <ol class="step-list">
-              <li><span class="step-num">01</span><span><span class="skill">얼음 핏줄</span>과 <span class="skill">얼어붙은 구슬</span>은 쿨다운마다 바로 사용합니다.</span></li>
-              <li><span class="step-num">02</span><span>고드름 5중첩 시 <span class="skill">혹한의 쐐기</span>를 시전하고, 가능하면 직후 <span class="skill">진눈깨비</span>로 산산조각을 맞춥니다.</span></li>
-              <li><span class="step-num">03</span><span><span class="skill">두뇌 빙결(진눈깨비)</span>과 <span class="skill">서리의 손가락(얼음 창)</span> 발동 효과를 넘치지 않게 소모합니다.</span></li>
-              <li><span class="step-num">04</span><span>남는 시간에는 <span class="skill">얼음 화살</span>(서리불꽃 화살)을 필러로 시전합니다.</span></li>
+              <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=12472" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 핏줄</a>과 <a href="https://www.wowhead.com/ko/spell=84714" target="_blank" rel="noopener noreferrer" class="skill-link">얼어붙은 구슬</a>은 쿨다운마다 바로 사용합니다.</span></li>
+              <li><span class="step-num">02</span><span>고드름 5중첩 시 <a href="https://www.wowhead.com/ko/spell=199786" target="_blank" rel="noopener noreferrer" class="skill-link">혹한의 쐐기</a>를 시전하고, 가능하면 직후 <a href="https://www.wowhead.com/ko/spell=44614" target="_blank" rel="noopener noreferrer" class="skill-link">진눈깨비</a>로 산산조각을 맞춥니다.</span></li>
+              <li><span class="step-num">03</span><span><a href="https://www.wowhead.com/ko/spell=44614" target="_blank" rel="noopener noreferrer" class="skill-link">두뇌 빙결(진눈깨비)</a>과 <a href="https://www.wowhead.com/ko/spell=44544" target="_blank" rel="noopener noreferrer" class="skill-link">서리의 손가락(얼음 창)</a> 발동 효과를 넘치지 않게 소모합니다.</span></li>
+              <li><span class="step-num">04</span><span>남는 시간에는 <a href="https://www.wowhead.com/ko/spell=116" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 화살</a>(서리불꽃 화살)을 필러로 시전합니다.</span></li>
             </ol>
           </div>
           <div class="rotation-col">
             <h4>광역 (AoE · 3타겟 이상)</h4>
             <ol class="step-list">
-              <li><span class="step-num">01</span><span><span class="skill">얼어붙은 구슬</span>을 몹 무리에 던지고, <span class="skill">눈보라</span>를 쿨마다 깔아 구슬 재사용 대기시간을 계속 단축합니다.</span></li>
-              <li><span class="step-num">02</span><span><span class="skill">혜성 폭풍</span>과 <span class="skill">냉기 돌풍</span>을 묶어 광역 동결·산산조각 폭발을 노립니다.</span></li>
-              <li><span class="step-num">03</span><span>서리의 손가락이 뜰 때마다 <span class="skill">얼음 창</span>으로 2타겟 동시 타격(갈라지는 얼음)을 유지합니다.</span></li>
+              <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=84714" target="_blank" rel="noopener noreferrer" class="skill-link">얼어붙은 구슬</a>을 몹 무리에 던지고, <a href="https://www.wowhead.com/ko/spell=190356" target="_blank" rel="noopener noreferrer" class="skill-link">눈보라</a>를 쿨마다 깔아 구슬 재사용 대기시간을 계속 단축합니다.</span></li>
+              <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=153595" target="_blank" rel="noopener noreferrer" class="skill-link">혜성 폭풍</a>과 <a href="https://www.wowhead.com/ko/spell=120" target="_blank" rel="noopener noreferrer" class="skill-link">냉기 돌풍</a>을 묶어 광역 동결·산산조각 폭발을 노립니다.</span></li>
+              <li><span class="step-num">03</span><span>서리의 손가락이 뜰 때마다 <a href="https://www.wowhead.com/ko/spell=30455" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 창</a>으로 2타겟 동시 타격(갈라지는 얼음)을 유지합니다.</span></li>
             </ol>
           </div>
         </div>
@@ -343,9 +345,9 @@
         <summary class="guide-box-title"><span>레벨링 추천 전문화 & 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">안정성: 냉기 / 초반 폭딜: 비전</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
         <div class="guide-box-body">
         <ol class="step-list">
-          <li><span class="step-num">01</span><span><strong>냉기 (가장 추천)</strong>: 모든 기본 공격에 이동 속도 감소가 붙고 <span class="skill">얼음 회오리</span>·<span class="skill">얼어붙은 구슬</span>·<span class="skill">눈보라</span>로 다수의 몹을 안전하게 몰아 잡을 수 있어 솔로잉·정예 퀘스트 안정성이 압도적입니다.</span></li>
-          <li><span class="step-num">02</span><span><strong>비전 (저레벨 고속 육성)</strong>: 초반 구간에서 4충전물 <span class="skill">비전 작렬</span>과 <span class="skill">신비한 화살</span>의 단기 화력이 매우 높아 몹을 빠르게 녹이며 진행할 수 있습니다.</span></li>
-          <li><span class="step-num">03</span><span><strong>생존 습관</strong>: 큰 피해를 받기 직전 <span class="skill">시간 돌리기</span>를 켜고, 위험 시 <span class="skill">얼음 방패(얼음 빙벽)</span>와 <span class="skill">상급 투명화</span>(어그로 초기화·피해 감소)를 적극 활용하세요.</span></li>
+          <li><span class="step-num">01</span><span><strong>냉기 (가장 추천)</strong>: 모든 기본 공격에 이동 속도 감소가 붙고 <a href="https://www.wowhead.com/ko/spell=122" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 회오리</a>·<a href="https://www.wowhead.com/ko/spell=84714" target="_blank" rel="noopener noreferrer" class="skill-link">얼어붙은 구슬</a>·<a href="https://www.wowhead.com/ko/spell=190356" target="_blank" rel="noopener noreferrer" class="skill-link">눈보라</a>로 다수의 몹을 안전하게 몰아 잡을 수 있어 솔로잉·정예 퀘스트 안정성이 압도적입니다.</span></li>
+          <li><span class="step-num">02</span><span><strong>비전 (저레벨 고속 육성)</strong>: 초반 구간에서 4충전물 <a href="https://www.wowhead.com/ko/spell=30451" target="_blank" rel="noopener noreferrer" class="skill-link">비전 작렬</a>과 <a href="https://www.wowhead.com/ko/spell=5143" target="_blank" rel="noopener noreferrer" class="skill-link">신비한 화살</a>의 단기 화력이 매우 높아 몹을 빠르게 녹이며 진행할 수 있습니다.</span></li>
+          <li><span class="step-num">03</span><span><strong>생존 습관</strong>: 큰 피해를 받기 직전 <a href="https://www.wowhead.com/ko/spell=342245" target="_blank" rel="noopener noreferrer" class="skill-link">시간 돌리기</a>를 켜고, 위험 시 <a href="https://www.wowhead.com/ko/spell=45438" target="_blank" rel="noopener noreferrer" class="skill-link">얼음 방패(얼음 빙벽)</a>와 <a href="https://www.wowhead.com/ko/spell=110959" target="_blank" rel="noopener noreferrer" class="skill-link">상급 투명화</a>(어그로 초기화·피해 감소)를 적극 활용하세요.</span></li>
         </ol>
         </div>
       </details>
