@@ -22,9 +22,9 @@ window.WOW_CLASSES = [
     armor: '판금',
     color: '#f58cba',
     specs: [
-      { name: '신성', role: 'healer', roleLabel: '힐러' },
-      { name: '보호', role: 'tank', roleLabel: '탱커' },
-      { name: '징벌', role: 'melee', roleLabel: '근접 딜러' }
+      { name: '신성', role: 'healer', roleLabel: '힐러', url: './paladin/#holy' },
+      { name: '보호', role: 'tank', roleLabel: '탱커', url: './paladin/#protection' },
+      { name: '징벌', role: 'melee', roleLabel: '근접 딜러', url: './paladin/#retribution' }
     ]
   },
   {
