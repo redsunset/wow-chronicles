@@ -92,7 +92,7 @@
               <a href="https://www.wowhead.com/ko/talent-calc/blizzard/C4DAAAAAAAAAAAAAAAAAAAAAAYGGLzMzswMDamZGAAAGAwMz0sssMDAEbAAAmZG2sMjZWmxYmZmZYhZMzMDAwAAAMAzMgZAwwMzA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
             </div>
             <div class="talent-frame-wrap">
-              <iframe class="talent-iframe" src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/C4DAAAAAAAAAAAAAAAAAAAAAAYGGLzMzswMDamZGAAAGAwMz0sssMDAEbAAAmZG2sMjZWmxYmZmZYhZMzMDAwAAAMAzMgZAwwMzA" loading="lazy" title="비전 마법사 추천 특성 트리"></iframe>
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/C4DAAAAAAAAAAAAAAAAAAAAAAYGGLzMzswMDamZGAAAGAwMz0sssMDAEbAAAmZG2sMjZWmxYmZmZYhZMzMDAwAAAMAzMgZAwwMzA" title="비전 마법사 추천 특성 트리"></iframe>
             </div>
             <p class="talent-hint">※ <strong>Wowhead 이론 기준 + Archon 실전 메타 교차 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
           </div>
@@ -208,7 +208,7 @@
               <a href="https://www.wowhead.com/ko/talent-calc/blizzard/C8DAMhlVtghLZL4RZzExaQoBYZGGLzMzswMzIzMzAAAwAAmZmmlllZAA2MzM2GzMzAAAAAAsYmZmZAAwYGGzMzMz2AwMDhxYwMMA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
             </div>
             <div class="talent-frame-wrap">
-              <iframe class="talent-iframe" src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/C8DAMhlVtghLZL4RZzExaQoBYZGGLzMzswMzIzMzAAAwAAmZmmlllZAA2MzM2GzMzAAAAAAsYmZmZAAwYGGzMzMz2AwMDhxYwMMA" loading="lazy" title="화염 마법사 추천 특성 트리"></iframe>
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/C8DAMhlVtghLZL4RZzExaQoBYZGGLzMzswMzIzMzAAAwAAmZmmlllZAA2MzM2GzMzAAAAAAsYmZmZAAwYGGzMzMz2AwMDhxYwMMA" title="화염 마법사 추천 특성 트리"></iframe>
             </div>
             <p class="talent-hint">※ <strong>Wowhead 이론 기준 + Archon 실전 메타 교차 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
           </div>
@@ -324,7 +324,7 @@
               <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CAEAAAAAAAAAAAAAAAAAAAAAAMzwYZm5BmFMzEzMGzMzMziZmZMjZgAAAzMzssMz0GAAsBAAAWAYbZMzMzwsNMmhFAAAmZDYGGDYGMMA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
             </div>
             <div class="talent-frame-wrap">
-              <iframe class="talent-iframe" src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CAEAAAAAAAAAAAAAAAAAAAAAAMzwYZm5BmFMzEzMGzMzMziZmZMjZgAAAzMzssMz0GAAsBAAAWAYbZMzMzwsNMmhFAAAmZDYGGDYGMMA" loading="lazy" title="냉기 마법사 추천 특성 트리"></iframe>
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CAEAAAAAAAAAAAAAAAAAAAAAAMzwYZm5BmFMzEzMGzMzMziZmZMjZgAAAzMzssMz0GAAsBAAAWAYbZMzMzwsNMmhFAAAmZDYGGDYGMMA" title="냉기 마법사 추천 특성 트리"></iframe>
             </div>
             <p class="talent-hint">※ <strong>Wowhead 이론 기준 + Archon 실전 메타 교차 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
           </div>
@@ -498,12 +498,23 @@
     const tabs = document.querySelectorAll('.spec-tab');
     const panels = document.querySelectorAll('.spec-panel');
 
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
     function activateSpec(specId, updateHash = true) {
       const targetPanel = document.getElementById('panel-' + specId);
       if (!targetPanel) return;
 
       tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
       panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
 
       if (updateHash) {
         history.replaceState(null, '', '#' + specId);
@@ -541,6 +552,8 @@
     const initialHash = window.location.hash.replace('#', '').trim();
     if (initialHash) {
       activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
     }
 
     // 특성 위젯: 프리셋(레이드/쐐기) 전환 / 인게임 코드 복사 / 붙여넣은 코드 트리 적용
@@ -556,7 +569,9 @@
         const code = (raw || '').trim();
         if (!code) return;
         const encoded = encodeURIComponent(code);
-        iframe.src = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
         extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
       }
 
