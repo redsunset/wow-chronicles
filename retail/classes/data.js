@@ -139,10 +139,10 @@ window.WOW_CLASSES = [
     armor: '가죽',
     color: '#ff944d',
     specs: [
-      { name: '조화', role: 'ranged', roleLabel: '원거리 딜러' },
-      { name: '야성', role: 'melee', roleLabel: '근접 딜러' },
-      { name: '수호', role: 'tank', roleLabel: '탱커' },
-      { name: '회복', role: 'healer', roleLabel: '힐러' }
+      { name: '조화', role: 'ranged', roleLabel: '원거리 딜러', url: './druid/#balance' },
+      { name: '야성', role: 'melee', roleLabel: '근접 딜러', url: './druid/#feral' },
+      { name: '수호', role: 'tank', roleLabel: '탱커', url: './druid/#guardian' },
+      { name: '회복', role: 'healer', roleLabel: '힐러', url: './druid/#restoration' }
     ]
   },
   {

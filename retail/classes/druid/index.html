@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="월드 오브 워크래프트 Retail 한밤(Midnight) 드루이드(조화 · 야성 · 수호 · 회복) 딜사이클, 탱킹, 힐링, 영웅 특성, 스탯 우선순위, 레벨링 및 매크로 공략." />
+  <meta name="theme-color" content="#07070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WoW Chronicles" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="드루이드 (조화 · 야성 · 수호 · 회복) 공략 | 아제로스 공략 서고" />
+  <meta property="og:description" content="한밤(Midnight) 기준 드루이드 전 4전문화 영웅 특성, 오프닝, 딜/탱/힐 사이클, 레벨링 및 필수 매크로 정리." />
+  <meta property="og:url" content="https://redsunset.github.io/wow-chronicles/retail/classes/druid/" />
+  <meta property="og:image" content="https://redsunset.github.io/wow-chronicles/og-image.jpg" />
+  <link rel="canonical" href="https://redsunset.github.io/wow-chronicles/retail/classes/druid/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305030a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23ff944d' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23100622' stroke='%23f59e0b' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>드루이드 (Druid) 공략 · Retail | 아제로스 공략 서고</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/edition.css?v=20261210d" />
+  <link rel="stylesheet" href="../guide.css?v=20261210g" />
+  <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</head>
+<body class="theme-retail" style="--class-color: #ff944d;">
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="../../../" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW CHRONICLES</span>
+      </a>
+      <nav class="edition-tabs" aria-label="버전 전환">
+        <a href="../../" class="edition-tab active">Retail ★</a>
+        <a href="../../../forever/" class="edition-tab">Forever</a>
+        <a href="../../../classic/" class="edition-tab">Classic</a>
+      </nav>
+      <a href="https://redsunset.github.io" class="hub-link">메인 허브 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <p class="breadcrumb">
+      <a href="../../../">아제로스 공략 서고</a> / <a href="../../">Retail</a> / <a href="../">직업별 공략</a> / 드루이드
+    </p>
+
+    <section class="class-hero-bar">
+      <div class="class-hero-top">
+        <span class="class-tag">DRUID · MIDNIGHT GUIDE</span>
+        <div class="class-meta-pills">
+          <span class="meta-pill">원거리 · 근접 · 탱커 · 힐러 (4역할)</span>
+          <span class="meta-pill">방어구: 가죽</span>
+          <span class="meta-pill">공대 시너지: 야생의 징표 · 쇄도의 포효 · 환생(전투 부활)</span>
+        </div>
+      </div>
+      <h1 class="class-page-title"><img class="class-title-icon" src="https://wow.zamimg.com/images/wow/icons/medium/classicon_druid.jpg" alt="드루이드 아이콘" />드루이드 (Druid)</h1>
+      <p class="class-page-desc">
+        아제로스 유일의 4전문화(원거리 조화 · 근접 야성 · 탱커 수호 · 힐러 회복) 만능 변신 하이브리드입니다.
+        공대 유연성 +3% 버프 <strong>야생의 징표</strong>, 공대 이동기 <strong>쇄도의 포효</strong>, 전투 부활(<strong>환생</strong>), <strong>우르솔의 회오리·태풍</strong>까지 모든 컨텐츠에서 사랑받습니다.
+      </p>
+    </section>
+
+    <div class="spec-controls">
+      <nav class="spec-tabs" id="specTabs" role="tablist" aria-label="드루이드 전문화 선택">
+        <button type="button" class="spec-tab active" data-spec="balance" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_nature_starfall.jpg" alt="" />조화 (Balance)</button>
+        <button type="button" class="spec-tab" data-spec="feral" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_druid_catform.jpg" alt="" />야성 (Feral)</button>
+        <button type="button" class="spec-tab" data-spec="guardian" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/ability_racial_bearform.jpg" alt="" />수호 (Guardian)</button>
+        <button type="button" class="spec-tab" data-spec="restoration" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/spell_nature_healingtouch.jpg" alt="" />회복 (Restoration)</button>
+        <button type="button" class="spec-tab" data-spec="leveling" role="tab"><img class="spec-tab-icon" src="https://wow.zamimg.com/images/wow/icons/medium/inv_misc_book_09.jpg" alt="" />레벨링 · 매크로</button>
+      </nav>
+      <button type="button" class="toggle-all-btn" id="toggleAllBoxes">모두 접기</button>
+    </div>
+
+    <!-- 1. 조화 드루이드 -->
+    <section class="spec-panel active" id="panel-balance">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">조화 · 엘룬의 대행자 / 숲의 수호자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNjxMDwsMzMzMYYGjZWmhxMWYZmlZGjZ2wAgx2yMDGz2IwEAAAgFzMzMD2MMGzAAYmBLDA">
+            <div class="talent-presets" role="group" aria-label="조화 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNjxMDwsMzMzMYYGjZWmhxMWYZmlZGjZ2wAgx2yMDGz2IwEAAAgFzMzMD2MMGzAAYmBLDA">레이드 단일 · 엘룬의 대행자</button>
+              <button type="button" class="preset-btn" data-code="CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNjxMDwswMzMYYGjZWmZxMzYhlZWGjZGLYYAGbbzMYMbjATAAAAWMzMzMYzYGjZAAMzADA">밀집 클리브 · 엘룬의 대행자</button>
+              <button type="button" class="preset-btn" data-code="CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNMmZgxsMzMzMLMgxMLzsYMzswyMLjxMjNMAYstNzgxsNCMBAAAYhZmZGsZMjxAAwMDWGA">신화+ 쐐기 · 엘룬의 대행자</button>
+              <button type="button" class="preset-btn" data-code="CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNjxMD8AmFzMzMYYGjZWGbzYGbsMzyYmZGLYYAGgltxGmmZWGBAAAYzMzMzgNDMmBwMDAMA">산개 클리브 · 숲의 수호자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="조화 드루이드 특성 문자열" value="CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNjxMDwsMzMzMYYGjZWmhxMWYZmlZGjZ2wAgx2yMDGz2IwEAAAgFzMzMD2MMGzAAYmBLDA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNjxMDwsMzMzMYYGjZWmhxMWYZmlZGjZ2wAgx2yMDGz2IwEAAAgFzMzMD2MMGzAAYmBLDA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWoMbNjxMDwsMzMzMYYGjZWmhxMWYZmlZGjZ2wAgx2yMDGz2IwEAAAgFzMzMD2MMGzAAYmBLDA" title="조화 드루이드 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">엘룬의 대행자 주력 · 숲의 수호자 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">엘룬의 대행자 (Elune's Chosen)</span>
+                <span class="ht-badge">단일 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>엘룬의 분노</strong>와 월식(별빛섬광) 강화로 레이드·쐐기 모두에서 폭발적인 비전·광역 화력을 뽑아냅니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">숲의 수호자 (Keeper of the Grove)</span>
+                <span class="ht-badge">산개 전투 · 대안</span>
+              </div>
+              <p class="ht-desc">
+                <strong>자연의 군대</strong> 나무정령 소환으로 산개 다중 타겟과 꾸준한 단일 보조 화력에 강점이 있습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            조화는 도트 대상 피해 증폭(<strong>특화</strong>)과 천공의 힘 수급 속도(<strong>가속</strong>)가 가장 중요합니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 &amp; 딜사이클</span><span class="guide-box-title-right"><span class="guide-box-sub">도트 유지 · 화신/천체의 정렬 · 별빛쇄도/별똥별</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=8921" target="_blank" rel="noopener noreferrer" class="skill-link">달빛섬광</a>과 <a href="https://www.wowhead.com/ko/spell=93402" target="_blank" rel="noopener noreferrer" class="skill-link">태양섬광</a>을 상시 유지하고 <a href="https://www.wowhead.com/ko/spell=102560" target="_blank" rel="noopener noreferrer" class="skill-link">화신: 엘룬의 선택</a> + <a href="https://www.wowhead.com/ko/spell=202770" target="_blank" rel="noopener noreferrer" class="skill-link">엘룬의 분노</a>를 켭니다.</span></li>
+                <li><span class="step-num">02</span><span>천공의 힘이 넘치기 전에 <a href="https://www.wowhead.com/ko/spell=78674" target="_blank" rel="noopener noreferrer" class="skill-link">별빛쇄도</a>로 소모합니다.</span></li>
+                <li><span class="step-num">03</span><span>일식에서는 <a href="https://www.wowhead.com/ko/spell=190984" target="_blank" rel="noopener noreferrer" class="skill-link">천벌</a>, 월식에서는 <a href="https://www.wowhead.com/ko/spell=194153" target="_blank" rel="noopener noreferrer" class="skill-link">별빛섬광</a>으로 천공의 힘을 채웁니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 2~3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=93402" target="_blank" rel="noopener noreferrer" class="skill-link">태양섬광</a>(광역 적용)과 <a href="https://www.wowhead.com/ko/spell=8921" target="_blank" rel="noopener noreferrer" class="skill-link">달빛섬광</a>을 몹 무리에 바릅니다.</span></li>
+                <li><span class="step-num">02</span><span>2타겟 이상에서 천공의 힘은 최우선으로 <a href="https://www.wowhead.com/ko/spell=191034" target="_blank" rel="noopener noreferrer" class="skill-link">별똥별</a>을 중첩해 깔아 광역 지속 화력을 극대화합니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. 야성 드루이드 -->
+    <section class="spec-panel" id="panel-feral">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">야성 · 발톱의 드루이드 / 야생추적자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CcGADBD3hSPCL9Y9gz68WcKvMAAAAAAwghxYmZmxsxDsMz2MzMmZGAAAAWCmNYMzomxsMzMzMGzYGAAAAAAgBAAAQzsMLzMzACsAmZAWMDGAAAzshB">
+            <div class="talent-presets" role="group" aria-label="야성 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CcGADBD3hSPCL9Y9gz68WcKvMAAAAAAwghxYmZmxsxDsMz2MzMmZGAAAAWCmNYMzomxsMzMzMGzYGAAAAAAgBAAAQzsMLzMzACsAmZAWMDGAAAzshB">레이드 단일 · 발톱의 드루이드</button>
+              <button type="button" class="preset-btn" data-code="CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjZ2YGzMzMzmx2MLzYm5BmZAAAAYJY2MMmZUzYWMzMzsMmhBAAAAAAYAAAA0MLzyMzMgALgZGgFzgBAAwMbYA">신화+ 쐐기 · 발톱의 드루이드</button>
+              <button type="button" class="preset-btn" data-code="CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYMDGzMjxstMPwyYbmZGzMDAAAALBzGMmZUzYWmZmZGjZMDAAAAAAwAAAAoZWmlZmZmlZWaWmZZDMzAsYGMAAmZwMbYA">레이드 단일 · 야생추적자</button>
+              <button type="button" class="preset-btn" data-code="CcGAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmZ2YmZmxY2M2mZZGzMmZAAAAYJY2MMmZUzYWMzMzsMmhBAAAAAAYAAAAEAMLzs0sMzyGYmBYxMYAAMzAgB">신화+ 쐐기 · 야생추적자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="야성 드루이드 특성 문자열" value="CcGADBD3hSPCL9Y9gz68WcKvMAAAAAAwghxYmZmxsxDsMz2MzMmZGAAAAWCmNYMzomxsMzMzMGzYGAAAAAAgBAAAQzsMLzMzACsAmZAWMDGAAAzshB" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CcGADBD3hSPCL9Y9gz68WcKvMAAAAAAwghxYmZmxsxDsMz2MzMmZGAAAAWCmNYMzomxsMzMzMGzYGAAAAAAgBAAAQzsMLzMzACsAmZAWMDGAAAzshB" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CcGADBD3hSPCL9Y9gz68WcKvMAAAAAAwghxYmZmxsxDsMz2MzMmZGAAAAWCmNYMzomxsMzMzMGzYGAAAAAAgBAAAQzsMLzMzACsAmZAWMDGAAAzshB" title="야성 드루이드 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">발톱의 드루이드 vs 야생추적자</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">발톱의 드루이드 (Druid of the Claw)</span>
+                <span class="ht-badge">흉포 폭딜 · 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>유린(Ravage)</strong> 강화 흉포한 이빨로 단일·클리브 폭딜과 곰 변신 생존 시너지를 모두 챙깁니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">야생추적자 (Wildstalker)</span>
+                <span class="ht-badge">출혈 · 지속딜</span>
+              </div>
+              <p class="ht-desc">
+                피덩굴 출혈을 다수 대상에 퍼뜨려 지속적인 멀티도트와 보조 치유를 제공합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">민첩</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">치명타</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            야성은 출혈과 마무리 일격 피해를 직접 증폭시키는 <strong>특화</strong>와 연계 점수 추가 수급을 돕는 <strong>치명타</strong> 효율이 높습니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 오프닝 &amp; 딜사이클</span><span class="guide-box-title-right"><span class="guide-box-sub">호랑이의 분노 스냅샷 · 도려내기 유지</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="rotation-grid">
+            <div class="rotation-col">
+              <h4>단일 대상 (Single Target)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=5217" target="_blank" rel="noopener noreferrer" class="skill-link">호랑이의 분노</a> 버프가 켜진 상태에서 <a href="https://www.wowhead.com/ko/spell=1822" target="_blank" rel="noopener noreferrer" class="skill-link">갈퀴 발톱</a>과 5점 <a href="https://www.wowhead.com/ko/spell=1079" target="_blank" rel="noopener noreferrer" class="skill-link">도려내기</a>를 갱신(스냅샷)합니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=106951" target="_blank" rel="noopener noreferrer" class="skill-link">광폭화</a>(화신) + <a href="https://www.wowhead.com/ko/spell=391528" target="_blank" rel="noopener noreferrer" class="skill-link">영혼 소집</a>을 쿨마다 켜고 5점 <a href="https://www.wowhead.com/ko/spell=22568" target="_blank" rel="noopener noreferrer" class="skill-link">흉포한 이빨</a>(유린)을 꽂습니다.</span></li>
+              </ol>
+            </div>
+            <div class="rotation-col">
+              <h4>광역 (AoE · 3타겟 이상)</h4>
+              <ol class="step-list">
+                <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=285381" target="_blank" rel="noopener noreferrer" class="skill-link">원시 분노</a>로 몹 무리 전체에 도려내기를 한 번에 바릅니다.</span></li>
+                <li><span class="step-num">02</span><span><a href="https://www.wowhead.com/ko/spell=106830" target="_blank" rel="noopener noreferrer" class="skill-link">난타</a> 출혈을 유지하며 <a href="https://www.wowhead.com/ko/spell=202028" target="_blank" rel="noopener noreferrer" class="skill-link">잔혹한 베기</a> / <a href="https://www.wowhead.com/ko/spell=106785" target="_blank" rel="noopener noreferrer" class="skill-link">휘둘러치기</a>로 연계 점수를 채웁니다.</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 3. 수호 드루이드 -->
+    <section class="spec-panel" id="panel-guardian">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">수호 · 엘룬의 대행자 (Elune's Chosen) 기준</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmhFzYMzmZZGMLLDMbMGNRzMzyMzMzYMjZAAAAAAzYZGwy2MDGz2AYKAAAwGmxAWMDGwiltBYmBwA">
+            <div class="talent-presets" role="group" aria-label="수호 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmhFzYMzmZZGMLLDMbMGNRzMzyMzMzYMjZAAAAAAzYZGwy2MDGz2AYKAAAwGmxAWMDGwiltBYmBwA">레이드 · 엘룬의 대행자</button>
+              <button type="button" class="preset-btn" data-code="CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmxsYmZMziZxMmZZZgZzwoJamZWmZmZmlxMMAAAAAgZsZALbzMYMLDgpAAAAbYmHAYxMYALWAYmBwA">신화+ 쐐기 · 엘룬의 대행자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="수호 드루이드 특성 문자열" value="CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmhFzYMzmZZGMLLDMbMGNRzMzyMzMzYMjZAAAAAAzYZGwy2MDGz2AYKAAAwGmxAWMDGwiltBYmBwA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmhFzYMzmZZGMLLDMbMGNRzMzyMzMzYMjZAAAAAAzYZGwy2MDGz2AYKAAAwGmxAWMDGwiltBYmBwA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CgGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZmhFzYMzmZZGMLLDMbMGNRzMzyMzMzYMjZAAAAAAzYZGwy2MDGz2AYKAAAwGmxAWMDGwiltBYmBwA" title="수호 드루이드 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">엘룬의 대행자 주력 · 발톱의 드루이드 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">엘룬의 대행자 (Elune's Chosen)</span>
+                <span class="ht-badge">레이드 · 쐐기 주력</span>
+              </div>
+              <p class="ht-desc">
+                <strong>달빛 광선</strong>의 강력한 자힐·비전 피해와 난타 분노 수급으로 쐐기와 레이드 모두 최상위 안정성을 보여줍니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">발톱의 드루이드 (Druid of the Claw)</span>
+                <span class="ht-badge">물리 방어 · 단일 딜</span>
+              </div>
+              <p class="ht-desc">
+                <strong>유린</strong>의 단일 폭딜과 물리 피해 감소에 강점이 있는 대안 빌드입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">민첩 · 아이템 레벨</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">≈</span>
+            <span class="stat-chip">유연성</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">치명타</span>
+          </div>
+          <p class="stat-note">
+            <strong>가속</strong>으로 분노 수급과 <a href="https://www.wowhead.com/ko/spell=192081" target="_blank" rel="noopener noreferrer" class="skill-link">무쇠가죽</a> 중첩을 늘리고, <strong>유연성</strong>으로 모든 피해 감소를 확보합니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 탱킹 운영</span><span class="guide-box-title-right"><span class="guide-box-sub">무쇠가죽 중첩 · 화신: 우르속의 수호자</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=77758" target="_blank" rel="noopener noreferrer" class="skill-link">난타</a>와 <a href="https://www.wowhead.com/ko/spell=33917" target="_blank" rel="noopener noreferrer" class="skill-link">짓이기기</a>를 쿨마다 돌려 분노를 수급하고, <a href="https://www.wowhead.com/ko/spell=192081" target="_blank" rel="noopener noreferrer" class="skill-link">무쇠가죽</a>을 항상 2~3중첩 이상 유지합니다.</span></li>
+            <li><span class="step-num">02</span><span>체력이 빠지면 <a href="https://www.wowhead.com/ko/spell=22842" target="_blank" rel="noopener noreferrer" class="skill-link">광포한 재생력</a>과 <a href="https://www.wowhead.com/ko/spell=204066" target="_blank" rel="noopener noreferrer" class="skill-link">달빛 광선</a>으로 즉시 회복합니다.</span></li>
+            <li><span class="step-num">03</span><span>대형 풀링에는 <a href="https://www.wowhead.com/ko/spell=102558" target="_blank" rel="noopener noreferrer" class="skill-link">화신: 우르속의 수호자</a>, <a href="https://www.wowhead.com/ko/spell=22812" target="_blank" rel="noopener noreferrer" class="skill-link">나무 껍질</a>, <a href="https://www.wowhead.com/ko/spell=61336" target="_blank" rel="noopener noreferrer" class="skill-link">생존 본능</a>을 순서대로 돌립니다.</span></li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. 회복 드루이드 -->
+    <section class="spec-panel" id="panel-restoration">
+      <details class="guide-box" open>
+        <summary class="guide-box-title">
+          <span>추천 특성 트리 (인게임 시각화 · 코드 복사/붙여넣기)</span>
+          <span class="guide-box-title-right"><span class="guide-box-sub">회복 · 야생추적자 (Wildstalker) / 숲의 수호자</span><span class="collapse-caret" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="guide-box-body">
+          <div class="talent-widget" data-default="CkGAAAAAAAAAAAAAAAAAAAAAAYMmZZmZMzMmthHYYmNjtxMAAAAAAAAAAYZQzmZMNzYYMLzMzMDDzAAAAAAAAAAIAAgZbmlmtZ2sxYmBmBoZAAmZAYA">
+            <div class="talent-presets" role="group" aria-label="회복 추천 빌드 선택">
+              <button type="button" class="preset-btn active" data-code="CkGAAAAAAAAAAAAAAAAAAAAAAYMmZZmZMzMmthHYYmNjtxMAAAAAAAAAAYZQzmZMNzYYMLzMzMDDzAAAAAAAAAAIAAgZbmlmtZ2sxYmBmBoZAAmZAYA">레이드 · 야생추적자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CkGAAAAAAAAAAAAAAAAAAAAAAMjxMbzMjZmxsN8AzYGGbMDAAAAAAAAAAWG0sZGTzMGGzyMzMzwwMAAAAAAAAw2yYDTzMLDAAQALMmZwMDQzAgZGAwA">레이드 · 숲의 수호자</button>
+              <button type="button" class="preset-btn" data-code="CkGAAAAAAAAAAAAAAAAAAAAAAMMmZZMjZmxsNMMmFmFbzAAAAAAAAAAglBNbmx0MjZMmFzMzYZGeADAAAAAAAGAACAAYWmZrZbmFbMzMwMzCoZAAmZAYA">신화+ 쐐기 · 야생추적자 (추천)</button>
+              <button type="button" class="preset-btn" data-code="CkGAAAAAAAAAAAAAAAAAAAAAAMMmZZMjZmxsN8AMmFzsYbGAAAAAAAAAAsYoZbGmmBwsYmZmZxwDMAAAAAMAAzA22GLYamZZAAACYhZmZGmZ2ANDAmZAADA">신화+ 쐐기 · 숲의 수호자</button>
+            </div>
+            <div class="talent-toolbar">
+              <input type="text" class="talent-input" aria-label="회복 드루이드 특성 문자열" value="CkGAAAAAAAAAAAAAAAAAAAAAAYMmZZmZMzMmthHYYmNjtxMAAAAAAAAAAYZQzmZMNzYYMLzMzMDDzAAAAAAAAAAIAAgZbmlmtZ2sxYmBmBoZAAmZAYA" />
+              <button type="button" class="talent-btn primary js-talent-copy">인게임 코드 복사</button>
+              <button type="button" class="talent-btn js-talent-apply">붙여넣은 코드 적용</button>
+              <a href="https://www.wowhead.com/ko/talent-calc/blizzard/CkGAAAAAAAAAAAAAAAAAAAAAAYMmZZmZMzMmthHYYmNjtxMAAAAAAAAAAYZQzmZMNzYYMLzMzMDDzAAAAAAAAAAIAAgZbmlmtZ2sxYmBmBoZAAmZAYA" target="_blank" rel="noopener noreferrer" class="talent-btn js-talent-ext">크게 보기 ↗</a>
+            </div>
+            <div class="talent-frame-wrap">
+              <iframe class="talent-iframe" data-src="https://www.wowhead.com/ko/talent-calc/embed/blizzard/CkGAAAAAAAAAAAAAAAAAAAAAAYMmZZmZMzMmthHYYmNjtxMAAAAAAAAAAYZQzmZMNzYYMLzMzMDDzAAAAAAAAAAIAAgZbmlmtZ2sxYmBmBoZAAmZAYA" title="회복 드루이드 추천 특성 트리"></iframe>
+            </div>
+            <p class="talent-hint">※ <strong>Method · Wowhead 최신 한밤(Midnight 12.1.7) 검증</strong> 빌드입니다. 인게임 특성 창(<code>N</code>) → 하단 <strong>불러오기(Import)</strong>에 붙여넣거나, 위 칸에 다른 코드를 붙여넣고 <strong>붙여넣은 코드 적용</strong>을 눌러 바로 확인하세요.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>영웅 특성 선택</span><span class="guide-box-title-right"><span class="guide-box-sub">야생추적자 주력 · 숲의 수호자 대안</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="hero-talent-grid">
+            <div class="ht-card recommended">
+              <div class="ht-head">
+                <span class="ht-name">야생추적자 (Wildstalker)</span>
+                <span class="ht-badge">레이드 · 쐐기 추천</span>
+              </div>
+              <p class="ht-desc">
+                <strong>공생 꽃</strong>을 아군에게 피워 지속 치유 효율과 표범 폼 딜 기여도를 동시에 끌어올리는 주력 빌드입니다.
+              </p>
+            </div>
+            <div class="ht-card">
+              <div class="ht-head">
+                <span class="ht-name">숲의 수호자 (Keeper of the Grove)</span>
+                <span class="ht-badge">폭힐 · 나무정령 대안</span>
+              </div>
+              <p class="ht-desc">
+                <strong>숲의 영혼</strong> 나무정령이 자동으로 급한 아군을 치유해 주어 반응 힐과 입문 편의성이 뛰어납니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>스탯 우선순위</span><span class="collapse-caret" aria-hidden="true">▾</span></summary>
+        <div class="guide-box-body">
+          <div class="stat-flow">
+            <span class="stat-chip primary">지능</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">가속</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">특화 (쐐기) / 치명타 (레이드)</span>
+            <span class="stat-arrow">&gt;</span>
+            <span class="stat-chip">유연성</span>
+          </div>
+          <p class="stat-note">
+            <strong>가속</strong>은 HoT 틱과 사전 작업 속도를 높이며, 쐐기에서는 대상의 HoT 개수당 치유량이 증가하는 <strong>특화</strong> 효율이 매우 높습니다.
+          </p>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>핵심 힐링 사이클 &amp; 쿨기 운용</span><span class="guide-box-title-right"><span class="guide-box-sub">피어나는 생명 · 꽃피우기 · 급속 성장</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><a href="https://www.wowhead.com/ko/spell=145205" target="_blank" rel="noopener noreferrer" class="skill-link">꽃피우기</a> 바닥과 <a href="https://www.wowhead.com/ko/spell=33763" target="_blank" rel="noopener noreferrer" class="skill-link">피어나는 생명</a>을 상시 유지해 번뜩임(무료 재생)을 확보합니다.</span></li>
+            <li><span class="step-num">02</span><span>광역 피해 전 <a href="https://www.wowhead.com/ko/spell=774" target="_blank" rel="noopener noreferrer" class="skill-link">회복</a>을 미리 깔아두고 피해 직후 <a href="https://www.wowhead.com/ko/spell=48438" target="_blank" rel="noopener noreferrer" class="skill-link">급속 성장</a>과 <a href="https://www.wowhead.com/ko/spell=197721" target="_blank" rel="noopener noreferrer" class="skill-link">번성</a>으로 전체를 복구합니다.</span></li>
+            <li><span class="step-num">03</span><span>대형 패턴에는 <a href="https://www.wowhead.com/ko/spell=740" target="_blank" rel="noopener noreferrer" class="skill-link">평온</a>, <a href="https://www.wowhead.com/ko/spell=391528" target="_blank" rel="noopener noreferrer" class="skill-link">영혼 소집</a>, 탱커 위기 시 <a href="https://www.wowhead.com/ko/spell=102342" target="_blank" rel="noopener noreferrer" class="skill-link">무쇠껍질</a>을 투입합니다.</span></li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <!-- 5. 레벨링 & 매크로 -->
+    <section class="spec-panel" id="panel-leveling">
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>레벨링 추천 전문화 &amp; 팁</span><span class="guide-box-title-right"><span class="guide-box-sub">몰이사냥: 수호 / 퀘스트 기동성: 조화·야성</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <ol class="step-list">
+            <li><span class="step-num">01</span><span><strong>수호 (가장 추천)</strong>: 달빛섬광으로 주변 몹을 싹 끌어모아 난타로 한 번에 녹이는 몰이사냥 속도와 안정성이 최강입니다.</span></li>
+            <li><span class="step-num">02</span><span><strong>야성 · 조화</strong>: 은신(숨기)으로 불필요한 전투를 건너뛰며 퀘스트 목표만 빠르게 챙길 수 있습니다.</span></li>
+            <li><span class="step-num">03</span><span><strong>드루이드 특권</strong>: 즉발 날탈(여행 변신)과 변신 상태 채집·상호작용으로 필드 동선이 전 직업 중 가장 빠릅니다.</span></li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="guide-box" open>
+        <summary class="guide-box-title"><span>드루이드 필수 실전 매크로</span><span class="guide-box-title-right"><span class="guide-box-sub">클릭 한 번으로 복사</span><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+        <div class="guide-box-body">
+          <div class="macro-grid">
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 환생 (전투 부활)</span>
+                <button type="button" class="copy-btn" data-copy="macro-rebirth">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-rebirth">#showtooltip 환생
+/cast [@mouseover,help,dead][help,dead] 환생</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 자연의 치유력 / 저주 해제</span>
+                <button type="button" class="copy-btn" data-copy="macro-dispel">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-dispel">#showtooltip 해독
+/cast [@mouseover,help,nodead][help,nodead][@player] 해독</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">커서 위치 우르솔의 회오리 / 꽃피우기</span>
+                <button type="button" class="copy-btn" data-copy="macro-vortex">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-vortex">#showtooltip 우르솔의 회오리
+/cast [@cursor] 우르솔의 회오리</pre>
+            </div>
+
+            <div class="macro-card">
+              <div class="macro-head">
+                <span class="macro-title">마우스오버 두개골 강타 (근접 차단)</span>
+                <button type="button" class="copy-btn" data-copy="macro-bash">복사</button>
+              </div>
+              <pre class="macro-code" id="macro-bash">#showtooltip 두개골 강타
+/cast [@mouseover,harm,nodead][harm,nodead] 두개골 강타</pre>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <details class="guide-box">
+      <summary class="guide-box-title"><span>드루이드 심화 참고 사이트</span><span class="guide-box-title-right"><span class="collapse-caret" aria-hidden="true">▾</span></span></summary>
+      <div class="guide-box-body"><div class="ref-links">
+        <a href="https://www.dreamgrove.gg/" target="_blank" rel="noopener noreferrer" class="ref-pill">Dreamgrove ↗</a>
+        <a href="https://questionablyepic.com/" target="_blank" rel="noopener noreferrer" class="ref-pill">Questionably Epic (회복) ↗</a>
+        <a href="https://www.method.gg/guides/balance-druid" target="_blank" rel="noopener noreferrer" class="ref-pill">Method Druid ↗</a>
+        <a href="https://www.wowhead.com/guides/classes/druid" target="_blank" rel="noopener noreferrer" class="ref-pill">Wowhead Druid ↗</a>
+        <a href="../" class="ref-pill">← 13개 직업 허브로 돌아가기</a>
+      </div></div>
+    </details>
+  </main>
+
+  <footer>
+    © 2026 redsunset. WoW Chronicles — Retail Druid Guide.
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.spec-tab');
+    const panels = document.querySelectorAll('.spec-panel');
+
+    function ensurePanelIframeLoaded(panel) {
+      if (!panel) return;
+      panel.querySelectorAll('iframe.talent-iframe[data-src]').forEach(iframe => {
+        if (!iframe.getAttribute('src')) {
+          iframe.setAttribute('src', iframe.dataset.src);
+        }
+      });
+    }
+
+    function activateSpec(specId, updateHash = true) {
+      const targetPanel = document.getElementById('panel-' + specId);
+      if (!targetPanel) return;
+
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.spec === specId));
+      panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + specId));
+
+      ensurePanelIframeLoaded(targetPanel);
+
+      if (updateHash) {
+        history.replaceState(null, '', '#' + specId);
+      }
+      syncToggleAllLabel();
+    }
+
+    const toggleAllBtn = document.getElementById('toggleAllBoxes');
+    function syncToggleAllLabel() {
+      const activePanel = document.querySelector('.spec-panel.active');
+      if (!activePanel || !toggleAllBtn) return;
+      const boxes = activePanel.querySelectorAll('details.guide-box');
+      const anyOpen = Array.from(boxes).some(b => b.open);
+      toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+    }
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const activePanel = document.querySelector('.spec-panel.active');
+        if (!activePanel) return;
+        const boxes = activePanel.querySelectorAll('details.guide-box');
+        const anyOpen = Array.from(boxes).some(b => b.open);
+        boxes.forEach(b => { b.open = !anyOpen; });
+        syncToggleAllLabel();
+      });
+    }
+    document.querySelectorAll('.spec-panel details.guide-box').forEach(b => {
+      b.addEventListener('toggle', syncToggleAllLabel);
+    });
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateSpec(tab.dataset.spec, true));
+    });
+
+    const initialHash = window.location.hash.replace('#', '').trim();
+    if (initialHash) {
+      activateSpec(initialHash, false);
+    } else {
+      ensurePanelIframeLoaded(document.querySelector('.spec-panel.active'));
+    }
+
+    document.querySelectorAll('.talent-widget').forEach(widget => {
+      const input = widget.querySelector('.talent-input');
+      const iframe = widget.querySelector('.talent-iframe');
+      const extLink = widget.querySelector('.js-talent-ext');
+      const copyBtn = widget.querySelector('.js-talent-copy');
+      const applyBtn = widget.querySelector('.js-talent-apply');
+      const presetBtns = widget.querySelectorAll('.preset-btn');
+
+      function loadCode(raw) {
+        const code = (raw || '').trim();
+        if (!code) return;
+        const encoded = encodeURIComponent(code);
+        const embedUrl = `https://www.wowhead.com/ko/talent-calc/embed/blizzard/${encoded}`;
+        iframe.dataset.src = embedUrl;
+        iframe.src = embedUrl;
+        extLink.href = `https://www.wowhead.com/ko/talent-calc/blizzard/${encoded}`;
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          input.value = btn.dataset.code;
+          loadCode(btn.dataset.code);
+        });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(input.value.trim());
+          const prev = copyBtn.textContent;
+          copyBtn.textContent = '복사됨 ✓';
+          setTimeout(() => { copyBtn.textContent = prev; }, 1400);
+        } catch (e) {
+          input.select();
+        }
+      });
+
+      applyBtn.addEventListener('click', () => {
+        presetBtns.forEach(b => b.classList.remove('active'));
+        loadCode(input.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          presetBtns.forEach(b => b.classList.remove('active'));
+          loadCode(input.value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const codeEl = document.getElementById(btn.dataset.copy);
+        if (!codeEl) return;
+        try {
+          await navigator.clipboard.writeText(codeEl.textContent.trim());
+          const prev = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1400);
+        } catch (e) {
+          btn.textContent = '선택 후 복사';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
